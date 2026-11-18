@@ -1,0 +1,152 @@
+{
+  "actions": [
+    "build_choose",
+    "build_place",
+    "close_screen"
+  ],
+  "assets": [],
+  "bindings": [
+    "build.detail",
+    "build.pieces"
+  ],
+  "format": 1,
+  "initial_focus": "build/column/pieces",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "build/column/title",
+            "props": {
+              "text_key": "ui.build.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "items": "build.pieces"
+            },
+            "layout": {
+              "min_size": [
+                560,
+                260
+              ]
+            },
+            "on": {
+              "selected": {
+                "action": "build_choose"
+              }
+            },
+            "path": "build/column/pieces",
+            "type": "item_list"
+          },
+          {
+            "bind": {
+              "detail": "build.detail"
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            },
+            "path": "build/column/detail",
+            "props": {
+              "text_key": "ui.build.detail",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "build_place"
+                  }
+                },
+                "path": "build/column/buttons/place",
+                "props": {
+                  "text_key": "ui.build.place"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "build/column/buttons/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "build/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "build/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "build",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "build",
+  "source_hash": "5e6ba7187134763667b27313367dd611953075fd7cfc79b8edac798be4e2be7a",
+  "text_keys": [
+    "ui.build.detail",
+    "ui.build.place",
+    "ui.build.title",
+    "ui.close"
+  ],
+  "theme_id": "default"
+}

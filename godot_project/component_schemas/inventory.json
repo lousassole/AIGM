@@ -1,0 +1,62 @@
+{
+  "component_type": "inventory",
+  "version": 2,
+  "description": "Carried items and worn equipment. With an inventory rules module, items sit on a grid shaped by their art (docs/INVENTORY.md).",
+  "fields": {
+    "slot_capacity": {
+      "type": "integer",
+      "default": 20,
+      "min": 0
+    },
+    "weight_capacity": {
+      "type": "number",
+      "default": 100.0,
+      "min": 0
+    },
+    "items": {
+      "type": "array",
+      "default": []
+    },
+    "can_equip": {
+      "type": "boolean",
+      "default": true
+    },
+    "module": {
+      "type": "string",
+      "default": "",
+      "description": "Inventory rules module id; empty: the sheet system's, then the player's system's; none: a plain list."
+    },
+    "grid": {
+      "type": "array",
+      "default": [],
+      "description": "[width, height] in cells, overriding the module's pack size (chests, corpses)."
+    },
+    "equipped": {
+      "type": "object",
+      "default": {}
+    },
+    "loot_table": {
+      "type": "string",
+      "default": "",
+      "description": "A container's loot table, rolled once on first opening."
+    },
+    "filled": {
+      "type": "boolean",
+      "default": false
+    },
+    "outfit": {
+      "type": "array",
+      "description": "Pieces worn on first appearance: [{base, side?, chance?, tier?}] from the sheet system's items module."
+    },
+    "outfit_level": {
+      "type": "integer",
+      "min": 1,
+      "description": "Item level of the outfit; default the sheet's level."
+    },
+    "dressed": {
+      "type": "boolean",
+      "description": "Whether the outfit was put on (saved)."
+    }
+  },
+  "allow_extra_fields": false
+}

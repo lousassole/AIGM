@@ -1,0 +1,79 @@
+{
+ "template_id": "nocturne_courtier",
+ "system_id": "gothic_nocturne",
+ "name": "Night courtier",
+ "archetype": "courtier",
+ "description": "An old schemer of the night court, charming and patient.",
+ "level": [
+  1,
+  1
+ ],
+ "skills": {
+  "pick": [
+   "persuasion",
+   "awareness"
+  ],
+  "ranks": [
+   1,
+   3
+  ]
+ },
+ "appearance_tags": {
+  "allow": [
+   "gothic"
+  ],
+  "block": []
+ },
+ "detail": {
+  "facets": {
+   "warmth": [
+    55,
+    90
+   ],
+   "candor": [
+    5,
+    35
+   ],
+   "confidence": [
+    60,
+    95
+   ]
+  },
+  "values": {
+   "cunning": [
+    20,
+    50
+   ],
+   "decorum": [
+    20,
+    50
+   ]
+  },
+  "age": [
+   30,
+   300
+  ]
+ },
+ "blueprint_id": "guard_patrol",
+ "faction": "night_court",
+ "schedule": {
+  "routine": "courtier"
+ },
+ "goals": [
+  "gain a favor from someone powerful"
+ ],
+ "status": "submitted",
+ "author": "coding",
+ "approvals": {},
+ "global": null,
+ "history": [
+  {
+   "action": "drafted",
+   "by": "coding"
+  },
+  {
+   "action": "submitted",
+   "by": "coding"
+  }
+ ]
+}

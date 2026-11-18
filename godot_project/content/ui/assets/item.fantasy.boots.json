@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T02:16:41+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.boots",
+  "bytes": 196,
+  "file": "assets/ui/item.fantasy.boots.png",
+  "format": "png",
+  "height": 40,
+  "history": [
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "c2c2c2c2c2c0ccc0",
+    "mirror": "34343434b4b40404",
+    "probes": [
+      "92929292928088a0",
+      "9292929292928c80"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T02:16:41+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "9d5097f7594869ebbb34bb0930011b00f339b4d84ffa12dbf523876b879b0b23",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 32
+}

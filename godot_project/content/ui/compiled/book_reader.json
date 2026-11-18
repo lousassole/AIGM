@@ -1,0 +1,191 @@
+{
+  "actions": [
+    "close_screen",
+    "lore_next_page",
+    "lore_prev_page"
+  ],
+  "assets": [],
+  "bindings": [
+    "lore.book.page",
+    "lore.book.page_count",
+    "lore.book.page_number",
+    "lore.book.title"
+  ],
+  "format": 1,
+  "initial_focus": "book_reader/column/actions/next",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "bind": {
+              "title": "lore.book.title"
+            },
+            "path": "book_reader/column/title",
+            "props": {
+              "text_key": "ui.book.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "bind": {
+                  "text": "lore.book.page"
+                },
+                "layout": {
+                  "expand_h": true,
+                  "min_size": [
+                    400,
+                    0
+                  ]
+                },
+                "path": "book_reader/column/page/text",
+                "props": {
+                  "text_key": "ui.book.page",
+                  "wrap": true
+                },
+                "style": {
+                  "color": "#e8e6df",
+                  "font_size": 18
+                },
+                "type": "label"
+              }
+            ],
+            "layout": {
+              "expand_v": true,
+              "min_size": [
+                420,
+                200
+              ]
+            },
+            "path": "book_reader/column/page",
+            "type": "scroll"
+          },
+          {
+            "bind": {
+              "count": "lore.book.page_count",
+              "number": "lore.book.page_number"
+            },
+            "path": "book_reader/column/counter",
+            "props": {
+              "align": "center",
+              "text_key": "ui.book.counter"
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "lore_prev_page"
+                  }
+                },
+                "path": "book_reader/column/actions/prev",
+                "props": {
+                  "text_key": "ui.book.prev"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "lore_next_page"
+                  }
+                },
+                "path": "book_reader/column/actions/next",
+                "props": {
+                  "text_key": "ui.book.next"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "book_reader/column/actions/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "book_reader/column/actions",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "book_reader/column",
+        "props": {
+          "separation": 8
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "book_reader",
+    "props": {
+      "padding": 12
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "book_reader",
+  "source_hash": "77eec2001b307ada380e85ca33d87503459338f12d6f0d50eb27c3987c7c4304",
+  "text_keys": [
+    "ui.book.counter",
+    "ui.book.next",
+    "ui.book.page",
+    "ui.book.prev",
+    "ui.book.title",
+    "ui.close"
+  ],
+  "theme_id": "default"
+}

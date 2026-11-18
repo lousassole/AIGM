@@ -1,0 +1,35 @@
+{
+  "component_type": "ai_behavior",
+  "version": 1,
+  "description": "AI behavior profile and perception parameters.",
+  "fields": {
+    "behavior": {
+      "type": "enum",
+      "options": [
+        "passive",
+        "guard",
+        "patrol",
+        "aggressive",
+        "flee",
+        "wander",
+        "custom"
+      ],
+      "default": "passive"
+    },
+    "perception_range": {
+      "type": "number",
+      "default": 10.0,
+      "min": 0
+    },
+    "memory_seconds": {
+      "type": "number",
+      "default": 5.0,
+      "min": 0
+    },
+    "behavior_profile": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "allow_extra_fields": false
+}

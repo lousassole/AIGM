@@ -1,0 +1,99 @@
+{
+  "actions": [
+    "close_screen",
+    "open_book"
+  ],
+  "assets": [],
+  "bindings": [
+    "lore.books.list"
+  ],
+  "format": 1,
+  "initial_focus": "library/column/list",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "library/column/heading",
+            "props": {
+              "text_key": "ui.library"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "items": "lore.books.list"
+            },
+            "layout": {
+              "expand_v": true,
+              "min_size": [
+                320,
+                180
+              ]
+            },
+            "on": {
+              "selected": {
+                "action": "open_book"
+              }
+            },
+            "path": "library/column/list",
+            "type": "item_list"
+          },
+          {
+            "on": {
+              "pressed": {
+                "action": "close_screen"
+              }
+            },
+            "path": "library/column/close",
+            "props": {
+              "text_key": "ui.close"
+            },
+            "style": {
+              "background": "#2b4034",
+              "border_color": "#58705f",
+              "border_width": 1,
+              "color": "#e8e6df",
+              "font_size": 18,
+              "radius": 3
+            },
+            "type": "button"
+          }
+        ],
+        "path": "library/column",
+        "props": {
+          "separation": 8
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "library",
+    "props": {
+      "padding": 12
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "library",
+  "source_hash": "fcb041efcba15a1bea91e9fde2bd3982de962f9ea13cb0575dc051ca0c95add2",
+  "text_keys": [
+    "ui.close",
+    "ui.library"
+  ],
+  "theme_id": "default"
+}

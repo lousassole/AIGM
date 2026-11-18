@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T14:07:53+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.bedroll",
+  "bytes": 421,
+  "file": "assets/ui/item.fantasy.bedroll.png",
+  "format": "png",
+  "height": 16,
+  "history": [
+    {
+      "at": "2026-11-18T14:07:53+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T14:07:53+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "c4c4c44444c4c4c4",
+    "mirror": "c4c4c44444c4c4c4",
+    "probes": [
+      "d4d4d4d4d4d4d4d4",
+      "9696969696969696"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T14:07:53+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "d0b1d2625ddc2feedd28b46712498104b91ceb90985ab178002660b34750319b",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 40
+}

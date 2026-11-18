@@ -1,0 +1,112 @@
+{
+  "kind": "screen",
+  "id": "build",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "Building: every piece with its cost, greyed with what is missing; Place starts build mode, where a ghost shows where the piece fits (docs/BUILDING.md).",
+  "initial_focus": "build/column/pieces",
+  "root": {
+    "id": "build",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.build.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "pieces",
+            "type": "item_list",
+            "layout": {
+              "min_size": [
+                560,
+                260
+              ]
+            },
+            "bind": {
+              "items": "build.pieces"
+            },
+            "on": {
+              "selected": {
+                "action": "build_choose"
+              }
+            }
+          },
+          {
+            "id": "detail",
+            "type": "label",
+            "props": {
+              "text_key": "ui.build.detail",
+              "wrap": true
+            },
+            "bind": {
+              "detail": "build.detail"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "place",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.build.place"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "build_place"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

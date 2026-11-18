@@ -1,0 +1,88 @@
+{
+  "entity_id": "guard_sentinel",
+  "name": "Guard Sentinel",
+  "components": [
+    {
+      "type": "faction",
+      "values": {
+        "faction_id": "town_guard",
+        "relationships": {
+          "bandits": "hostile",
+          "townsfolk": "friendly"
+        }
+      }
+    },
+    {
+      "type": "health",
+      "values": {
+        "max_health": 80,
+        "current_health": 80
+      }
+    },
+    {
+      "type": "perception",
+      "values": {
+        "detection_range": 14,
+        "target_group": "actors",
+        "require_line_of_sight": true
+      }
+    },
+    {
+      "type": "navigation",
+      "values": {
+        "agent_path": "NavigationAgent3D",
+        "speed": 3.5,
+        "stop_distance": 1.4
+      }
+    },
+    {
+      "type": "combat",
+      "values": {
+        "attack_power": 12,
+        "attack_range": 1.8,
+        "attack_cooldown": 1.2,
+        "targeting": "hostile"
+      }
+    },
+    {
+      "type": "state_machine",
+      "values": {
+        "initial_state": "patrol",
+        "states": {
+          "patrol": {
+            "action": {
+              "type": "stop_navigation"
+            }
+          },
+          "chase": {
+            "action": {
+              "type": "navigate_to_target"
+            }
+          },
+          "engage": {
+            "action": {
+              "type": "attack_target"
+            }
+          }
+        },
+        "transitions": [
+          {
+            "from": "patrol",
+            "event": "target_detected",
+            "to": "chase"
+          },
+          {
+            "from": "chase",
+            "event": "destination_reached",
+            "to": "engage"
+          },
+          {
+            "from": "engage",
+            "event": "target_lost",
+            "to": "patrol"
+          }
+        ]
+      }
+    }
+  ]
+}

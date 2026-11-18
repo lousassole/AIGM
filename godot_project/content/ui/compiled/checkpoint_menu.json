@@ -1,0 +1,142 @@
+{
+  "actions": [
+    "close_screen",
+    "request_checkpoint",
+    "restore_checkpoint"
+  ],
+  "assets": [
+    {
+      "file": "assets/ui/ui.icon.save.png",
+      "format": "png",
+      "id": "ui.icon.save",
+      "kind": "icon",
+      "sha256": "455445d503b04dd796fed592af3bcacd416ee73d802ae66dd388680dd2cbebae"
+    }
+  ],
+  "bindings": [
+    "checkpoints.list"
+  ],
+  "format": 1,
+  "initial_focus": "checkpoint_menu/column/list",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "checkpoint_menu/column/heading",
+            "props": {
+              "text_key": "ui.checkpoints"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "items": "checkpoints.list"
+            },
+            "layout": {
+              "expand_v": true,
+              "min_size": [
+                320,
+                180
+              ]
+            },
+            "on": {
+              "selected": {
+                "action": "restore_checkpoint"
+              }
+            },
+            "path": "checkpoint_menu/column/list",
+            "type": "item_list"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "request_checkpoint",
+                    "args": {
+                      "label": "menu"
+                    }
+                  }
+                },
+                "path": "checkpoint_menu/column/actions/save",
+                "props": {
+                  "icon": "ui.icon.save",
+                  "text_key": "ui.checkpoint.save"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "checkpoint_menu/column/actions/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "checkpoint_menu/column/actions",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "checkpoint_menu/column",
+        "props": {
+          "separation": 8
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "checkpoint_menu",
+    "props": {
+      "padding": 12
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "checkpoint_menu",
+  "source_hash": "324b550b43aaf5779302b8b900959973cab7b02a62e5fe3807e1c463701c55f9",
+  "text_keys": [
+    "ui.checkpoint.save",
+    "ui.checkpoints",
+    "ui.close"
+  ],
+  "theme_id": "default"
+}

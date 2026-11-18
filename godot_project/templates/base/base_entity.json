@@ -1,0 +1,43 @@
+{
+  "template_id": "base_entity",
+  "category": "base",
+  "version": 1,
+  "description": "Universal base for every generated game object.",
+  "allow_extra_fields": true,
+  "fields": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "description": "Display name."
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "tags": {
+      "type": "array",
+      "items": "string",
+      "default": []
+    },
+    "rarity": {
+      "type": "enum",
+      "options": [
+        "common",
+        "uncommon",
+        "rare",
+        "epic",
+        "legendary",
+        "unique"
+      ],
+      "default": "common"
+    },
+    "assets": {
+      "type": "object",
+      "default": {}
+    },
+    "metadata": {
+      "type": "object",
+      "default": {}
+    }
+  }
+}

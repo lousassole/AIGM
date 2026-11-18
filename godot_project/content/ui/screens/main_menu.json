@@ -1,0 +1,197 @@
+{
+  "kind": "screen",
+  "id": "main_menu",
+  "version": 1,
+  "theme": "default",
+  "layer": 70,
+  "modal": true,
+  "description": "The title screen: start a game, continue the latest save, load, profiles, settings, controls, quit (docs/MENUS.md).",
+  "initial_focus": "main_menu/column/top/continue",
+  "root": {
+    "id": "main_menu",
+    "type": "panel",
+    "props": {
+      "padding": 12
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 8
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.menu.title"
+            },
+            "bind": {
+              "title": "menu.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "subtitle",
+            "type": "label",
+            "props": {
+              "text_key": "ui.menu.subtitle"
+            },
+            "bind": {
+              "subtitle": "menu.subtitle"
+            },
+            "style": {
+              "variant": "muted"
+            }
+          },
+          {
+            "id": "top",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "continue",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.continue"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_continue"
+                  }
+                }
+              },
+              {
+                "id": "load",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.load"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_load"
+                  }
+                }
+              },
+              {
+                "id": "profiles",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.profiles"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_profiles"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "games",
+            "type": "item_list",
+            "layout": {
+              "min_size": [
+                420,
+                70
+              ]
+            },
+            "bind": {
+              "items": "menu.games"
+            },
+            "on": {
+              "selected": {
+                "action": "menu_game"
+              }
+            }
+          },
+          {
+            "id": "start",
+            "type": "button",
+            "props": {
+              "text_key": "ui.menu.start"
+            },
+            "on": {
+              "pressed": {
+                "action": "menu_start"
+              }
+            }
+          },
+          {
+            "id": "bottom",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "settings",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.settings"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_settings"
+                  }
+                }
+              },
+              {
+                "id": "controls",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.controls"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_controls"
+                  }
+                }
+              },
+              {
+                "id": "quit",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.quit"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_quit"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.menu.message",
+              "wrap": true
+            },
+            "bind": {
+              "message": "menu.message"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "layout": {
+              "min_size": [
+                420,
+                0
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

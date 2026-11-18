@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T02:16:41+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.longsword",
+  "bytes": 464,
+  "file": "assets/ui/item.fantasy.longsword.png",
+  "format": "png",
+  "height": 104,
+  "history": [
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "4c9696969616328e",
+    "mirror": "0c9696969616328e",
+    "probes": [
+      "469696969696b231",
+      "9696969696969231"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T02:16:41+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "20021ee85d859c1ab74972fb23575d74fd9f47e1458176badcf4925fe141f992",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 24
+}

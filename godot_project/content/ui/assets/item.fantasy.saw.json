@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T14:07:53+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.saw",
+  "bytes": 323,
+  "file": "assets/ui/item.fantasy.saw.png",
+  "format": "png",
+  "height": 16,
+  "history": [
+    {
+      "at": "2026-11-18T14:07:53+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T14:07:53+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "c606364616fee606",
+    "mirror": "9c9f939197809095",
+    "probes": [
+      "030ff3030bfff307",
+      "0b3bcb0b0bfffb03"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T14:07:53+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "608b59a3b3e45c4409a8fe07edbe36ce710493fe228eefce48ed79dfd4a25188",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 48
+}

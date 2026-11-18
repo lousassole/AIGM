@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T02:16:41+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.street.mono_blade",
+  "bytes": 326,
+  "file": "assets/ui/item.street.mono_blade.png",
+  "format": "png",
+  "height": 80,
+  "history": [
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "8e968e0ece4d6969",
+    "mirror": "8e968e8e8c4d6969",
+    "probes": [
+      "9696868e8e4f6969",
+      "96969686868e6868"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T02:16:41+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "aceb505c47fd83b3cd1fd7781741675f516c7de98ed28cce42a58c449b33e73e",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "street"
+  ],
+  "width": 16
+}

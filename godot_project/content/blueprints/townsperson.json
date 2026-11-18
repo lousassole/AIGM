@@ -1,0 +1,81 @@
+{
+  "blueprint_id": "townsperson",
+  "blueprint_kind": "prefab",
+  "version": 1,
+  "dimension": "2d",
+  "parameters": {
+    "health": {
+      "type": "number",
+      "default": 40,
+      "min": 1
+    },
+    "faction": {
+      "type": "string",
+      "default": "townsfolk"
+    }
+  },
+  "components": [
+    {
+      "type": "health",
+      "component_id": "health",
+      "values": {
+        "max_health": 40
+      }
+    },
+    {
+      "type": "movement",
+      "component_id": "movement",
+      "values": {
+        "speed": 70
+      }
+    },
+    {
+      "type": "faction",
+      "component_id": "faction",
+      "values": {
+        "faction_id": "townsfolk",
+        "relationships": {
+          "raiders": "hostile"
+        }
+      }
+    },
+    {
+      "type": "perception",
+      "component_id": "perception",
+      "values": {
+        "detection_range": 160,
+        "target_group": "actors"
+      }
+    },
+    {
+      "type": "combat",
+      "component_id": "combat",
+      "values": {
+        "attack_power": 3,
+        "attack_range": 46,
+        "targeting": "hostile"
+      }
+    },
+    {
+      "type": "state_machine",
+      "component_id": "state_machine",
+      "values": {
+        "initial_state": "patrol",
+        "attack_range": 46
+      }
+    },
+    {
+      "type": "dialogue",
+      "component_id": "dialogue",
+      "values": {
+        "repeatable": true
+      }
+    }
+  ],
+  "children": [],
+  "references": [],
+  "metadata": {
+    "runtime_scene": "res://scenes/guard.tscn",
+    "role": "townsperson"
+  }
+}

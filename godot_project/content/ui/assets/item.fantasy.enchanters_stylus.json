@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T14:07:53+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.enchanters_stylus",
+  "bytes": 189,
+  "file": "assets/ui/item.fantasy.enchanters_stylus.png",
+  "format": "png",
+  "height": 32,
+  "history": [
+    {
+      "at": "2026-11-18T14:07:53+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T14:07:53+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "2626262626262602",
+    "mirror": "9a9a9a9a9a9a9ab0",
+    "probes": [
+      "0202020202020202",
+      "0202020202020202"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T14:07:53+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "07b27814eeed68e4e3863a60cad7ad389a5086e78b611fc61abb6e2d8d8e9777",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 8
+}

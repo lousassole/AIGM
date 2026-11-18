@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T14:41:40+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.raw_fish",
+  "bytes": 437,
+  "file": "assets/ui/item.fantasy.raw_fish.png",
+  "format": "png",
+  "height": 12,
+  "history": [
+    {
+      "at": "2026-11-18T14:41:40+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T14:41:40+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "e21c2c45650c1cc2",
+    "mirror": "98c7c35159c7c7b0",
+    "probes": [
+      "181e66868e661e1c",
+      "191e668a0602461e"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T14:41:40+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "242e36eab02d520c2c3cff0de9600dec977b60a6ed67e2008d3e7492999c62ca",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 24
+}

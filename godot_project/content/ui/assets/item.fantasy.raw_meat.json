@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T14:41:40+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.raw_meat",
+  "bytes": 451,
+  "file": "assets/ui/item.fantasy.raw_meat.png",
+  "format": "png",
+  "height": 16,
+  "history": [
+    {
+      "at": "2026-11-18T14:41:40+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T14:41:40+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "62e18851508cd162",
+    "mirror": "3178e271f1ca7439",
+    "probes": [
+      "e1e008090924d8e1",
+      "e0844809090224d8"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T14:41:40+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "8135593f471589187d7cca153054edbfc2335b78875bb385332cb899710b9a99",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 24
+}

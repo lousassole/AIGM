@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T20:04:47+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.greave",
+  "bytes": 348,
+  "file": "assets/ui/item.fantasy.greave.png",
+  "format": "png",
+  "height": 48,
+  "history": [
+    {
+      "at": "2026-11-17T20:04:47+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T20:04:47+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "1333333333333313",
+    "mirror": "3733333333333337",
+    "probes": [
+      "1111111111111111",
+      "5252525252525252"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T20:04:47+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "2d2e7c948a221879f1d6b0cdd10ef8751a0a0fb0028156e86c7f94802bd91783",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 24
+}

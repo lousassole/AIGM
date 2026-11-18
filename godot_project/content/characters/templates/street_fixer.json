@@ -1,0 +1,71 @@
+{
+ "template_id": "street_fixer",
+ "system_id": "neon_street",
+ "name": "Street fixer",
+ "archetype": "fixer",
+ "description": "Knows everyone, owes everyone, trusts no one.",
+ "level": [
+  1,
+  2
+ ],
+ "skills": {
+  "pick": [
+   "perception",
+   "handgun"
+  ],
+  "ranks": [
+   2,
+   4
+  ]
+ },
+ "appearance_tags": {
+  "allow": [
+   "street"
+  ],
+  "block": []
+ },
+ "detail": {
+  "facets": {
+   "greed": [
+    55,
+    95
+   ],
+   "gregariousness": [
+    55,
+    95
+   ]
+  },
+  "values": {
+   "commerce": [
+    20,
+    50
+   ]
+  }
+ },
+ "blueprint_id": "guard_patrol",
+ "faction": "fixers",
+ "schedule": {
+  "routine": "fixer"
+ },
+ "goals": [
+  "broker one more deal"
+ ],
+ "gear": [
+  "burner phone",
+  "pistol"
+ ],
+ "status": "submitted",
+ "author": "coding",
+ "approvals": {},
+ "global": null,
+ "history": [
+  {
+   "action": "drafted",
+   "by": "coding"
+  },
+  {
+   "action": "submitted",
+   "by": "coding"
+  }
+ ]
+}

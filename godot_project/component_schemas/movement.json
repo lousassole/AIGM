@@ -1,0 +1,44 @@
+{
+  "component_type": "movement",
+  "version": 1,
+  "description": "Movement capabilities and locomotion tuning.",
+  "fields": {
+    "mode": {
+      "type": "enum",
+      "options": [
+        "static",
+        "ground",
+        "flying",
+        "swimming",
+        "physics"
+      ],
+      "default": "ground"
+    },
+    "speed": {
+      "type": "number",
+      "default": 5.0,
+      "min": 0
+    },
+    "acceleration": {
+      "type": "number",
+      "default": 20.0,
+      "min": 0
+    },
+    "can_jump": {
+      "type": "boolean",
+      "default": false
+    },
+    "jump_velocity": {
+      "type": "number",
+      "default": 8.0,
+      "min": 0
+    },
+    "collision_radius": {
+      "type": "number",
+      "default": 10.0,
+      "min": 0,
+      "description": "Body radius for wall collision; 0 lets the body pass through walls."
+    }
+  },
+  "allow_extra_fields": false
+}

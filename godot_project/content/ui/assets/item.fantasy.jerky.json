@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T14:41:40+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.jerky",
+  "bytes": 395,
+  "file": "assets/ui/item.fantasy.jerky.png",
+  "format": "png",
+  "height": 16,
+  "history": [
+    {
+      "at": "2026-11-18T14:41:40+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T14:41:40+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "66e188a4a498e162",
+    "mirror": "9978e6d2d2e678b9",
+    "probes": [
+      "e3e08c424284e0e1",
+      "e18c4682024284f0"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T14:41:40+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "73cfa9c931acbb0b79531325f49bdccca209bc01489ed4ea0bd81472451667f3",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 24
+}

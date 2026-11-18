@@ -1,0 +1,95 @@
+{
+ "format": 1,
+ "description": "The title screen, pause menu, and settings (docs/MENUS.md). The GM edits the games the title screen starts and the settings players see. Settings with scope machine (video) apply to the computer; the rest belong to the active profile.",
+ "title": "Godot Game Master",
+ "subtitle": "A starter for worlds a game master runs",
+ "title_scene": "res://scenes/main_menu.tscn",
+ "games": [
+  {
+   "id": "open_world",
+   "name": "New adventure (open world)",
+   "scene": "res://scenes/open_world.tscn"
+  },
+  {
+   "id": "raider_camp",
+   "name": "The Raider Camp (short scenario)",
+   "scene": "res://scenes/vertical_slice.tscn"
+  }
+ ],
+ "settings": [
+  {
+   "id": "master_volume",
+   "name": "Master volume",
+   "kind": "percent",
+   "default": 80,
+   "step": 10,
+   "bus": "Master",
+   "scope": "profile"
+  },
+  {
+   "id": "music_volume",
+   "name": "Music volume",
+   "kind": "percent",
+   "default": 70,
+   "step": 10,
+   "bus": "Music",
+   "scope": "profile"
+  },
+  {
+   "id": "effects_volume",
+   "name": "Effects volume",
+   "kind": "percent",
+   "default": 80,
+   "step": 10,
+   "bus": "Effects",
+   "scope": "profile"
+  },
+  {
+   "id": "voice_volume",
+   "name": "Voice volume",
+   "kind": "percent",
+   "default": 90,
+   "step": 10,
+   "bus": "Voice",
+   "scope": "profile"
+  },
+  {
+   "id": "fullscreen",
+   "name": "Fullscreen",
+   "kind": "toggle",
+   "default": false,
+   "apply": "fullscreen",
+   "scope": "machine"
+  },
+  {
+   "id": "vsync",
+   "name": "Vertical sync",
+   "kind": "toggle",
+   "default": true,
+   "apply": "vsync",
+   "scope": "machine"
+  },
+  {
+   "id": "ui_scale",
+   "name": "Interface size",
+   "kind": "choice",
+   "default": 1.0,
+   "options": [
+    0.75,
+    1.0,
+    1.25,
+    1.5
+   ],
+   "apply": "ui_scale",
+   "scope": "profile"
+  },
+  {
+   "id": "show_needs",
+   "name": "Show needs on the HUD",
+   "kind": "toggle",
+   "default": true,
+   "apply": "flag",
+   "scope": "profile"
+  }
+ ]
+}

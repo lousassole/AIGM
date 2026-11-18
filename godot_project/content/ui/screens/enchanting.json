@@ -1,0 +1,222 @@
+{
+  "kind": "screen",
+  "id": "enchanting",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "Enchanting and infusing: choose a carried item, then a known effect (enchant, at an enchanter) or a potion (infuse); the same crafted effect stacks in layers. Disenchant a magic item to learn its effects, or mark one item and fuse its crafted effects into another (docs/CRAFTING.md).",
+  "initial_focus": "enchanting/column/row/items",
+  "root": {
+    "id": "enchanting",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.enchanting.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "row",
+            "type": "hbox",
+            "props": {
+              "separation": 10
+            },
+            "children": [
+              {
+                "id": "items",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    300,
+                    190
+                  ]
+                },
+                "bind": {
+                  "items": "enchant.items"
+                },
+                "on": {
+                  "selected": {
+                    "action": "enchant_item"
+                  }
+                }
+              },
+              {
+                "id": "known",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    190,
+                    190
+                  ]
+                },
+                "bind": {
+                  "items": "enchant.known"
+                },
+                "on": {
+                  "selected": {
+                    "action": "enchant_effect"
+                  }
+                }
+              },
+              {
+                "id": "potions",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    220,
+                    190
+                  ]
+                },
+                "bind": {
+                  "items": "enchant.potions"
+                },
+                "on": {
+                  "selected": {
+                    "action": "enchant_potion"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "preview",
+            "type": "label",
+            "props": {
+              "text_key": "ui.enchanting.preview",
+              "wrap": true
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            },
+            "bind": {
+              "preview": "enchant.preview"
+            }
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.enchanting.message",
+              "wrap": true
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            },
+            "bind": {
+              "message": "enchant.message"
+            },
+            "style": {
+              "variant": "muted"
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 10
+            },
+            "children": [
+              {
+                "id": "enchant",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.enchanting.enchant"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "enchant_apply"
+                  }
+                }
+              },
+              {
+                "id": "infuse",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.enchanting.infuse"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "enchant_infuse"
+                  }
+                }
+              },
+              {
+                "id": "disenchant",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.enchanting.disenchant"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "enchant_disenchant"
+                  }
+                }
+              },
+              {
+                "id": "mark",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.enchanting.mark"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "enchant_mark"
+                  }
+                }
+              },
+              {
+                "id": "fuse",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.enchanting.fuse"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "enchant_fuse"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

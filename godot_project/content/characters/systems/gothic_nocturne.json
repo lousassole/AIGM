@@ -1,0 +1,305 @@
+{
+ "system_id": "gothic_nocturne",
+ "format": 1,
+ "name": "Gothic nocturne",
+ "description": "Nine attributes rated in dots from 1 to 5, pools of ten-sided dice counting successes. Hunger, humanity, and old grudges in the night.",
+ "attributes": [
+  {
+   "id": "strength",
+   "name": "Strength",
+   "min": 1,
+   "max": 5,
+   "group": "physical"
+  },
+  {
+   "id": "dexterity",
+   "name": "Dexterity",
+   "min": 1,
+   "max": 5,
+   "group": "physical"
+  },
+  {
+   "id": "stamina",
+   "name": "Stamina",
+   "min": 1,
+   "max": 5,
+   "group": "physical"
+  },
+  {
+   "id": "charisma",
+   "name": "Charisma",
+   "min": 1,
+   "max": 5,
+   "group": "social"
+  },
+  {
+   "id": "manipulation",
+   "name": "Manipulation",
+   "min": 1,
+   "max": 5,
+   "group": "social"
+  },
+  {
+   "id": "composure",
+   "name": "Composure",
+   "min": 1,
+   "max": 5,
+   "group": "social"
+  },
+  {
+   "id": "intelligence",
+   "name": "Intelligence",
+   "min": 1,
+   "max": 5,
+   "group": "mental"
+  },
+  {
+   "id": "wits",
+   "name": "Wits",
+   "min": 1,
+   "max": 5,
+   "group": "mental"
+  },
+  {
+   "id": "resolve",
+   "name": "Resolve",
+   "min": 1,
+   "max": 5,
+   "group": "mental"
+  }
+ ],
+ "generation": {
+  "method": "array",
+  "values": [
+   4,
+   3,
+   3,
+   3,
+   2,
+   2,
+   2,
+   2,
+   1
+  ],
+  "pool": 0,
+  "cap": 5,
+  "floor": 1
+ },
+ "skills": [
+  {
+   "id": "brawl",
+   "attribute": "strength"
+  },
+  {
+   "id": "athletics",
+   "attribute": "dexterity"
+  },
+  {
+   "id": "stealth",
+   "attribute": "dexterity"
+  },
+  {
+   "id": "larceny",
+   "attribute": "dexterity"
+  },
+  {
+   "id": "intimidation",
+   "attribute": "charisma"
+  },
+  {
+   "id": "persuasion",
+   "attribute": "charisma"
+  },
+  {
+   "id": "subterfuge",
+   "attribute": "manipulation"
+  },
+  {
+   "id": "etiquette",
+   "attribute": "composure"
+  },
+  {
+   "id": "awareness",
+   "attribute": "wits"
+  },
+  {
+   "id": "investigation",
+   "attribute": "intelligence"
+  },
+  {
+   "id": "occult",
+   "attribute": "intelligence"
+  },
+  {
+   "id": "medicine",
+   "attribute": "intelligence"
+  }
+ ],
+ "max_skill_rank": 5,
+ "archetypes": [
+  {
+   "id": "elder",
+   "name": "Elder",
+   "priorities": [
+    "composure",
+    "manipulation",
+    "intelligence"
+   ],
+   "skills": [
+    "etiquette",
+    "occult",
+    "subterfuge"
+   ],
+   "gifts": [
+    "Command",
+    "Veil"
+   ]
+  },
+  {
+   "id": "brute",
+   "name": "Brute",
+   "priorities": [
+    "strength",
+    "stamina",
+    "resolve"
+   ],
+   "skills": [
+    "brawl",
+    "intimidation",
+    "athletics"
+   ],
+   "gifts": [
+    "Fortitude",
+    "Swiftness"
+   ]
+  },
+  {
+   "id": "courtier",
+   "name": "Courtier",
+   "priorities": [
+    "charisma",
+    "manipulation",
+    "composure"
+   ],
+   "skills": [
+    "persuasion",
+    "etiquette",
+    "subterfuge"
+   ],
+   "gifts": [
+    "Allure",
+    "Command"
+   ]
+  },
+  {
+   "id": "seer",
+   "name": "Seer",
+   "priorities": [
+    "wits",
+    "intelligence",
+    "resolve"
+   ],
+   "skills": [
+    "awareness",
+    "occult",
+    "investigation"
+   ],
+   "gifts": [
+    "Sight",
+    "Mend"
+   ]
+  },
+  {
+   "id": "shadow",
+   "name": "Shadow",
+   "priorities": [
+    "dexterity",
+    "wits",
+    "composure"
+   ],
+   "skills": [
+    "stealth",
+    "larceny",
+    "awareness"
+   ],
+   "gifts": [
+    "Veil",
+    "Swiftness"
+   ]
+  }
+ ],
+ "trackers": [
+  {
+   "id": "hunger",
+   "name": "Hunger",
+   "min": 0,
+   "max": 5,
+   "start": 1
+  },
+  {
+   "id": "humanity",
+   "name": "Humanity",
+   "min": 0,
+   "max": 10,
+   "start": 7
+  },
+  {
+   "id": "willpower",
+   "name": "Willpower",
+   "min": 0,
+   "max": 10,
+   "start_formula": "composure + resolve"
+  }
+ ],
+ "derived": {
+  "health_track": "stamina + 3",
+  "defense": "max(dexterity, wits)"
+ },
+ "components": {
+  "health.max_health": "health_track*12",
+  "movement.speed": "75 + dexterity*8",
+  "combat.attack_power": "4 + strength*2 + brawl",
+  "perception.detection_range": "160 + wits*30"
+ },
+ "checks": {
+  "style": "pool",
+  "sides": 10,
+  "success_at": 6,
+  "double_at": 10,
+  "default_difficulty": 2
+ },
+ "advancement": {
+  "model": "spend",
+  "costs": {
+   "attribute": "new*5",
+   "skill": "new*3"
+  },
+  "awards": {
+   "quest": 3,
+   "foe": 1,
+   "check": 0
+  },
+  "skill_choice": "any",
+  "approval": "auto"
+ },
+ "reflex_lines": {
+  "cheerful": [
+   "How delightful.",
+   "Do come closer."
+  ],
+  "neutral": [
+   "Speak.",
+   "You are out late."
+  ],
+  "curt": [
+   "Begone.",
+   "Not tonight."
+  ],
+  "pained": [
+   "Hss!"
+  ],
+  "subdued": [
+   "...the hunger gnaws."
+  ]
+ }
+}

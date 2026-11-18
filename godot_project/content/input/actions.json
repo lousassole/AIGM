@@ -1,0 +1,268 @@
+{
+  "format": 1,
+  "app_id": 480,
+  "default_set": "gameplay",
+  "menu_set": "menu",
+  "action_sets": {
+    "gameplay": {
+      "title": "Gameplay",
+      "sticks": {
+        "move": {
+          "title": "Move",
+          "mode": "joystick_move",
+          "godot": {
+            "left": "move_left",
+            "right": "move_right",
+            "up": "move_up",
+            "down": "move_down"
+          },
+          "keys": {
+            "left": [
+              "key:A",
+              "key:Left"
+            ],
+            "right": [
+              "key:D",
+              "key:Right"
+            ],
+            "up": [
+              "key:W",
+              "key:Up"
+            ],
+            "down": [
+              "key:S",
+              "key:Down"
+            ]
+          },
+          "pad": {
+            "left": [
+              "axis:0:-1"
+            ],
+            "right": [
+              "axis:0:1"
+            ],
+            "up": [
+              "axis:1:-1"
+            ],
+            "down": [
+              "axis:1:1"
+            ]
+          }
+        }
+      },
+      "triggers": {},
+      "buttons": {
+        "attack": {
+          "title": "Attack",
+          "keys": [
+            "key:Space",
+            "mouse:1"
+          ],
+          "pad": [
+            "button:0"
+          ]
+        },
+        "interact": {
+          "title": "Interact",
+          "keys": [
+            "key:E"
+          ],
+          "pad": [
+            "button:2"
+          ]
+        },
+        "save_game": {
+          "title": "Quick checkpoint",
+          "keys": [
+            "key:K"
+          ],
+          "pad": []
+        },
+        "load_game": {
+          "title": "Quick restore",
+          "keys": [
+            "key:L"
+          ],
+          "pad": []
+        },
+        "open_menu": {
+          "title": "Open menu",
+          "keys": [
+            "key:Escape"
+          ],
+          "pad": [
+            "button:6"
+          ]
+        },
+        "open_chat": {
+          "title": "Speak (chat)",
+          "keys": [
+            "key:T"
+          ],
+          "pad": []
+        },
+        "talk": {
+          "title": "Push to talk",
+          "keys": [
+            "key:V"
+          ],
+          "pad": [
+            "button:3"
+          ]
+        },
+        "open_character": {
+          "title": "Character creator",
+          "keys": [
+            "key:C"
+          ],
+          "pad": []
+        },
+        "open_map": {
+          "title": "World map",
+          "keys": [
+            "key:M"
+          ],
+          "pad": []
+        },
+        "open_quests": {
+          "title": "Quests",
+          "keys": [
+            "key:J"
+          ],
+          "pad": []
+        },
+        "open_inventory": {
+          "title": "Inventory",
+          "keys": [
+            "key:I"
+          ],
+          "pad": []
+        },
+        "open_sheet": {
+          "title": "Character sheet",
+          "keys": [
+            "key:P"
+          ],
+          "pad": []
+        },
+        "restyle_npc": {
+          "title": "Restyle NPC (GM tools)",
+          "keys": [
+            "key:R"
+          ],
+          "pad": []
+        },
+        "open_tuning": {
+          "title": "GM tuning",
+          "keys": [
+            "key:F10"
+          ],
+          "pad": []
+        },
+        "cast_spell": {
+          "title": "Cast spell",
+          "keys": [
+            "key:Q",
+            "mouse:2"
+          ],
+          "pad": [
+            "button:1"
+          ]
+        },
+        "open_spellbook": {
+          "title": "Spellbook",
+          "keys": [
+            "key:B"
+          ],
+          "pad": []
+        },
+        "open_rest": {
+          "title": "Rest",
+          "keys": [
+            "key:Z"
+          ],
+          "pad": []
+        },
+        "open_alchemy": {
+          "title": "Alchemy",
+          "keys": [
+            "key:H"
+          ],
+          "pad": []
+        },
+        "open_enchanting": {
+          "title": "Enchanting and infusing",
+          "keys": [
+            "key:N"
+          ],
+          "pad": []
+        },
+        "open_work": {
+          "title": "Work (world actions and recipes)",
+          "keys": [
+            "key:F"
+          ],
+          "pad": []
+        },
+        "open_build": {
+          "title": "Build",
+          "keys": [
+            "key:G"
+          ],
+          "pad": []
+        },
+        "rotate_piece": {
+          "title": "Turn the piece being built",
+          "keys": [
+            "key:X"
+          ],
+          "pad": []
+        }
+      }
+    },
+    "menu": {
+      "title": "Menus",
+      "sticks": {},
+      "triggers": {},
+      "buttons": {
+        "ui_up": {
+          "title": "Menu up"
+        },
+        "ui_down": {
+          "title": "Menu down"
+        },
+        "ui_left": {
+          "title": "Menu left"
+        },
+        "ui_right": {
+          "title": "Menu right"
+        },
+        "ui_accept": {
+          "title": "Menu accept"
+        },
+        "ui_cancel": {
+          "title": "Menu back"
+        },
+        "rotate_item_left": {
+          "title": "Turn item left",
+          "keys": [
+            "key:Z"
+          ],
+          "pad": [
+            "button:9"
+          ]
+        },
+        "rotate_item_right": {
+          "title": "Turn item right",
+          "keys": [
+            "key:X"
+          ],
+          "pad": [
+            "button:10"
+          ]
+        }
+      }
+    }
+  },
+  "layers": {}
+}

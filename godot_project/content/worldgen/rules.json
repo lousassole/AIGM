@@ -1,0 +1,554 @@
+{
+  "format": 1,
+  "region_size": 1024,
+  "cell": 32,
+  "biome_scale": 0.35,
+  "start_region": [
+    0,
+    0
+  ],
+  "biomes": {
+    "grassland": {
+      "noise": [
+        -1.0,
+        0.05
+      ],
+      "ground": "#5b7a3a",
+      "dungeon_chance": 0.1,
+      "scatter": [
+        {
+          "kind": "tree",
+          "size": [
+            64,
+            64
+          ],
+          "color": "#2f4f22",
+          "count": [
+            6,
+            12
+          ],
+          "min_spacing": 64
+        },
+        {
+          "kind": "rock",
+          "size": [
+            32,
+            32
+          ],
+          "color": "#6f6a60",
+          "count": [
+            2,
+            5
+          ],
+          "min_spacing": 32
+        }
+      ],
+      "encounters": [
+        {
+          "blueprint": "guard_patrol",
+          "count": [
+            0,
+            1
+          ],
+          "where": "open",
+          "min_spacing": 256
+        }
+      ],
+      "loot": [
+        {
+          "blueprint": "loot_cache",
+          "count": [
+            0,
+            1
+          ],
+          "where": "near_wall",
+          "min_spacing": 128
+        }
+      ]
+    },
+    "badlands": {
+      "noise": [
+        0.05,
+        1.01
+      ],
+      "ground": "#8a6f4a",
+      "dungeon_chance": 0.35,
+      "scatter": [
+        {
+          "kind": "boulder",
+          "size": [
+            96,
+            64
+          ],
+          "color": "#5a4a3c",
+          "count": [
+            3,
+            7
+          ],
+          "min_spacing": 96
+        },
+        {
+          "kind": "rock",
+          "size": [
+            32,
+            32
+          ],
+          "color": "#6f6a60",
+          "count": [
+            4,
+            8
+          ],
+          "min_spacing": 32
+        }
+      ],
+      "encounters": [
+        {
+          "blueprint": "guard_patrol",
+          "count": [
+            1,
+            2
+          ],
+          "where": "open",
+          "min_spacing": 256
+        }
+      ],
+      "loot": [
+        {
+          "blueprint": "loot_cache",
+          "count": [
+            0,
+            1
+          ],
+          "where": "near_wall",
+          "min_spacing": 128
+        }
+      ]
+    },
+    "highlands": {
+      "terrain_only": true,
+      "ground": "#6f6a5a",
+      "dungeon_chance": 0.3,
+      "scatter": [
+        {
+          "kind": "crag",
+          "size": [
+            96,
+            96
+          ],
+          "color": "#55504a",
+          "count": [
+            3,
+            6
+          ],
+          "min_spacing": 96
+        },
+        {
+          "kind": "rock",
+          "size": [
+            32,
+            32
+          ],
+          "color": "#6f6a60",
+          "count": [
+            8,
+            14
+          ],
+          "min_spacing": 32
+        }
+      ],
+      "encounters": [
+        {
+          "blueprint": "guard_patrol",
+          "count": [
+            0,
+            2
+          ],
+          "where": "open",
+          "min_spacing": 256
+        }
+      ],
+      "loot": [
+        {
+          "blueprint": "loot_cache",
+          "count": [
+            0,
+            2
+          ],
+          "where": "near_wall",
+          "min_spacing": 128
+        }
+      ]
+    }
+  },
+  "dungeon": {
+    "rooms": [
+      4,
+      7
+    ],
+    "room_size": [
+      4,
+      8
+    ],
+    "corridor_width": 2,
+    "wall_color": "#3a3330",
+    "floor_color": "#6b625a",
+    "encounters": [
+      {
+        "blueprint": "guard_patrol",
+        "count": [
+          2,
+          3
+        ],
+        "where": "room",
+        "min_spacing": 192
+      }
+    ],
+    "loot": [
+      {
+        "blueprint": "loot_cache",
+        "count": [
+          1,
+          2
+        ],
+        "where": "room",
+        "min_spacing": 128
+      }
+    ],
+    "locked_door_chance": 0.25,
+    "key_blueprint": "door_key",
+    "levels_below": [
+      0,
+      2
+    ],
+    "deep_encounters": [
+      {
+        "blueprint": "guard_patrol",
+        "count": [
+          1,
+          2
+        ],
+        "where": "room",
+        "min_spacing": 192
+      }
+    ],
+    "bottom_loot": [
+      {
+        "blueprint": "loot_cache",
+        "count": [
+          2,
+          3
+        ],
+        "where": "room",
+        "min_spacing": 96
+      }
+    ]
+  },
+  "lore": {
+    "enabled": true,
+    "map_units_per_region": 40,
+    "ruin_dungeon_chance": 0.85,
+    "lair_dungeon_chance": 0.7,
+    "settlement_encounters": [],
+    "beast_encounter": {
+      "blueprint": "guard_patrol",
+      "count": [
+        1,
+        1
+      ],
+      "where": "room",
+      "min_spacing": 64,
+      "faction": "beasts",
+      "name": "$beast_name the $beast_kind",
+      "lore_ref": "$beast",
+      "overrides": {
+        "health": {
+          "max_health": 320
+        },
+        "combat": {
+          "attack_power": 16
+        }
+      }
+    }
+  },
+  "settlement": {
+    "start_settlement": true,
+    "wild_chance": 0.06,
+    "faction": "townsfolk",
+    "names": [
+      "Oakvale",
+      "Stonebridge",
+      "Millbrook",
+      "Ashford",
+      "Redwater",
+      "Thornfield",
+      "Harrow's Rest",
+      "Greywell"
+    ],
+    "buildings": [
+      4,
+      7
+    ],
+    "wall_color": "#4a3b2e",
+    "floor_color": "#9a8466",
+    "road_color": "#8c7a5b",
+    "resident_name": "$site_name $role",
+    "fallback_blueprint": "townsperson",
+    "kinds": [
+      {
+        "kind": "house",
+        "name": "House",
+        "size": [
+          4,
+          6
+        ],
+        "weight": 4,
+        "residents": [
+          {
+            "role": "resident",
+            "template": "fantasy_townsfolk",
+            "count": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "tavern",
+        "name": "$site_name Tavern",
+        "size": [
+          6,
+          8
+        ],
+        "weight": 1.5,
+        "max": 1,
+        "residents": [
+          {
+            "role": "innkeeper",
+            "template": "fantasy_townsfolk",
+            "count": [
+              1,
+              1
+            ]
+          },
+          {
+            "role": "patron",
+            "template": "fantasy_townsfolk",
+            "count": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "shop",
+        "name": "Shop",
+        "size": [
+          5,
+          6
+        ],
+        "weight": 2,
+        "max": 2,
+        "residents": [
+          {
+            "role": "shopkeeper",
+            "template": "fantasy_townsfolk",
+            "count": [
+              1,
+              1
+            ],
+            "services": [
+              "spellmaking",
+              "alchemy",
+              "enchanting"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "watch_house",
+        "name": "Watch house",
+        "size": [
+          5,
+          7
+        ],
+        "weight": 1,
+        "max": 1,
+        "residents": [
+          {
+            "role": "guard",
+            "template": "fantasy_town_guard",
+            "count": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "street": [
+      {
+        "role": "guard",
+        "template": "fantasy_town_guard",
+        "count": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "terrain": {
+    "scale": 0.11,
+    "sea_level": -0.42,
+    "mountain_level": 0.42,
+    "mountain_biome": "highlands",
+    "river_chance": 0.1,
+    "river_source_level": 0.25,
+    "max_river": 12,
+    "keep_land": 2,
+    "water_color": "#3b6ea5",
+    "shore_color": "#cdb880",
+    "bridge_color": "#7a5a3a"
+  },
+  "landmarks": {
+    "chance": 0.12,
+    "kinds": [
+      {
+        "kind": "stone_ring",
+        "shape": "ring",
+        "weight": 2,
+        "color": "#8a857c",
+        "names": [
+          "The Old Stones",
+          "Moonring",
+          "The Nine Maidens",
+          "Grey Circle"
+        ],
+        "loot": [
+          {
+            "blueprint": "loot_cache",
+            "count": [
+              0,
+              1
+            ],
+            "where": "open",
+            "min_spacing": 64
+          }
+        ]
+      },
+      {
+        "kind": "shrine",
+        "shape": "shrine",
+        "weight": 2,
+        "color": "#9c9384",
+        "floor_color": "#a89b84",
+        "names": [
+          "Wayside Shrine",
+          "Shrine of the Traveller",
+          "Mossy Altar"
+        ],
+        "loot": [
+          {
+            "blueprint": "loot_cache",
+            "count": [
+              1,
+              1
+            ],
+            "where": "open",
+            "min_spacing": 64
+          }
+        ]
+      },
+      {
+        "kind": "camp",
+        "shape": "camp",
+        "weight": 2,
+        "color": "#7b5b3a",
+        "floor_color": "#7d6a4c",
+        "names": [
+          "Bandit camp",
+          "Raider camp",
+          "Smugglers' camp"
+        ],
+        "encounters": [
+          {
+            "blueprint": "guard_patrol",
+            "count": [
+              1,
+              3
+            ],
+            "where": "open",
+            "min_spacing": 64
+          }
+        ],
+        "loot": [
+          {
+            "blueprint": "loot_cache",
+            "count": [
+              1,
+              1
+            ],
+            "where": "open",
+            "min_spacing": 64
+          }
+        ]
+      },
+      {
+        "kind": "cave",
+        "shape": "cave",
+        "weight": 1.5,
+        "color": "#55504a",
+        "names": [
+          "Dark cave",
+          "Hollow hill",
+          "Wolf den",
+          "Old mine"
+        ],
+        "levels_below": [
+          1,
+          2
+        ]
+      }
+    ],
+    "shapes": {
+      "ring": [
+        "#..#..#",
+        ".......",
+        ".......",
+        "#.....#",
+        ".......",
+        ".......",
+        "#..#..#"
+      ],
+      "shrine": [
+        ".......",
+        ".......",
+        "..###..",
+        "..###..",
+        ".......",
+        ".......",
+        "......."
+      ],
+      "camp": [
+        "##...##",
+        "##...##",
+        ".......",
+        "...#...",
+        ".......",
+        "##.....",
+        "##....."
+      ],
+      "cave": [
+        ".#####.",
+        ".#####.",
+        ".#####.",
+        ".#####.",
+        "...S...",
+        ".......",
+        "......."
+      ]
+    }
+  },
+  "layout": {}
+}

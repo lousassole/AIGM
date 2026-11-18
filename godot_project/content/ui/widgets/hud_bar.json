@@ -1,0 +1,14 @@
+{
+  "kind": "widget", "id": "hud_bar", "version": 1,
+  "description": "Label and progress bar bound to two numeric providers.",
+  "parameters": {
+    "label_key": {"type": "text_key", "default": "ui.health"},
+    "value_path": {"type": "binding"},
+    "max_path": {"type": "binding"}
+  },
+  "root": {"id": "bar", "type": "hbox", "props": {"separation": 8}, "children": [
+    {"id": "caption", "type": "label", "props": {"text_key": "$label_key"}},
+    {"id": "meter", "type": "progress", "layout": {"min_size": [160, 18], "expand_h": true},
+     "bind": {"value": "$value_path", "max": "$max_path"}}
+  ]}
+}

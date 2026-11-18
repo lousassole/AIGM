@@ -1,0 +1,38 @@
+{
+  "kind": "screen",
+  "id": "library",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "Lists the books of the active world.",
+  "initial_focus": "library/column/list",
+  "root": {
+    "id": "library",
+    "widget": "menu_list",
+    "layout": {
+      "anchors": "center"
+    },
+    "params": {
+      "title_key": "ui.library",
+      "items_path": "lore.books.list",
+      "on_select": "open_book"
+    },
+    "slots": {
+      "footer": [
+        {
+          "id": "close",
+          "type": "button",
+          "props": {
+            "text_key": "ui.close"
+          },
+          "on": {
+            "pressed": {
+              "action": "close_screen"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

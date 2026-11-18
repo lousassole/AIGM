@@ -1,0 +1,134 @@
+{
+ "module_id": "d20_combat",
+ "kind": "combat",
+ "format": 1,
+ "name": "d20 combat",
+ "description": "Attack rolls against armor class, damage dice, criticals, advantage and disadvantage, proficiency, saving throws, and conditions. A hit then lands on a body region, where worn armor reduces it (docs/COMBAT.md).",
+ "roll": {
+  "dice": "1d20",
+  "crit_at": 20,
+  "fumble_at": 1
+ },
+ "modifier": "floor((x-10)/2)",
+ "proficiency": "2 + floor((level-1)/4)",
+ "attack": {
+  "melee": "mod_STR + prof*proficient + attack_bonus",
+  "finesse": "max(mod_STR, mod_DEX) + prof*proficient + attack_bonus",
+  "ranged": "mod_DEX + prof*proficient + attack_bonus"
+ },
+ "damage": {
+  "melee": "mod_STR + power_bonus",
+  "finesse": "max(mod_STR, mod_DEX) + power_bonus",
+  "ranged": "mod_DEX + power_bonus"
+ },
+ "armor_class": "10 + min(mod_DEX, dex_cap) + armor_ac",
+ "unarmed": {
+  "dice": "1",
+  "style": "melee"
+ },
+ "critical": {
+  "dice": "double"
+ },
+ "unsheeted": {
+  "armor_class": 10,
+  "attack_bonus": 3
+ },
+ "saves": {
+  "proficient": "prof"
+ },
+ "untrained_armor": "disadvantage",
+ "conditions": [
+  {
+   "id": "prone",
+   "name": "Prone",
+   "attack": "disadvantage",
+   "attacked_melee": "advantage",
+   "attacked_ranged": "disadvantage",
+   "modifiers": {
+    "movement.speed": {
+     "mul": 0.5
+    }
+   }
+  },
+  {
+   "id": "frightened",
+   "name": "Frightened",
+   "attack": "disadvantage",
+   "checks": "disadvantage"
+  },
+  {
+   "id": "poisoned",
+   "name": "Poisoned",
+   "attack": "disadvantage",
+   "checks": "disadvantage"
+  },
+  {
+   "id": "blinded",
+   "name": "Blinded",
+   "attack": "disadvantage",
+   "attacked": "advantage"
+  },
+  {
+   "id": "invisible",
+   "name": "Invisible",
+   "attack": "advantage",
+   "attacked": "disadvantage"
+  },
+  {
+   "id": "restrained",
+   "name": "Restrained",
+   "attack": "disadvantage",
+   "attacked": "advantage",
+   "saves": {
+    "DEX": "disadvantage"
+   },
+   "modifiers": {
+    "movement.speed": {
+     "mul": 0
+    }
+   }
+  },
+  {
+   "id": "stunned",
+   "name": "Stunned",
+   "act": false,
+   "attacked": "advantage",
+   "saves": {
+    "STR": "fail",
+    "DEX": "fail"
+   },
+   "modifiers": {
+    "movement.speed": {
+     "mul": 0
+    }
+   }
+  },
+  {
+   "id": "paralyzed",
+   "name": "Paralyzed",
+   "act": false,
+   "attacked": "advantage",
+   "crit_melee": true,
+   "saves": {
+    "STR": "fail",
+    "DEX": "fail"
+   },
+   "modifiers": {
+    "movement.speed": {
+     "mul": 0
+    }
+   }
+  },
+  {
+   "id": "exhausted",
+   "name": "Exhausted",
+   "attack": "disadvantage",
+   "checks": "disadvantage",
+   "modifiers": {
+    "movement.speed": {
+     "mul": 0.75
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T20:04:47+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.trousers",
+  "bytes": 465,
+  "file": "assets/ui/item.fantasy.trousers.png",
+  "format": "png",
+  "height": 80,
+  "history": [
+    {
+      "at": "2026-11-17T20:04:47+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T20:04:47+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "090d8c8e8e8e8c8c",
+    "mirror": "0509888a8e8e8e8e",
+    "probes": [
+      "08280c0c0c0c4c4c",
+      "082c0c0c4c4c4c4c"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T20:04:47+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "3ae967f710b41bb6099d007fe2ebbe35b78192e0085d5b96937b75e30d9ff6c3",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 40
+}

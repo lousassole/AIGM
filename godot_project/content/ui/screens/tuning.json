@@ -1,0 +1,177 @@
+{
+  "kind": "screen",
+  "id": "tuning",
+  "version": 1,
+  "theme": "default",
+  "layer": 70,
+  "modal": true,
+  "description": "GM tuning: every gameplay value for this campaign. Type a key prefix to filter, pick a value, type a new one and press Enter.",
+  "initial_focus": "tuning/column/filter",
+  "root": {
+    "id": "tuning",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.tuning.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "campaign",
+            "type": "label",
+            "props": {
+              "text_key": "ui.tuning.campaign"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "bind": {
+              "campaign": "tuning.campaign"
+            }
+          },
+          {
+            "id": "filter",
+            "type": "text_input",
+            "props": {
+              "placeholder_key": "ui.tuning.filter",
+              "max_length": 80
+            },
+            "on": {
+              "submitted": {
+                "action": "tuning_filter"
+              }
+            }
+          },
+          {
+            "id": "row",
+            "type": "hbox",
+            "props": {
+              "separation": 12
+            },
+            "children": [
+              {
+                "id": "keys",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    400,
+                    170
+                  ]
+                },
+                "bind": {
+                  "items": "tuning.list"
+                },
+                "on": {
+                  "selected": {
+                    "action": "tuning_select"
+                  }
+                }
+              },
+              {
+                "id": "detail",
+                "type": "label",
+                "props": {
+                  "text_key": "ui.tuning.detail",
+                  "wrap": true
+                },
+                "bind": {
+                  "detail": "tuning.detail"
+                },
+                "layout": {
+                  "min_size": [
+                    300,
+                    170
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "value",
+            "type": "text_input",
+            "props": {
+              "placeholder_key": "ui.tuning.value",
+              "max_length": 200
+            },
+            "on": {
+              "submitted": {
+                "action": "tuning_value"
+              }
+            }
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.tuning.message",
+              "wrap": true
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "bind": {
+              "message": "tuning.message"
+            },
+            "layout": {
+              "min_size": [
+                700,
+                0
+              ]
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "reset",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.tuning.reset"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "tuning_reset"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

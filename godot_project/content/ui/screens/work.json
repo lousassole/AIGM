@@ -1,0 +1,124 @@
+{
+  "kind": "screen",
+  "id": "work",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "Work: every action within reach (world objects, doors, corpses, the ground) and every item recipe, with its time or the reason it cannot be done; progress of the current action (docs/TOOLS.md).",
+  "initial_focus": "work/column/options",
+  "root": {
+    "id": "work",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.work.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "options",
+            "type": "item_list",
+            "layout": {
+              "min_size": [
+                560,
+                260
+              ]
+            },
+            "bind": {
+              "items": "work.options"
+            },
+            "on": {
+              "selected": {
+                "action": "work_choose"
+              }
+            }
+          },
+          {
+            "id": "status",
+            "type": "label",
+            "props": {
+              "text_key": "ui.work.status",
+              "wrap": true
+            },
+            "bind": {
+              "status": "work.status"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "do",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.work.do"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "work_do"
+                  }
+                }
+              },
+              {
+                "id": "stop",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.work.stop"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "work_stop"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "component_type": "interaction",
+  "version": 1,
+  "description": "Interaction prompt and reach configuration.",
+  "fields": {
+    "prompt": {
+      "type": "string",
+      "default": "Interact"
+    },
+    "range": {
+      "type": "number",
+      "default": 2.0,
+      "min": 0
+    },
+    "requires_line_of_sight": {
+      "type": "boolean",
+      "default": true
+    },
+    "interaction_id": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "allow_extra_fields": false
+}

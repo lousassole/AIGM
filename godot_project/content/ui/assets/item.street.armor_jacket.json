@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T02:16:41+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.street.armor_jacket",
+  "bytes": 861,
+  "file": "assets/ui/item.street.armor_jacket.png",
+  "format": "png",
+  "height": 72,
+  "history": [
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "ccaa8e4dcccccccc",
+    "mirror": "ccaa8a4dcccccccc",
+    "probes": [
+      "8c6c2fcccccccccc",
+      "2cac2deccccccccc"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T02:16:41+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "514d25df43838a818999da27e6cf8a6af6603ee4a50cdfe4fc790c37ebc35ce1",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "street"
+  ],
+  "width": 64
+}

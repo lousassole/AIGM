@@ -1,0 +1,17 @@
+{
+  "macro_id": "investigate",
+  "version": 1,
+  "description": "Walk to a spot, look around, say a line, and walk back.",
+  "params": {
+    "x": {"type": "number"},
+    "y": {"type": "number"},
+    "line": {"type": "string", "default": "Hm. Nothing."}
+  },
+  "steps": [
+    {"do": "move", "args": {"x": "$x", "y": "$y"}},
+    {"do": "observe", "args": {}},
+    {"do": "wait", "args": {"seconds": 1.5}},
+    {"do": "speak", "args": {"text": "$line"}},
+    {"do": "move", "args": {"x": "$origin_x", "y": "$origin_y"}}
+  ]
+}

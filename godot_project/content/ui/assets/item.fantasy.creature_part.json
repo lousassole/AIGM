@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T12:39:54+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.creature_part",
+  "bytes": 335,
+  "file": "assets/ui/item.fantasy.creature_part.png",
+  "format": "png",
+  "height": 16,
+  "history": [
+    {
+      "at": "2026-11-18T12:39:54+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T12:39:54+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "139796968e4c4d4d",
+    "mirror": "271696968e4d4d4d",
+    "probes": [
+      "2b139796864e4d4d",
+      "2b33179796868e4c"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T12:39:54+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "a8c11443f899cb7c979b8dd643980a0cb5860aeb71c6a516af03d87421acdc75",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 16
+}

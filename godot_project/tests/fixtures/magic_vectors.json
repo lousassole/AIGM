@@ -1,0 +1,3641 @@
+{
+ "format": 1,
+ "cases": [
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "firebolt",
+    "name": "Firebolt",
+    "school": "destruction",
+    "delivery": "target",
+    "level": 1,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "fire_damage",
+      "params": {
+       "magnitude": [
+        8,
+        14
+       ]
+      }
+     }
+    ],
+    "description": "A mote of fire thrown at a foe."
+   },
+   "cost": 16.875,
+   "chance": 41.5625,
+   "fail_cost": 8.4375,
+   "school": "destruction",
+   "resource_max": 33.0,
+   "price": 84.375
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "fireball",
+    "name": "Fireball",
+    "school": "destruction",
+    "delivery": "target",
+    "shape": "sphere",
+    "level": 3,
+    "tags": [
+     "verbal",
+     "somatic",
+     "material"
+    ],
+    "requires": [],
+    "effects": [
+     {
+      "effect": "fire_damage",
+      "params": {
+       "magnitude": [
+        10,
+        18
+       ],
+       "area": 80
+      },
+      "save": {
+       "attribute": "DEX",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     }
+    ],
+    "description": "A bead of fire that bursts where it lands."
+   },
+   "cost": 47.24999999999999,
+   "chance": 26.375000000000004,
+   "fail_cost": 23.624999999999996,
+   "school": "destruction",
+   "resource_max": 33.0,
+   "price": 236.24999999999997
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "frost_touch",
+    "name": "Frost Touch",
+    "school": "destruction",
+    "delivery": "touch",
+    "level": 1,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "frost_damage",
+      "params": {
+       "magnitude": [
+        10,
+        16
+       ]
+      }
+     }
+    ],
+    "description": "Cold that bites what the caster touches."
+   },
+   "cost": 12.75,
+   "chance": 43.625,
+   "fail_cost": 6.375,
+   "school": "destruction",
+   "resource_max": 33.0,
+   "price": 63.75
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "cone_of_frost",
+    "name": "Cone of Frost",
+    "school": "destruction",
+    "delivery": "self",
+    "shape": "cone",
+    "level": 3,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "frost_damage",
+      "params": {
+       "magnitude": [
+        6,
+        10
+       ],
+       "area": 140
+      },
+      "save": {
+       "attribute": "CON",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     }
+    ],
+    "description": "A fan of freezing air."
+   },
+   "cost": 30.0,
+   "chance": 35.0,
+   "fail_cost": 15.0,
+   "school": "destruction",
+   "resource_max": 33.0,
+   "price": 150.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "lightning_line",
+    "name": "Lightning Line",
+    "school": "destruction",
+    "delivery": "self",
+    "shape": "line",
+    "level": 3,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "shock_damage",
+      "params": {
+       "magnitude": [
+        8,
+        12
+       ],
+       "area": 240
+      },
+      "save": {
+       "attribute": "DEX",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     }
+    ],
+    "description": "A stroke of lightning in a straight line."
+   },
+   "cost": 52.5,
+   "chance": 23.75,
+   "fail_cost": 26.25,
+   "school": "destruction",
+   "resource_max": 33.0,
+   "price": 262.5
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "poison_dart",
+    "name": "Poison Dart",
+    "school": "destruction",
+    "delivery": "target",
+    "level": 2,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "poison",
+      "params": {
+       "magnitude": 2,
+       "duration": 10
+      },
+      "save": {
+       "attribute": "CON",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "A sliver of venom."
+   },
+   "cost": 12.0,
+   "chance": 44.0,
+   "fail_cost": 6.0,
+   "school": "destruction",
+   "resource_max": 33.0,
+   "price": 60.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "mend_wounds",
+    "name": "Mend Wounds",
+    "school": "restoration",
+    "delivery": "self",
+    "level": 1,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "restore_health",
+      "params": {
+       "magnitude": [
+        10,
+        20
+       ]
+      }
+     }
+    ],
+    "description": "Closes the caster's wounds."
+   },
+   "cost": 4.75,
+   "chance": 47.625,
+   "fail_cost": 2.375,
+   "school": "restoration",
+   "resource_max": 33.0,
+   "price": 23.75
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "healing_touch",
+    "name": "Healing Touch",
+    "school": "restoration",
+    "delivery": "touch",
+    "level": 1,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "restore_health",
+      "params": {
+       "magnitude": [
+        10,
+        20
+       ]
+      }
+     }
+    ],
+    "description": "Closes another's wounds."
+   },
+   "cost": 4.75,
+   "chance": 47.625,
+   "fail_cost": 2.375,
+   "school": "restoration",
+   "resource_max": 33.0,
+   "price": 23.75
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "regeneration",
+    "name": "Regeneration",
+    "school": "restoration",
+    "delivery": "self",
+    "level": 2,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "regenerate",
+      "params": {
+       "magnitude": 2,
+       "duration": 20
+      }
+     }
+    ],
+    "description": "Wounds close slowly for a while."
+   },
+   "cost": 12.499999999999998,
+   "chance": 43.75,
+   "fail_cost": 6.249999999999999,
+   "school": "restoration",
+   "resource_max": 33.0,
+   "price": 62.49999999999999
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "shield",
+    "name": "Shield",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 1,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "shield",
+      "params": {
+       "magnitude": 5,
+       "duration": 30
+      }
+     }
+    ],
+    "description": "A shell of force, held by concentration."
+   },
+   "cost": 9.0,
+   "chance": 45.5,
+   "fail_cost": 4.5,
+   "school": "alteration",
+   "resource_max": 33.0,
+   "price": 45.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "swiftness",
+    "name": "Swiftness",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 1,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_speed",
+      "params": {
+       "magnitude": 30,
+       "duration": 20
+      }
+     }
+    ],
+    "description": "Quick feet."
+   },
+   "cost": 28.333333333333332,
+   "chance": 35.833333333333336,
+   "fail_cost": 14.166666666666666,
+   "school": "alteration",
+   "resource_max": 33.0,
+   "price": 141.66666666666666
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "drain_mana",
+    "name": "Drain Mana",
+    "school": "mysticism",
+    "delivery": "touch",
+    "level": 2,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "drain_mana",
+      "params": {
+       "magnitude": [
+        10,
+        15
+       ]
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((WIS-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "Pulls the magic out of another."
+   },
+   "cost": 8.25,
+   "chance": 45.875,
+   "fail_cost": 4.125,
+   "school": "mysticism",
+   "resource_max": 33.0,
+   "price": 41.25
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "charm",
+    "name": "Charm",
+    "school": "mysticism",
+    "delivery": "touch",
+    "level": 1,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "charm",
+      "params": {
+       "magnitude": 20,
+       "duration": 60
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((CHA-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "The target warms to the caster. The game reports it; the GM and the target's agent decide what it means."
+   },
+   "cost": 54.0,
+   "chance": 23.0,
+   "fail_cost": 27.0,
+   "school": "mysticism",
+   "resource_max": 33.0,
+   "price": 270.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "light",
+    "name": "Light",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 0,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "light",
+      "params": {
+       "duration": 120
+      }
+     }
+    ],
+    "description": "A glow around the caster. The game reports it for scripts to light."
+   },
+   "cost": 5.0,
+   "chance": 47.5,
+   "fail_cost": 2.5,
+   "school": "alteration",
+   "resource_max": 33.0,
+   "price": 25.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "hold_person",
+    "name": "Hold Person",
+    "school": "mysticism",
+    "delivery": "target",
+    "level": 2,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic",
+     "material"
+    ],
+    "effects": [
+     {
+      "effect": "paralyze",
+      "params": {
+       "duration": 12
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((WIS-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "Binds a foe where it stands."
+   },
+   "cost": 12.599999999999998,
+   "chance": 43.7,
+   "fail_cost": 6.299999999999999,
+   "school": "mysticism",
+   "resource_max": 33.0,
+   "price": 62.999999999999986
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "cause_fear",
+    "name": "Cause Fear",
+    "school": "mysticism",
+    "delivery": "touch",
+    "level": 1,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "frighten",
+      "params": {
+       "duration": 10
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((CHA-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "Dread grips the target."
+   },
+   "cost": 4.0,
+   "chance": 48.0,
+   "fail_cost": 2.0,
+   "school": "mysticism",
+   "resource_max": 33.0,
+   "price": 20.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "thunderwave",
+    "name": "Thunderwave",
+    "school": "destruction",
+    "delivery": "self",
+    "shape": "sphere",
+    "level": 1,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "shock_damage",
+      "params": {
+       "magnitude": [
+        4,
+        10
+       ],
+       "area": 70
+      },
+      "save": {
+       "attribute": "CON",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     },
+     {
+      "effect": "knock_prone",
+      "params": {
+       "duration": 3,
+       "area": 70
+      },
+      "save": {
+       "attribute": "STR",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "A wave of force that bowls foes over."
+   },
+   "cost": 22.641666666666673,
+   "chance": 38.67916666666666,
+   "fail_cost": 11.320833333333336,
+   "school": "destruction",
+   "resource_max": 33.0,
+   "price": 113.20833333333337
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 10,
+     "DEX": 11,
+     "CON": 12,
+     "INT": 10,
+     "WIS": 11,
+     "CHA": 12
+    },
+    "skills": {
+     "athletics": 0,
+     "acrobatics": 0,
+     "stealth": 0,
+     "sleight_of_hand": 0,
+     "lore": 0,
+     "crafting": 0,
+     "perception": 0,
+     "insight": 0,
+     "survival": 0,
+     "medicine": 0,
+     "persuasion": 0,
+     "deception": 0,
+     "intimidation": 0,
+     "destruction": 0,
+     "alteration": 0,
+     "restoration": 0,
+     "mysticism": 0,
+     "alchemy": 0,
+     "enchanting": 0
+    },
+    "level": 1
+   },
+   "spell": {
+    "id": "invisibility",
+    "name": "Invisibility",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 2,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "invisibility",
+      "params": {
+       "duration": 30
+      }
+     }
+    ],
+    "description": "The caster fades from sight."
+   },
+   "cost": 10.0,
+   "chance": 45.0,
+   "fail_cost": 5.0,
+   "school": "alteration",
+   "resource_max": 33.0,
+   "price": 50.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "firebolt",
+    "name": "Firebolt",
+    "school": "destruction",
+    "delivery": "target",
+    "level": 1,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "fire_damage",
+      "params": {
+       "magnitude": [
+        8,
+        14
+       ]
+      }
+     }
+    ],
+    "description": "A mote of fire thrown at a foe."
+   },
+   "cost": 16.875,
+   "chance": 65.5625,
+   "fail_cost": 8.4375,
+   "school": "destruction",
+   "resource_max": 49.0,
+   "price": 84.375
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "fireball",
+    "name": "Fireball",
+    "school": "destruction",
+    "delivery": "target",
+    "shape": "sphere",
+    "level": 3,
+    "tags": [
+     "verbal",
+     "somatic",
+     "material"
+    ],
+    "requires": [],
+    "effects": [
+     {
+      "effect": "fire_damage",
+      "params": {
+       "magnitude": [
+        10,
+        18
+       ],
+       "area": 80
+      },
+      "save": {
+       "attribute": "DEX",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     }
+    ],
+    "description": "A bead of fire that bursts where it lands."
+   },
+   "cost": 47.24999999999999,
+   "chance": 50.375,
+   "fail_cost": 23.624999999999996,
+   "school": "destruction",
+   "resource_max": 49.0,
+   "price": 236.24999999999997
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "frost_touch",
+    "name": "Frost Touch",
+    "school": "destruction",
+    "delivery": "touch",
+    "level": 1,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "frost_damage",
+      "params": {
+       "magnitude": [
+        10,
+        16
+       ]
+      }
+     }
+    ],
+    "description": "Cold that bites what the caster touches."
+   },
+   "cost": 12.75,
+   "chance": 67.625,
+   "fail_cost": 6.375,
+   "school": "destruction",
+   "resource_max": 49.0,
+   "price": 63.75
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "cone_of_frost",
+    "name": "Cone of Frost",
+    "school": "destruction",
+    "delivery": "self",
+    "shape": "cone",
+    "level": 3,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "frost_damage",
+      "params": {
+       "magnitude": [
+        6,
+        10
+       ],
+       "area": 140
+      },
+      "save": {
+       "attribute": "CON",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     }
+    ],
+    "description": "A fan of freezing air."
+   },
+   "cost": 30.0,
+   "chance": 59.0,
+   "fail_cost": 15.0,
+   "school": "destruction",
+   "resource_max": 49.0,
+   "price": 150.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "lightning_line",
+    "name": "Lightning Line",
+    "school": "destruction",
+    "delivery": "self",
+    "shape": "line",
+    "level": 3,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "shock_damage",
+      "params": {
+       "magnitude": [
+        8,
+        12
+       ],
+       "area": 240
+      },
+      "save": {
+       "attribute": "DEX",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     }
+    ],
+    "description": "A stroke of lightning in a straight line."
+   },
+   "cost": 52.5,
+   "chance": 47.75,
+   "fail_cost": 26.25,
+   "school": "destruction",
+   "resource_max": 49.0,
+   "price": 262.5
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "poison_dart",
+    "name": "Poison Dart",
+    "school": "destruction",
+    "delivery": "target",
+    "level": 2,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "poison",
+      "params": {
+       "magnitude": 2,
+       "duration": 10
+      },
+      "save": {
+       "attribute": "CON",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "A sliver of venom."
+   },
+   "cost": 12.0,
+   "chance": 68.0,
+   "fail_cost": 6.0,
+   "school": "destruction",
+   "resource_max": 49.0,
+   "price": 60.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "mend_wounds",
+    "name": "Mend Wounds",
+    "school": "restoration",
+    "delivery": "self",
+    "level": 1,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "restore_health",
+      "params": {
+       "magnitude": [
+        10,
+        20
+       ]
+      }
+     }
+    ],
+    "description": "Closes the caster's wounds."
+   },
+   "cost": 4.75,
+   "chance": 71.625,
+   "fail_cost": 2.375,
+   "school": "restoration",
+   "resource_max": 49.0,
+   "price": 23.75
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "healing_touch",
+    "name": "Healing Touch",
+    "school": "restoration",
+    "delivery": "touch",
+    "level": 1,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "restore_health",
+      "params": {
+       "magnitude": [
+        10,
+        20
+       ]
+      }
+     }
+    ],
+    "description": "Closes another's wounds."
+   },
+   "cost": 4.75,
+   "chance": 71.625,
+   "fail_cost": 2.375,
+   "school": "restoration",
+   "resource_max": 49.0,
+   "price": 23.75
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "regeneration",
+    "name": "Regeneration",
+    "school": "restoration",
+    "delivery": "self",
+    "level": 2,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "regenerate",
+      "params": {
+       "magnitude": 2,
+       "duration": 20
+      }
+     }
+    ],
+    "description": "Wounds close slowly for a while."
+   },
+   "cost": 12.499999999999998,
+   "chance": 67.75,
+   "fail_cost": 6.249999999999999,
+   "school": "restoration",
+   "resource_max": 49.0,
+   "price": 62.49999999999999
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "shield",
+    "name": "Shield",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 1,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "shield",
+      "params": {
+       "magnitude": 5,
+       "duration": 30
+      }
+     }
+    ],
+    "description": "A shell of force, held by concentration."
+   },
+   "cost": 9.0,
+   "chance": 69.5,
+   "fail_cost": 4.5,
+   "school": "alteration",
+   "resource_max": 49.0,
+   "price": 45.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "swiftness",
+    "name": "Swiftness",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 1,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_speed",
+      "params": {
+       "magnitude": 30,
+       "duration": 20
+      }
+     }
+    ],
+    "description": "Quick feet."
+   },
+   "cost": 28.333333333333332,
+   "chance": 59.833333333333336,
+   "fail_cost": 14.166666666666666,
+   "school": "alteration",
+   "resource_max": 49.0,
+   "price": 141.66666666666666
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "drain_mana",
+    "name": "Drain Mana",
+    "school": "mysticism",
+    "delivery": "touch",
+    "level": 2,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "drain_mana",
+      "params": {
+       "magnitude": [
+        10,
+        15
+       ]
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((WIS-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "Pulls the magic out of another."
+   },
+   "cost": 8.25,
+   "chance": 69.875,
+   "fail_cost": 4.125,
+   "school": "mysticism",
+   "resource_max": 49.0,
+   "price": 41.25
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "charm",
+    "name": "Charm",
+    "school": "mysticism",
+    "delivery": "touch",
+    "level": 1,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "charm",
+      "params": {
+       "magnitude": 20,
+       "duration": 60
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((CHA-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "The target warms to the caster. The game reports it; the GM and the target's agent decide what it means."
+   },
+   "cost": 54.0,
+   "chance": 47.0,
+   "fail_cost": 27.0,
+   "school": "mysticism",
+   "resource_max": 49.0,
+   "price": 270.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "light",
+    "name": "Light",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 0,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "light",
+      "params": {
+       "duration": 120
+      }
+     }
+    ],
+    "description": "A glow around the caster. The game reports it for scripts to light."
+   },
+   "cost": 5.0,
+   "chance": 71.5,
+   "fail_cost": 2.5,
+   "school": "alteration",
+   "resource_max": 49.0,
+   "price": 25.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "hold_person",
+    "name": "Hold Person",
+    "school": "mysticism",
+    "delivery": "target",
+    "level": 2,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic",
+     "material"
+    ],
+    "effects": [
+     {
+      "effect": "paralyze",
+      "params": {
+       "duration": 12
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((WIS-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "Binds a foe where it stands."
+   },
+   "cost": 12.599999999999998,
+   "chance": 67.7,
+   "fail_cost": 6.299999999999999,
+   "school": "mysticism",
+   "resource_max": 49.0,
+   "price": 62.999999999999986
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "cause_fear",
+    "name": "Cause Fear",
+    "school": "mysticism",
+    "delivery": "touch",
+    "level": 1,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "frighten",
+      "params": {
+       "duration": 10
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((CHA-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "Dread grips the target."
+   },
+   "cost": 4.0,
+   "chance": 72.0,
+   "fail_cost": 2.0,
+   "school": "mysticism",
+   "resource_max": 49.0,
+   "price": 20.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "thunderwave",
+    "name": "Thunderwave",
+    "school": "destruction",
+    "delivery": "self",
+    "shape": "sphere",
+    "level": 1,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "shock_damage",
+      "params": {
+       "magnitude": [
+        4,
+        10
+       ],
+       "area": 70
+      },
+      "save": {
+       "attribute": "CON",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     },
+     {
+      "effect": "knock_prone",
+      "params": {
+       "duration": 3,
+       "area": 70
+      },
+      "save": {
+       "attribute": "STR",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "A wave of force that bowls foes over."
+   },
+   "cost": 22.641666666666673,
+   "chance": 62.67916666666666,
+   "fail_cost": 11.320833333333336,
+   "school": "destruction",
+   "resource_max": 49.0,
+   "price": 113.20833333333337
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 14,
+     "DEX": 15,
+     "CON": 16,
+     "INT": 14,
+     "WIS": 15,
+     "CHA": 16
+    },
+    "skills": {
+     "athletics": 2,
+     "acrobatics": 2,
+     "stealth": 2,
+     "sleight_of_hand": 2,
+     "lore": 2,
+     "crafting": 2,
+     "perception": 2,
+     "insight": 2,
+     "survival": 2,
+     "medicine": 2,
+     "persuasion": 2,
+     "deception": 2,
+     "intimidation": 2,
+     "destruction": 2,
+     "alteration": 2,
+     "restoration": 2,
+     "mysticism": 2,
+     "alchemy": 2,
+     "enchanting": 2
+    },
+    "level": 3
+   },
+   "spell": {
+    "id": "invisibility",
+    "name": "Invisibility",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 2,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "invisibility",
+      "params": {
+       "duration": 30
+      }
+     }
+    ],
+    "description": "The caster fades from sight."
+   },
+   "cost": 10.0,
+   "chance": 69.0,
+   "fail_cost": 5.0,
+   "school": "alteration",
+   "resource_max": 49.0,
+   "price": 50.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "firebolt",
+    "name": "Firebolt",
+    "school": "destruction",
+    "delivery": "target",
+    "level": 1,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "fire_damage",
+      "params": {
+       "magnitude": [
+        8,
+        14
+       ]
+      }
+     }
+    ],
+    "description": "A mote of fire thrown at a foe."
+   },
+   "cost": 16.875,
+   "chance": 99.5625,
+   "fail_cost": 8.4375,
+   "school": "destruction",
+   "resource_max": 71.0,
+   "price": 84.375
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "fireball",
+    "name": "Fireball",
+    "school": "destruction",
+    "delivery": "target",
+    "shape": "sphere",
+    "level": 3,
+    "tags": [
+     "verbal",
+     "somatic",
+     "material"
+    ],
+    "requires": [],
+    "effects": [
+     {
+      "effect": "fire_damage",
+      "params": {
+       "magnitude": [
+        10,
+        18
+       ],
+       "area": 80
+      },
+      "save": {
+       "attribute": "DEX",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     }
+    ],
+    "description": "A bead of fire that bursts where it lands."
+   },
+   "cost": 47.24999999999999,
+   "chance": 84.375,
+   "fail_cost": 23.624999999999996,
+   "school": "destruction",
+   "resource_max": 71.0,
+   "price": 236.24999999999997
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "frost_touch",
+    "name": "Frost Touch",
+    "school": "destruction",
+    "delivery": "touch",
+    "level": 1,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "frost_damage",
+      "params": {
+       "magnitude": [
+        10,
+        16
+       ]
+      }
+     }
+    ],
+    "description": "Cold that bites what the caster touches."
+   },
+   "cost": 12.75,
+   "chance": 100.0,
+   "fail_cost": 6.375,
+   "school": "destruction",
+   "resource_max": 71.0,
+   "price": 63.75
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "cone_of_frost",
+    "name": "Cone of Frost",
+    "school": "destruction",
+    "delivery": "self",
+    "shape": "cone",
+    "level": 3,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "frost_damage",
+      "params": {
+       "magnitude": [
+        6,
+        10
+       ],
+       "area": 140
+      },
+      "save": {
+       "attribute": "CON",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     }
+    ],
+    "description": "A fan of freezing air."
+   },
+   "cost": 30.0,
+   "chance": 93.0,
+   "fail_cost": 15.0,
+   "school": "destruction",
+   "resource_max": 71.0,
+   "price": 150.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "lightning_line",
+    "name": "Lightning Line",
+    "school": "destruction",
+    "delivery": "self",
+    "shape": "line",
+    "level": 3,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "shock_damage",
+      "params": {
+       "magnitude": [
+        8,
+        12
+       ],
+       "area": 240
+      },
+      "save": {
+       "attribute": "DEX",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     }
+    ],
+    "description": "A stroke of lightning in a straight line."
+   },
+   "cost": 52.5,
+   "chance": 81.75,
+   "fail_cost": 26.25,
+   "school": "destruction",
+   "resource_max": 71.0,
+   "price": 262.5
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "poison_dart",
+    "name": "Poison Dart",
+    "school": "destruction",
+    "delivery": "target",
+    "level": 2,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "poison",
+      "params": {
+       "magnitude": 2,
+       "duration": 10
+      },
+      "save": {
+       "attribute": "CON",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "A sliver of venom."
+   },
+   "cost": 12.0,
+   "chance": 100.0,
+   "fail_cost": 6.0,
+   "school": "destruction",
+   "resource_max": 71.0,
+   "price": 60.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "mend_wounds",
+    "name": "Mend Wounds",
+    "school": "restoration",
+    "delivery": "self",
+    "level": 1,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "restore_health",
+      "params": {
+       "magnitude": [
+        10,
+        20
+       ]
+      }
+     }
+    ],
+    "description": "Closes the caster's wounds."
+   },
+   "cost": 4.75,
+   "chance": 100.0,
+   "fail_cost": 2.375,
+   "school": "restoration",
+   "resource_max": 71.0,
+   "price": 23.75
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "healing_touch",
+    "name": "Healing Touch",
+    "school": "restoration",
+    "delivery": "touch",
+    "level": 1,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "restore_health",
+      "params": {
+       "magnitude": [
+        10,
+        20
+       ]
+      }
+     }
+    ],
+    "description": "Closes another's wounds."
+   },
+   "cost": 4.75,
+   "chance": 100.0,
+   "fail_cost": 2.375,
+   "school": "restoration",
+   "resource_max": 71.0,
+   "price": 23.75
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "regeneration",
+    "name": "Regeneration",
+    "school": "restoration",
+    "delivery": "self",
+    "level": 2,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "regenerate",
+      "params": {
+       "magnitude": 2,
+       "duration": 20
+      }
+     }
+    ],
+    "description": "Wounds close slowly for a while."
+   },
+   "cost": 12.499999999999998,
+   "chance": 100.0,
+   "fail_cost": 6.249999999999999,
+   "school": "restoration",
+   "resource_max": 71.0,
+   "price": 62.49999999999999
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "shield",
+    "name": "Shield",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 1,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "shield",
+      "params": {
+       "magnitude": 5,
+       "duration": 30
+      }
+     }
+    ],
+    "description": "A shell of force, held by concentration."
+   },
+   "cost": 9.0,
+   "chance": 100.0,
+   "fail_cost": 4.5,
+   "school": "alteration",
+   "resource_max": 71.0,
+   "price": 45.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "swiftness",
+    "name": "Swiftness",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 1,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_speed",
+      "params": {
+       "magnitude": 30,
+       "duration": 20
+      }
+     }
+    ],
+    "description": "Quick feet."
+   },
+   "cost": 28.333333333333332,
+   "chance": 93.83333333333333,
+   "fail_cost": 14.166666666666666,
+   "school": "alteration",
+   "resource_max": 71.0,
+   "price": 141.66666666666666
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "drain_mana",
+    "name": "Drain Mana",
+    "school": "mysticism",
+    "delivery": "touch",
+    "level": 2,
+    "tags": [
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "drain_mana",
+      "params": {
+       "magnitude": [
+        10,
+        15
+       ]
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((WIS-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "Pulls the magic out of another."
+   },
+   "cost": 8.25,
+   "chance": 100.0,
+   "fail_cost": 4.125,
+   "school": "mysticism",
+   "resource_max": 71.0,
+   "price": 41.25
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "charm",
+    "name": "Charm",
+    "school": "mysticism",
+    "delivery": "touch",
+    "level": 1,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "charm",
+      "params": {
+       "magnitude": 20,
+       "duration": 60
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((CHA-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "The target warms to the caster. The game reports it; the GM and the target's agent decide what it means."
+   },
+   "cost": 54.0,
+   "chance": 81.0,
+   "fail_cost": 27.0,
+   "school": "mysticism",
+   "resource_max": 71.0,
+   "price": 270.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "light",
+    "name": "Light",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 0,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "light",
+      "params": {
+       "duration": 120
+      }
+     }
+    ],
+    "description": "A glow around the caster. The game reports it for scripts to light."
+   },
+   "cost": 5.0,
+   "chance": 100.0,
+   "fail_cost": 2.5,
+   "school": "alteration",
+   "resource_max": 71.0,
+   "price": 25.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "hold_person",
+    "name": "Hold Person",
+    "school": "mysticism",
+    "delivery": "target",
+    "level": 2,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic",
+     "material"
+    ],
+    "effects": [
+     {
+      "effect": "paralyze",
+      "params": {
+       "duration": 12
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((WIS-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "Binds a foe where it stands."
+   },
+   "cost": 12.599999999999998,
+   "chance": 100.0,
+   "fail_cost": 6.299999999999999,
+   "school": "mysticism",
+   "resource_max": 71.0,
+   "price": 62.999999999999986
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "cause_fear",
+    "name": "Cause Fear",
+    "school": "mysticism",
+    "delivery": "touch",
+    "level": 1,
+    "tags": [
+     "verbal"
+    ],
+    "effects": [
+     {
+      "effect": "frighten",
+      "params": {
+       "duration": 10
+      },
+      "save": {
+       "attribute": "WIS",
+       "dc": "8 + floor((CHA-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "Dread grips the target."
+   },
+   "cost": 4.0,
+   "chance": 100.0,
+   "fail_cost": 2.0,
+   "school": "mysticism",
+   "resource_max": 71.0,
+   "price": 20.0
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "thunderwave",
+    "name": "Thunderwave",
+    "school": "destruction",
+    "delivery": "self",
+    "shape": "sphere",
+    "level": 1,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "shock_damage",
+      "params": {
+       "magnitude": [
+        4,
+        10
+       ],
+       "area": 70
+      },
+      "save": {
+       "attribute": "CON",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "half"
+      }
+     },
+     {
+      "effect": "knock_prone",
+      "params": {
+       "duration": 3,
+       "area": 70
+      },
+      "save": {
+       "attribute": "STR",
+       "dc": "8 + floor((INT-10)/2) + level",
+       "on_save": "negate"
+      }
+     }
+    ],
+    "description": "A wave of force that bowls foes over."
+   },
+   "cost": 22.641666666666673,
+   "chance": 96.67916666666666,
+   "fail_cost": 11.320833333333336,
+   "school": "destruction",
+   "resource_max": 71.0,
+   "price": 113.20833333333337
+  },
+  {
+   "module": "fantasy_magic",
+   "system": "heroic_fantasy",
+   "sheet": {
+    "attributes": {
+     "STR": 18,
+     "DEX": 19,
+     "CON": 20,
+     "INT": 18,
+     "WIS": 19,
+     "CHA": 20
+    },
+    "skills": {
+     "athletics": 5,
+     "acrobatics": 5,
+     "stealth": 5,
+     "sleight_of_hand": 5,
+     "lore": 5,
+     "crafting": 5,
+     "perception": 5,
+     "insight": 5,
+     "survival": 5,
+     "medicine": 5,
+     "persuasion": 5,
+     "deception": 5,
+     "intimidation": 5,
+     "destruction": 5,
+     "alteration": 5,
+     "restoration": 5,
+     "mysticism": 5,
+     "alchemy": 5,
+     "enchanting": 5
+    },
+    "level": 8
+   },
+   "spell": {
+    "id": "invisibility",
+    "name": "Invisibility",
+    "school": "alteration",
+    "delivery": "self",
+    "level": 2,
+    "concentration": true,
+    "tags": [
+     "verbal",
+     "somatic"
+    ],
+    "effects": [
+     {
+      "effect": "invisibility",
+      "params": {
+       "duration": 30
+      }
+     }
+    ],
+    "description": "The caster fades from sight."
+   },
+   "cost": 10.0,
+   "chance": 100.0,
+   "fail_cost": 5.0,
+   "school": "alteration",
+   "resource_max": 71.0,
+   "price": 50.0
+  }
+ ]
+}

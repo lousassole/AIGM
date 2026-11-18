@@ -1,0 +1,79 @@
+{
+  "kind": "screen",
+  "id": "world_map",
+  "version": 1,
+  "theme": "default",
+  "layer": 64,
+  "modal": true,
+  "description": "The regions the player has visited around them: towns, roads, rivers, coasts, landmarks, and stairs down.",
+  "initial_focus": "map_panel/column/close",
+  "root": {
+    "id": "map_panel",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.map.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "map",
+            "type": "world_map",
+            "props": {
+              "radius": 6
+            },
+            "layout": {
+              "min_size": [
+                560,
+                300
+              ]
+            }
+          },
+          {
+            "id": "legend",
+            "type": "label",
+            "props": {
+              "text_key": "ui.map.legend"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "bind": {
+              "legend": "world.map.legend"
+            }
+          },
+          {
+            "id": "close",
+            "type": "button",
+            "props": {
+              "text_key": "ui.close"
+            },
+            "on": {
+              "pressed": {
+                "action": "close_screen"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

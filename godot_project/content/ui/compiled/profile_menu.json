@@ -1,0 +1,99 @@
+{
+  "actions": [
+    "activate_profile",
+    "close_screen"
+  ],
+  "assets": [],
+  "bindings": [
+    "profiles.list"
+  ],
+  "format": 1,
+  "initial_focus": "profile_menu/column/list",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "profile_menu/column/heading",
+            "props": {
+              "text_key": "ui.profiles"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "items": "profiles.list"
+            },
+            "layout": {
+              "expand_v": true,
+              "min_size": [
+                320,
+                180
+              ]
+            },
+            "on": {
+              "selected": {
+                "action": "activate_profile"
+              }
+            },
+            "path": "profile_menu/column/list",
+            "type": "item_list"
+          },
+          {
+            "on": {
+              "pressed": {
+                "action": "close_screen"
+              }
+            },
+            "path": "profile_menu/column/close",
+            "props": {
+              "text_key": "ui.close"
+            },
+            "style": {
+              "background": "#2b4034",
+              "border_color": "#58705f",
+              "border_width": 1,
+              "color": "#e8e6df",
+              "font_size": 18,
+              "radius": 3
+            },
+            "type": "button"
+          }
+        ],
+        "path": "profile_menu/column",
+        "props": {
+          "separation": 8
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "profile_menu",
+    "props": {
+      "padding": 12
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "profile_menu",
+  "source_hash": "c529d8873b76402f4614246bb629bde4a7156c13d6cd3c150b2430ca631a735e",
+  "text_keys": [
+    "ui.close",
+    "ui.profiles"
+  ],
+  "theme_id": "default"
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "screen",
+  "id": "checkpoint_menu",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "ui.checkpoints menu.",
+  "initial_focus": "checkpoint_menu/column/list",
+  "root": {
+    "id": "checkpoint_menu",
+    "widget": "menu_list",
+    "layout": {
+      "anchors": "center"
+    },
+    "params": {
+      "title_key": "ui.checkpoints",
+      "items_path": "checkpoints.list",
+      "on_select": "restore_checkpoint"
+    },
+    "slots": {
+      "footer": [
+        {
+          "id": "actions",
+          "type": "hbox",
+          "props": {
+            "separation": 8
+          },
+          "children": [
+            {
+              "id": "save",
+              "type": "button",
+              "props": {
+                "text_key": "ui.checkpoint.save",
+                "icon": "ui.icon.save"
+              },
+              "on": {
+                "pressed": {
+                  "action": "request_checkpoint",
+                  "args": {
+                    "label": "menu"
+                  }
+                }
+              }
+            },
+            {
+              "id": "close",
+              "type": "button",
+              "props": {
+                "text_key": "ui.close"
+              },
+              "on": {
+                "pressed": {
+                  "action": "close_screen"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "actions": [
+    "close_screen",
+    "player_say"
+  ],
+  "assets": [],
+  "bindings": [],
+  "format": 1,
+  "initial_focus": "chat/column/line",
+  "kind": "compiled_screen",
+  "layer": 70,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "chat/column/hint",
+            "props": {
+              "text_key": "ui.chat.hint"
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "on": {
+              "submitted": {
+                "action": "player_say"
+              }
+            },
+            "path": "chat/column/line",
+            "props": {
+              "max_length": 300,
+              "placeholder_key": "ui.chat.placeholder"
+            },
+            "type": "text_input"
+          },
+          {
+            "on": {
+              "pressed": {
+                "action": "close_screen"
+              }
+            },
+            "path": "chat/column/close",
+            "props": {
+              "text_key": "ui.close"
+            },
+            "style": {
+              "background": "#2b4034",
+              "border_color": "#58705f",
+              "border_width": 1,
+              "color": "#e8e6df",
+              "font_size": 18,
+              "radius": 3
+            },
+            "type": "button"
+          }
+        ],
+        "path": "chat/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "bottom_center"
+    },
+    "path": "chat",
+    "props": {
+      "padding": 10
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "chat",
+  "source_hash": "3ae6a33cc8c2c109718443575a927fea68af242ea440c91b76e81d8d07e46ce5",
+  "text_keys": [
+    "ui.chat.hint",
+    "ui.close"
+  ],
+  "theme_id": "default"
+}

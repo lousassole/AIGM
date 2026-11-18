@@ -1,0 +1,14 @@
+{
+  "loot_table_id": "raider_guard_loot",
+  "version": 2,
+  "selection_mode": "weighted",
+  "seed_policy": "instance_seed",
+  "rolls": 1,
+  "entries": [
+    {"id": "healing_potion", "weight": 0.3, "min_count": 1, "max_count": 2, "generate": {"base": "healing_potion"}},
+    {"id": "iron_token", "weight": 0.15, "min_count": 2, "max_count": 4, "item": {"id": "iron_token", "name": "Iron Token", "weight": 0.1}},
+    {"id": "gear", "weight": 0.25, "generate": {"kinds": ["weapon", "armor", "jewelry"]}},
+    {"id": "supplies", "weight": 0.15, "generate": {"kinds": ["consumable"]}},
+    {"id": "reagents", "weight": 0.15, "min_count": 1, "max_count": 3, "generate": {"kinds": ["ingredient"]}}
+  ]
+}

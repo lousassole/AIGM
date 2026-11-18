@@ -1,0 +1,172 @@
+{
+  "kind": "screen",
+  "id": "container",
+  "version": 1,
+  "theme": "default",
+  "layer": 64,
+  "modal": true,
+  "description": "A chest or corpse beside the player's pack: drag items between the two grids, or take everything.",
+  "initial_focus": "container/column/row/theirs",
+  "root": {
+    "id": "container",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.container.title"
+            },
+            "bind": {
+              "title": "gear.container.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "weight",
+            "type": "label",
+            "props": {
+              "text_key": "ui.inventory.weight"
+            },
+            "bind": {
+              "weight": "gear.weight"
+            },
+            "style": {
+              "variant": "muted"
+            }
+          },
+          {
+            "id": "row",
+            "type": "hbox",
+            "props": {
+              "separation": 16
+            },
+            "children": [
+              {
+                "id": "mine",
+                "type": "item_grid",
+                "props": {
+                  "cell_size": 8
+                },
+                "bind": {
+                  "grid": "gear.pack"
+                },
+                "on": {
+                  "selected": {
+                    "action": "gear_select"
+                  },
+                  "moved": {
+                    "action": "gear_move"
+                  }
+                }
+              },
+              {
+                "id": "theirs",
+                "type": "item_grid",
+                "props": {
+                  "cell_size": 8
+                },
+                "bind": {
+                  "grid": "gear.container"
+                },
+                "on": {
+                  "selected": {
+                    "action": "gear_select"
+                  },
+                  "moved": {
+                    "action": "gear_move"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "detail",
+            "type": "label",
+            "props": {
+              "text_key": "ui.inventory.detail",
+              "wrap": true
+            },
+            "bind": {
+              "detail": "gear.detail"
+            },
+            "layout": {
+              "min_size": [
+                700,
+                70
+              ]
+            }
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.inventory.message",
+              "wrap": true
+            },
+            "bind": {
+              "message": "gear.message"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "layout": {
+              "min_size": [
+                700,
+                0
+              ]
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "take_all",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.container.take_all"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "gear_take_all"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "kind": "screen",
+  "id": "spellbook",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "The player's spells: cost and chance of each, the casting resource, and the spell the cast key uses (docs/MAGIC.md).",
+  "initial_focus": "spellbook/column/row/spells",
+  "root": {
+    "id": "spellbook",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.spellbook.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "resource",
+            "type": "label",
+            "props": {
+              "text_key": "ui.spellbook.resource",
+              "wrap": false
+            },
+            "bind": {
+              "resource": "spells.resource"
+            },
+            "style": {
+              "variant": "muted"
+            }
+          },
+          {
+            "id": "row",
+            "type": "hbox",
+            "props": {
+              "separation": 12
+            },
+            "children": [
+              {
+                "id": "spells",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    340,
+                    220
+                  ]
+                },
+                "bind": {
+                  "items": "spells.list"
+                },
+                "on": {
+                  "selected": {
+                    "action": "spells_select"
+                  }
+                }
+              },
+              {
+                "id": "detail",
+                "type": "label",
+                "props": {
+                  "text_key": "ui.spellbook.detail",
+                  "wrap": true
+                },
+                "bind": {
+                  "detail": "spells.detail"
+                },
+                "layout": {
+                  "min_size": [
+                    320,
+                    220
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "ready",
+            "type": "label",
+            "props": {
+              "text_key": "ui.spellbook.ready",
+              "wrap": false
+            },
+            "bind": {
+              "ready": "spells.ready"
+            }
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.spellbook.message",
+              "wrap": true
+            },
+            "bind": {
+              "message": "spells.message"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "layout": {
+              "min_size": [
+                672,
+                0
+              ]
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "make_ready",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.spellbook.make_ready"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "spells_ready"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

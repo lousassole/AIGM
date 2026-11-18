@@ -1,0 +1,66 @@
+{
+  "kind": "screen",
+  "id": "chat",
+  "version": 1,
+  "theme": "default",
+  "layer": 70,
+  "modal": true,
+  "description": "The player speaks into the world. Plain text talks, /w whispers, /s shouts. NPCs hear by distance.",
+  "initial_focus": "chat/column/line",
+  "root": {
+    "id": "chat",
+    "type": "panel",
+    "props": {
+      "padding": 10
+    },
+    "layout": {
+      "anchors": "bottom_center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "hint",
+            "type": "label",
+            "props": {
+              "text_key": "ui.chat.hint"
+            },
+            "style": {
+              "variant": "muted"
+            }
+          },
+          {
+            "id": "line",
+            "type": "text_input",
+            "props": {
+              "placeholder_key": "ui.chat.placeholder",
+              "max_length": 300
+            },
+            "on": {
+              "submitted": {
+                "action": "player_say"
+              }
+            }
+          },
+          {
+            "id": "close",
+            "type": "button",
+            "props": {
+              "text_key": "ui.close"
+            },
+            "on": {
+              "pressed": {
+                "action": "close_screen"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "template_id": "npc",
+  "category": "characters",
+  "extends": "character",
+  "version": 1,
+  "description": "Non-player character with dialogue and behavior hooks.",
+  "fields": {
+    "role": {
+      "type": "string",
+      "default": "civilian"
+    },
+    "dialogue_profile": {
+      "type": "string",
+      "default": ""
+    },
+    "personality": {
+      "type": "object",
+      "default": {}
+    },
+    "schedule": {
+      "type": "array",
+      "default": []
+    }
+  }
+}

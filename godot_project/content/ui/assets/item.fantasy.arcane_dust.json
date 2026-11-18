@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T12:39:54+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.arcane_dust",
+  "bytes": 388,
+  "file": "assets/ui/item.fantasy.arcane_dust.png",
+  "format": "png",
+  "height": 16,
+  "history": [
+    {
+      "at": "2026-11-18T12:39:54+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T12:39:54+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "202259c4b6b3cb6c",
+    "mirror": "202045dc92322cc9",
+    "probes": [
+      "2022d4c43633c9cc",
+      "40418cca323229cd"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T12:39:54+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "1b6a9bec7bc9d1820b66df09ca747c21cbc4a3d575d58d68d243e6009827586a",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 16
+}

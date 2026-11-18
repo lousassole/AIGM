@@ -1,0 +1,574 @@
+{
+ "module_id": "fantasy_magic",
+ "kind": "magic",
+ "format": 1,
+ "name": "Fantasy magic",
+ "description": "Spells for the heroic fantasy system: Mana, four schools, spellmaking at spellmakers and altars.",
+ "effects": "fantasy_effects",
+ "resource": {
+  "enabled": true,
+  "id": "mana",
+  "name": "Mana",
+  "max": "INT*2 + WIS + level*2",
+  "regen": "WIS/20",
+  "start": "max"
+ },
+ "schools": [
+  {
+   "id": "destruction",
+   "name": "Destruction",
+   "skill": "destruction",
+   "color": "#e8643c"
+  },
+  {
+   "id": "restoration",
+   "name": "Restoration",
+   "skill": "restoration",
+   "color": "#6cd47a"
+  },
+  {
+   "id": "alteration",
+   "name": "Alteration",
+   "skill": "alteration",
+   "color": "#6fa8ff"
+  },
+  {
+   "id": "mysticism",
+   "name": "Mysticism",
+   "skill": "mysticism",
+   "color": "#c47cff"
+  }
+ ],
+ "params": {
+  "magnitude": {
+   "name": "Magnitude",
+   "min": 0,
+   "max": 100,
+   "role": "value"
+  },
+  "duration": {
+   "name": "Duration",
+   "min": 0,
+   "max": 600,
+   "unit": "s",
+   "role": "duration"
+  },
+  "area": {
+   "name": "Area",
+   "min": 0,
+   "max": 400,
+   "unit": "px",
+   "role": "area"
+  }
+ },
+ "deliveries": {
+  "self": {
+   "name": "Self",
+   "cost": "1"
+  },
+  "touch": {
+   "name": "Touch",
+   "cost": "1",
+   "reach": 56
+  },
+  "target": {
+   "name": "Target",
+   "cost": "1.5",
+   "range": 640,
+   "speed": 420
+  }
+ },
+ "shapes": {
+  "sphere": {
+   "name": "Sphere"
+  },
+  "cone": {
+   "name": "Cone",
+   "angle": 60
+  },
+  "line": {
+   "name": "Line",
+   "width": 24
+  }
+ },
+ "cost": {
+  "effect": "base_cost * (1 + magnitude/4) * (1 + duration/30) * (1 + area/60)",
+  "spell": "effects * delivery"
+ },
+ "casting": {
+  "chance": "clamp(40 + skill*10 + INT - cost/2, 0, 100)",
+  "fail_cost": "cost/2",
+  "cooldown": "1",
+  "min_duration": 1,
+  "concentration": {
+   "enabled": true,
+   "attribute": "CON",
+   "dc": "max(10, damage/2)"
+  }
+ },
+ "spellmaking": {
+  "enabled": true,
+  "known_effects": true,
+  "max_effects": 4,
+  "price": "cost*5",
+  "pay_with": ""
+ },
+ "spells": [
+  {
+   "id": "firebolt",
+   "name": "Firebolt",
+   "school": "destruction",
+   "delivery": "target",
+   "level": 1,
+   "tags": [
+    "verbal",
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "fire_damage",
+     "params": {
+      "magnitude": [
+       8,
+       14
+      ]
+     }
+    }
+   ],
+   "description": "A mote of fire thrown at a foe."
+  },
+  {
+   "id": "fireball",
+   "name": "Fireball",
+   "school": "destruction",
+   "delivery": "target",
+   "shape": "sphere",
+   "level": 3,
+   "tags": [
+    "verbal",
+    "somatic",
+    "material"
+   ],
+   "requires": [],
+   "effects": [
+    {
+     "effect": "fire_damage",
+     "params": {
+      "magnitude": [
+       10,
+       18
+      ],
+      "area": 80
+     },
+     "save": {
+      "attribute": "DEX",
+      "dc": "8 + floor((INT-10)/2) + level",
+      "on_save": "half"
+     }
+    }
+   ],
+   "description": "A bead of fire that bursts where it lands."
+  },
+  {
+   "id": "frost_touch",
+   "name": "Frost Touch",
+   "school": "destruction",
+   "delivery": "touch",
+   "level": 1,
+   "tags": [
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "frost_damage",
+     "params": {
+      "magnitude": [
+       10,
+       16
+      ]
+     }
+    }
+   ],
+   "description": "Cold that bites what the caster touches."
+  },
+  {
+   "id": "cone_of_frost",
+   "name": "Cone of Frost",
+   "school": "destruction",
+   "delivery": "self",
+   "shape": "cone",
+   "level": 3,
+   "tags": [
+    "verbal",
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "frost_damage",
+     "params": {
+      "magnitude": [
+       6,
+       10
+      ],
+      "area": 140
+     },
+     "save": {
+      "attribute": "CON",
+      "dc": "8 + floor((INT-10)/2) + level",
+      "on_save": "half"
+     }
+    }
+   ],
+   "description": "A fan of freezing air."
+  },
+  {
+   "id": "lightning_line",
+   "name": "Lightning Line",
+   "school": "destruction",
+   "delivery": "self",
+   "shape": "line",
+   "level": 3,
+   "tags": [
+    "verbal",
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "shock_damage",
+     "params": {
+      "magnitude": [
+       8,
+       12
+      ],
+      "area": 240
+     },
+     "save": {
+      "attribute": "DEX",
+      "dc": "8 + floor((INT-10)/2) + level",
+      "on_save": "half"
+     }
+    }
+   ],
+   "description": "A stroke of lightning in a straight line."
+  },
+  {
+   "id": "poison_dart",
+   "name": "Poison Dart",
+   "school": "destruction",
+   "delivery": "target",
+   "level": 2,
+   "tags": [
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "poison",
+     "params": {
+      "magnitude": 2,
+      "duration": 10
+     },
+     "save": {
+      "attribute": "CON",
+      "dc": "8 + floor((INT-10)/2) + level",
+      "on_save": "negate"
+     }
+    }
+   ],
+   "description": "A sliver of venom."
+  },
+  {
+   "id": "mend_wounds",
+   "name": "Mend Wounds",
+   "school": "restoration",
+   "delivery": "self",
+   "level": 1,
+   "tags": [
+    "verbal",
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "restore_health",
+     "params": {
+      "magnitude": [
+       10,
+       20
+      ]
+     }
+    }
+   ],
+   "description": "Closes the caster's wounds."
+  },
+  {
+   "id": "healing_touch",
+   "name": "Healing Touch",
+   "school": "restoration",
+   "delivery": "touch",
+   "level": 1,
+   "tags": [
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "restore_health",
+     "params": {
+      "magnitude": [
+       10,
+       20
+      ]
+     }
+    }
+   ],
+   "description": "Closes another's wounds."
+  },
+  {
+   "id": "regeneration",
+   "name": "Regeneration",
+   "school": "restoration",
+   "delivery": "self",
+   "level": 2,
+   "tags": [
+    "verbal"
+   ],
+   "effects": [
+    {
+     "effect": "regenerate",
+     "params": {
+      "magnitude": 2,
+      "duration": 20
+     }
+    }
+   ],
+   "description": "Wounds close slowly for a while."
+  },
+  {
+   "id": "shield",
+   "name": "Shield",
+   "school": "alteration",
+   "delivery": "self",
+   "level": 1,
+   "concentration": true,
+   "tags": [
+    "verbal",
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "shield",
+     "params": {
+      "magnitude": 5,
+      "duration": 30
+     }
+    }
+   ],
+   "description": "A shell of force, held by concentration."
+  },
+  {
+   "id": "swiftness",
+   "name": "Swiftness",
+   "school": "alteration",
+   "delivery": "self",
+   "level": 1,
+   "tags": [
+    "verbal"
+   ],
+   "effects": [
+    {
+     "effect": "fortify_speed",
+     "params": {
+      "magnitude": 30,
+      "duration": 20
+     }
+    }
+   ],
+   "description": "Quick feet."
+  },
+  {
+   "id": "drain_mana",
+   "name": "Drain Mana",
+   "school": "mysticism",
+   "delivery": "touch",
+   "level": 2,
+   "tags": [
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "drain_mana",
+     "params": {
+      "magnitude": [
+       10,
+       15
+      ]
+     },
+     "save": {
+      "attribute": "WIS",
+      "dc": "8 + floor((WIS-10)/2) + level",
+      "on_save": "negate"
+     }
+    }
+   ],
+   "description": "Pulls the magic out of another."
+  },
+  {
+   "id": "charm",
+   "name": "Charm",
+   "school": "mysticism",
+   "delivery": "touch",
+   "level": 1,
+   "concentration": true,
+   "tags": [
+    "verbal",
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "charm",
+     "params": {
+      "magnitude": 20,
+      "duration": 60
+     },
+     "save": {
+      "attribute": "WIS",
+      "dc": "8 + floor((CHA-10)/2) + level",
+      "on_save": "negate"
+     }
+    }
+   ],
+   "description": "The target warms to the caster. The game reports it; the GM and the target's agent decide what it means."
+  },
+  {
+   "id": "light",
+   "name": "Light",
+   "school": "alteration",
+   "delivery": "self",
+   "level": 0,
+   "tags": [
+    "verbal"
+   ],
+   "effects": [
+    {
+     "effect": "light",
+     "params": {
+      "duration": 120
+     }
+    }
+   ],
+   "description": "A glow around the caster. The game reports it for scripts to light."
+  },
+  {
+   "id": "hold_person",
+   "name": "Hold Person",
+   "school": "mysticism",
+   "delivery": "target",
+   "level": 2,
+   "concentration": true,
+   "tags": [
+    "verbal",
+    "somatic",
+    "material"
+   ],
+   "effects": [
+    {
+     "effect": "paralyze",
+     "params": {
+      "duration": 12
+     },
+     "save": {
+      "attribute": "WIS",
+      "dc": "8 + floor((WIS-10)/2) + level",
+      "on_save": "negate"
+     }
+    }
+   ],
+   "description": "Binds a foe where it stands."
+  },
+  {
+   "id": "cause_fear",
+   "name": "Cause Fear",
+   "school": "mysticism",
+   "delivery": "touch",
+   "level": 1,
+   "tags": [
+    "verbal"
+   ],
+   "effects": [
+    {
+     "effect": "frighten",
+     "params": {
+      "duration": 10
+     },
+     "save": {
+      "attribute": "WIS",
+      "dc": "8 + floor((CHA-10)/2) + level",
+      "on_save": "negate"
+     }
+    }
+   ],
+   "description": "Dread grips the target."
+  },
+  {
+   "id": "thunderwave",
+   "name": "Thunderwave",
+   "school": "destruction",
+   "delivery": "self",
+   "shape": "sphere",
+   "level": 1,
+   "tags": [
+    "verbal",
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "shock_damage",
+     "params": {
+      "magnitude": [
+       4,
+       10
+      ],
+      "area": 70
+     },
+     "save": {
+      "attribute": "CON",
+      "dc": "8 + floor((INT-10)/2) + level",
+      "on_save": "half"
+     }
+    },
+    {
+     "effect": "knock_prone",
+     "params": {
+      "duration": 3,
+      "area": 70
+     },
+     "save": {
+      "attribute": "STR",
+      "dc": "8 + floor((INT-10)/2) + level",
+      "on_save": "negate"
+     }
+    }
+   ],
+   "description": "A wave of force that bowls foes over."
+  },
+  {
+   "id": "invisibility",
+   "name": "Invisibility",
+   "school": "alteration",
+   "delivery": "self",
+   "level": 2,
+   "concentration": true,
+   "tags": [
+    "verbal",
+    "somatic"
+   ],
+   "effects": [
+    {
+     "effect": "invisibility",
+     "params": {
+      "duration": 30
+     }
+    }
+   ],
+   "description": "The caster fades from sight."
+  }
+ ]
+}

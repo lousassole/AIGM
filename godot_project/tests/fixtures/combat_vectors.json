@@ -1,0 +1,8419 @@
+{
+ "format": 1,
+ "cases": [
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "dagger",
+    "name": "Dagger",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 8,
+    "rarity": 100,
+    "durability": 30,
+    "art": "item.fantasy.dagger",
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple"
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "longsword",
+    "name": "Longsword",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 3.0,
+    "value": 15,
+    "rarity": 100,
+    "durability": 40,
+    "art": "item.fantasy.longsword",
+    "damage_dice": "1d8",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -3.0,
+    "damage_dice": "1d8",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "war_axe",
+    "name": "War Axe",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 3,
+    "weight": 4.0,
+    "value": 20,
+    "rarity": 100,
+    "durability": 45,
+    "art": "item.fantasy.war_axe",
+    "damage_dice": "1d10",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -3.0,
+    "damage_dice": "1d10",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "mace",
+    "name": "Mace",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 2,
+    "weight": 4.0,
+    "value": 16,
+    "rarity": 100,
+    "durability": 60,
+    "art": "item.fantasy.mace",
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple"
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -3.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "greatsword",
+    "name": "Greatsword",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 8,
+    "weight": 7.0,
+    "value": 45,
+    "rarity": 60,
+    "durability": 55,
+    "art": "item.fantasy.greatsword",
+    "damage_dice": "2d6",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -3.0,
+    "damage_dice": "2d6",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "shortbow",
+    "name": "Shortbow",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 25,
+    "rarity": 80,
+    "durability": 50,
+    "art": "item.fantasy.shortbow",
+    "damage_dice": "1d6",
+    "style": "ranged",
+    "proficiency": "simple",
+    "modifiers": {
+     "combat.attack_range": {
+      "add": 220
+     }
+    }
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d6",
+    "style": "ranged",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "hatchet",
+    "name": "Hatchet",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 2.0,
+    "value": 8,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.hatchet",
+    "tool": {
+     "functions": [
+      "chop",
+      "camp"
+     ],
+     "bonus": {
+      "survival": 1
+     }
+    },
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -3.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "pickaxe",
+    "name": "Pickaxe",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 4.0,
+    "value": 10,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.pickaxe",
+    "tool": {
+     "functions": [
+      "mine",
+      "dig"
+     ],
+     "bonus": {
+      "athletics": 1
+     }
+    },
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 50
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -3.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "skinning_knife",
+    "name": "Skinning Knife",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 0.5,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.skinning_knife",
+    "tool": {
+     "functions": [
+      "skin",
+      "cut"
+     ],
+     "bonus": {
+      "survival": 1,
+      "medicine": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple",
+    "durability": 30
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "sickle",
+    "name": "Sickle",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.sickle",
+    "tool": {
+     "functions": [
+      "forage",
+      "cut"
+     ],
+     "bonus": {
+      "alchemy": 1,
+      "survival": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple",
+    "durability": 30
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "shovel",
+    "name": "Shovel",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 3.0,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.shovel",
+    "tool": {
+     "functions": [
+      "dig",
+      "camp"
+     ],
+     "bonus": {
+      "athletics": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -3.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "smiths_hammer",
+    "name": "Smith's Hammer",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 2.0,
+    "value": 12,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.smiths_hammer",
+    "tool": {
+     "functions": [
+      "repair",
+      "smith"
+     ],
+     "bonus": {
+      "crafting": 2
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 60
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -3.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "saw",
+    "name": "Saw",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.5,
+    "value": 10,
+    "rarity": 30,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.saw",
+    "tool": {
+     "functions": [
+      "saw",
+      "cut"
+     ],
+     "bonus": {
+      "crafting": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -3.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 5,
+     "DEX": 8,
+     "CON": 11,
+     "INT": 7,
+     "WIS": 10,
+     "CHA": 6
+    },
+    "level": 1
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": null,
+   "profs": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 13.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -3.0,
+    "damage_dice": "1",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [],
+    "saves": {
+     "STR": -1.0,
+     "DEX": -1.0,
+     "CON": 2.0,
+     "INT": -2.0,
+     "WIS": 0.0,
+     "CHA": -2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "dagger",
+    "name": "Dagger",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 8,
+    "rarity": 100,
+    "durability": 30,
+    "art": "item.fantasy.dagger",
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple"
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 3.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "longsword",
+    "name": "Longsword",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 3.0,
+    "value": 15,
+    "rarity": 100,
+    "durability": 40,
+    "art": "item.fantasy.longsword",
+    "damage_dice": "1d8",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d8",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": false,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "war_axe",
+    "name": "War Axe",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 3,
+    "weight": 4.0,
+    "value": 20,
+    "rarity": 100,
+    "durability": 45,
+    "art": "item.fantasy.war_axe",
+    "damage_dice": "1d10",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d10",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": false,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "mace",
+    "name": "Mace",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 2,
+    "weight": 4.0,
+    "value": 16,
+    "rarity": 100,
+    "durability": 60,
+    "art": "item.fantasy.mace",
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple"
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "greatsword",
+    "name": "Greatsword",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 8,
+    "weight": 7.0,
+    "value": 45,
+    "rarity": 60,
+    "durability": 55,
+    "art": "item.fantasy.greatsword",
+    "damage_dice": "2d6",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": -1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "2d6",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": false,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "shortbow",
+    "name": "Shortbow",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 25,
+    "rarity": 80,
+    "durability": 50,
+    "art": "item.fantasy.shortbow",
+    "damage_dice": "1d6",
+    "style": "ranged",
+    "proficiency": "simple",
+    "modifiers": {
+     "combat.attack_range": {
+      "add": 220
+     }
+    }
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 3.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d6",
+    "style": "ranged",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "hatchet",
+    "name": "Hatchet",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 2.0,
+    "value": 8,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.hatchet",
+    "tool": {
+     "functions": [
+      "chop",
+      "camp"
+     ],
+     "bonus": {
+      "survival": 1
+     }
+    },
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "pickaxe",
+    "name": "Pickaxe",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 4.0,
+    "value": 10,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.pickaxe",
+    "tool": {
+     "functions": [
+      "mine",
+      "dig"
+     ],
+     "bonus": {
+      "athletics": 1
+     }
+    },
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 50
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "skinning_knife",
+    "name": "Skinning Knife",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 0.5,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.skinning_knife",
+    "tool": {
+     "functions": [
+      "skin",
+      "cut"
+     ],
+     "bonus": {
+      "survival": 1,
+      "medicine": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple",
+    "durability": 30
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 3.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "sickle",
+    "name": "Sickle",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.sickle",
+    "tool": {
+     "functions": [
+      "forage",
+      "cut"
+     ],
+     "bonus": {
+      "alchemy": 1,
+      "survival": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple",
+    "durability": 30
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 3.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "shovel",
+    "name": "Shovel",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 3.0,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.shovel",
+    "tool": {
+     "functions": [
+      "dig",
+      "camp"
+     ],
+     "bonus": {
+      "athletics": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "smiths_hammer",
+    "name": "Smith's Hammer",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 2.0,
+    "value": 12,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.smiths_hammer",
+    "tool": {
+     "functions": [
+      "repair",
+      "smith"
+     ],
+     "bonus": {
+      "crafting": 2
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 60
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "saw",
+    "name": "Saw",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.5,
+    "value": 10,
+    "rarity": 30,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.saw",
+    "tool": {
+     "functions": [
+      "saw",
+      "cut"
+     ],
+     "bonus": {
+      "crafting": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 9,
+     "DEX": 12,
+     "CON": 15,
+     "INT": 11,
+     "WIS": 14,
+     "CHA": 10
+    },
+    "level": 4
+   },
+   "worn": [
+    {
+     "id": "leather_cap",
+     "name": "Leather Cap",
+     "kind": "armor",
+     "level": 1,
+     "weight": 1.0,
+     "value": 5,
+     "rarity": 100,
+     "durability": 25,
+     "art": "item.fantasy.leather_cap",
+     "layer": "armor",
+     "covers": [
+      "head"
+     ],
+     "armor": 1,
+     "ac": 0,
+     "proficiency": "light"
+    },
+    {
+     "id": "chain_mail",
+     "name": "Chain Mail",
+     "kind": "armor",
+     "level": 5,
+     "weight": 12.0,
+     "value": 60,
+     "rarity": 100,
+     "durability": 60,
+     "art": "item.fantasy.chain_mail",
+     "layer": "mail",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 3,
+     "ac": 3,
+     "dex_cap": 2,
+     "proficiency": "medium"
+    },
+    {
+     "id": "vambrace",
+     "name": "Vambrace",
+     "kind": "armor",
+     "level": 3,
+     "weight": 1.0,
+     "value": 6,
+     "rarity": 100,
+     "durability": 35,
+     "layer": "armor",
+     "covers": [
+      "forearm"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.vambrace",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "medium"
+    },
+    {
+     "id": "greave",
+     "name": "Greave",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shin"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.greave",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": null,
+   "profs": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": -1.0,
+    "damage_dice": "1",
+    "style": "melee",
+    "proficiency": 2.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "chain_mail",
+     "vambrace",
+     "greave"
+    ],
+    "saves": {
+     "STR": -1.0,
+     "DEX": 3.0,
+     "CON": 2.0,
+     "INT": 2.0,
+     "WIS": 2.0,
+     "CHA": 0.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "dagger",
+    "name": "Dagger",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 8,
+    "rarity": 100,
+    "durability": 30,
+    "art": "item.fantasy.dagger",
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple"
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 7.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 4.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "longsword",
+    "name": "Longsword",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 3.0,
+    "value": 15,
+    "rarity": 100,
+    "durability": 40,
+    "art": "item.fantasy.longsword",
+    "damage_dice": "1d8",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d8",
+    "style": "melee",
+    "proficiency": 4.0,
+    "weapon_proficient": false,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "war_axe",
+    "name": "War Axe",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 3,
+    "weight": 4.0,
+    "value": 20,
+    "rarity": 100,
+    "durability": 45,
+    "art": "item.fantasy.war_axe",
+    "damage_dice": "1d10",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d10",
+    "style": "melee",
+    "proficiency": 4.0,
+    "weapon_proficient": false,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "mace",
+    "name": "Mace",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 2,
+    "weight": 4.0,
+    "value": 16,
+    "rarity": 100,
+    "durability": 60,
+    "art": "item.fantasy.mace",
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple"
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 5.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 4.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "greatsword",
+    "name": "Greatsword",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 8,
+    "weight": 7.0,
+    "value": 45,
+    "rarity": 60,
+    "durability": 55,
+    "art": "item.fantasy.greatsword",
+    "damage_dice": "2d6",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 1.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "2d6",
+    "style": "melee",
+    "proficiency": 4.0,
+    "weapon_proficient": false,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "shortbow",
+    "name": "Shortbow",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 25,
+    "rarity": 80,
+    "durability": 50,
+    "art": "item.fantasy.shortbow",
+    "damage_dice": "1d6",
+    "style": "ranged",
+    "proficiency": "simple",
+    "modifiers": {
+     "combat.attack_range": {
+      "add": 220
+     }
+    }
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 7.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d6",
+    "style": "ranged",
+    "proficiency": 4.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "hatchet",
+    "name": "Hatchet",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 2.0,
+    "value": 8,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.hatchet",
+    "tool": {
+     "functions": [
+      "chop",
+      "camp"
+     ],
+     "bonus": {
+      "survival": 1
+     }
+    },
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 5.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 4.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "pickaxe",
+    "name": "Pickaxe",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 4.0,
+    "value": 10,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.pickaxe",
+    "tool": {
+     "functions": [
+      "mine",
+      "dig"
+     ],
+     "bonus": {
+      "athletics": 1
+     }
+    },
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 50
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 5.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 4.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "skinning_knife",
+    "name": "Skinning Knife",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 0.5,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.skinning_knife",
+    "tool": {
+     "functions": [
+      "skin",
+      "cut"
+     ],
+     "bonus": {
+      "survival": 1,
+      "medicine": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple",
+    "durability": 30
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 7.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 4.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "sickle",
+    "name": "Sickle",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.sickle",
+    "tool": {
+     "functions": [
+      "forage",
+      "cut"
+     ],
+     "bonus": {
+      "alchemy": 1,
+      "survival": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple",
+    "durability": 30
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 7.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 4.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "shovel",
+    "name": "Shovel",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 3.0,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.shovel",
+    "tool": {
+     "functions": [
+      "dig",
+      "camp"
+     ],
+     "bonus": {
+      "athletics": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 5.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 4.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "smiths_hammer",
+    "name": "Smith's Hammer",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 2.0,
+    "value": 12,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.smiths_hammer",
+    "tool": {
+     "functions": [
+      "repair",
+      "smith"
+     ],
+     "bonus": {
+      "crafting": 2
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 60
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 5.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 4.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "saw",
+    "name": "Saw",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.5,
+    "value": 10,
+    "rarity": 30,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.saw",
+    "tool": {
+     "functions": [
+      "saw",
+      "cut"
+     ],
+     "bonus": {
+      "crafting": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 5.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 4.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 13,
+     "DEX": 16,
+     "CON": 19,
+     "INT": 15,
+     "WIS": 18,
+     "CHA": 14
+    },
+    "level": 9
+   },
+   "worn": [
+    {
+     "id": "iron_helm",
+     "name": "Iron Helm",
+     "kind": "armor",
+     "level": 4,
+     "weight": 3.0,
+     "value": 18,
+     "rarity": 100,
+     "durability": 45,
+     "art": "item.fantasy.iron_helm",
+     "layer": "armor",
+     "covers": [
+      "head",
+      "face"
+     ],
+     "armor": 3,
+     "ac": 1,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "plate_armor",
+     "name": "Plate Cuirass",
+     "kind": "armor",
+     "level": 10,
+     "weight": 20.0,
+     "value": 150,
+     "rarity": 50,
+     "durability": 80,
+     "art": "item.fantasy.plate_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 5,
+     "ac": 3,
+     "dex_cap": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "gauntlet",
+     "name": "Gauntlet",
+     "kind": "armor",
+     "level": 4,
+     "weight": 1.0,
+     "value": 8,
+     "rarity": 100,
+     "durability": 40,
+     "layer": "armor",
+     "covers": [
+      "hand"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.gauntlet",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    },
+    {
+     "id": "sabaton",
+     "name": "Sabaton",
+     "kind": "armor",
+     "level": 5,
+     "weight": 1.5,
+     "value": 8,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "foot"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.sabaton",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": null,
+   "profs": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   },
+   "summary": {
+    "armor_class": 14.0,
+    "attack_bonus": 5.0,
+    "damage_bonus": 1.0,
+    "damage_dice": "1",
+    "style": "melee",
+    "proficiency": 4.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "iron_helm",
+     "plate_armor",
+     "gauntlet",
+     "sabaton"
+    ],
+    "saves": {
+     "STR": 1.0,
+     "DEX": 3.0,
+     "CON": 4.0,
+     "INT": 6.0,
+     "WIS": 8.0,
+     "CHA": 2.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "dagger",
+    "name": "Dagger",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 8,
+    "rarity": 100,
+    "durability": 30,
+    "art": "item.fantasy.dagger",
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple"
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 11.0,
+    "damage_bonus": 5.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "longsword",
+    "name": "Longsword",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 3.0,
+    "value": 15,
+    "rarity": 100,
+    "durability": 40,
+    "art": "item.fantasy.longsword",
+    "damage_dice": "1d8",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 9.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d8",
+    "style": "melee",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "war_axe",
+    "name": "War Axe",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 3,
+    "weight": 4.0,
+    "value": 20,
+    "rarity": 100,
+    "durability": 45,
+    "art": "item.fantasy.war_axe",
+    "damage_dice": "1d10",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 9.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d10",
+    "style": "melee",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "mace",
+    "name": "Mace",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 2,
+    "weight": 4.0,
+    "value": 16,
+    "rarity": 100,
+    "durability": 60,
+    "art": "item.fantasy.mace",
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple"
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 9.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "greatsword",
+    "name": "Greatsword",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 8,
+    "weight": 7.0,
+    "value": 45,
+    "rarity": 60,
+    "durability": 55,
+    "art": "item.fantasy.greatsword",
+    "damage_dice": "2d6",
+    "style": "melee",
+    "proficiency": "martial"
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 9.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "2d6",
+    "style": "melee",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "shortbow",
+    "name": "Shortbow",
+    "kind": "weapon",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 25,
+    "rarity": 80,
+    "durability": 50,
+    "art": "item.fantasy.shortbow",
+    "damage_dice": "1d6",
+    "style": "ranged",
+    "proficiency": "simple",
+    "modifiers": {
+     "combat.attack_range": {
+      "add": 220
+     }
+    }
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 11.0,
+    "damage_bonus": 5.0,
+    "damage_dice": "1d6",
+    "style": "ranged",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "hatchet",
+    "name": "Hatchet",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 2.0,
+    "value": 8,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.hatchet",
+    "tool": {
+     "functions": [
+      "chop",
+      "camp"
+     ],
+     "bonus": {
+      "survival": 1
+     }
+    },
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 9.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "pickaxe",
+    "name": "Pickaxe",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 4.0,
+    "value": 10,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.pickaxe",
+    "tool": {
+     "functions": [
+      "mine",
+      "dig"
+     ],
+     "bonus": {
+      "athletics": 1
+     }
+    },
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 50
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 9.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d6",
+    "style": "melee",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "skinning_knife",
+    "name": "Skinning Knife",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 0.5,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.skinning_knife",
+    "tool": {
+     "functions": [
+      "skin",
+      "cut"
+     ],
+     "bonus": {
+      "survival": 1,
+      "medicine": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple",
+    "durability": 30
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 11.0,
+    "damage_bonus": 5.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "sickle",
+    "name": "Sickle",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.0,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.sickle",
+    "tool": {
+     "functions": [
+      "forage",
+      "cut"
+     ],
+     "bonus": {
+      "alchemy": 1,
+      "survival": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": "simple",
+    "durability": 30
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 11.0,
+    "damage_bonus": 5.0,
+    "damage_dice": "1d4",
+    "style": "finesse",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "shovel",
+    "name": "Shovel",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 3.0,
+    "value": 6,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.shovel",
+    "tool": {
+     "functions": [
+      "dig",
+      "camp"
+     ],
+     "bonus": {
+      "athletics": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 9.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "smiths_hammer",
+    "name": "Smith's Hammer",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 2.0,
+    "value": 12,
+    "rarity": 40,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.smiths_hammer",
+    "tool": {
+     "functions": [
+      "repair",
+      "smith"
+     ],
+     "bonus": {
+      "crafting": 2
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 60
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 9.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": {
+    "id": "saw",
+    "name": "Saw",
+    "kind": "tool",
+    "slot": "main_hand",
+    "level": 1,
+    "weight": 1.5,
+    "value": 10,
+    "rarity": 30,
+    "tiers": [
+     "common",
+     "well_made",
+     "high_quality",
+     "mastercrafted"
+    ],
+    "art": "item.fantasy.saw",
+    "tool": {
+     "functions": [
+      "saw",
+      "cut"
+     ],
+     "bonus": {
+      "crafting": 1
+     }
+    },
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": "simple",
+    "durability": 40
+   },
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 9.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1d4",
+    "style": "melee",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  },
+  {
+   "module": "d20_combat",
+   "sheet": {
+    "attributes": {
+     "STR": 17,
+     "DEX": 20,
+     "CON": 23,
+     "INT": 19,
+     "WIS": 22,
+     "CHA": 18
+    },
+    "level": 17
+   },
+   "worn": [
+    {
+     "id": "round_shield",
+     "name": "Round Shield",
+     "kind": "armor",
+     "slot": "off_hand",
+     "level": 1,
+     "weight": 5.0,
+     "value": 12,
+     "rarity": 100,
+     "durability": 50,
+     "art": "item.fantasy.round_shield",
+     "ac": 2,
+     "proficiency": "shield"
+    },
+    {
+     "id": "leather_armor",
+     "name": "Leather Armor",
+     "kind": "armor",
+     "level": 1,
+     "weight": 6.0,
+     "value": 20,
+     "rarity": 100,
+     "durability": 40,
+     "art": "item.fantasy.leather_armor",
+     "layer": "armor",
+     "covers": [
+      "torso",
+      "waist"
+     ],
+     "armor": 2,
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "gambeson",
+     "name": "Gambeson",
+     "kind": "armor",
+     "level": 2,
+     "weight": 4.0,
+     "value": 10,
+     "rarity": 100,
+     "durability": 30,
+     "layer": "padding",
+     "covers": [
+      "torso",
+      "waist",
+      "shoulder_l",
+      "shoulder_r",
+      "upper_arm_l",
+      "upper_arm_r"
+     ],
+     "armor": 1,
+     "art": "item.fantasy.gambeson",
+     "ac": 1,
+     "proficiency": "light"
+    },
+    {
+     "id": "pauldron",
+     "name": "Pauldron",
+     "kind": "armor",
+     "level": 4,
+     "weight": 2.0,
+     "value": 9,
+     "rarity": 100,
+     "durability": 45,
+     "layer": "armor",
+     "covers": [
+      "shoulder"
+     ],
+     "armor": 2,
+     "art": "item.fantasy.pauldron",
+     "sided": true,
+     "pair": true,
+     "ac": 0,
+     "proficiency": "heavy"
+    }
+   ],
+   "weapon": null,
+   "profs": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   },
+   "summary": {
+    "armor_class": 19.0,
+    "attack_bonus": 9.0,
+    "damage_bonus": 3.0,
+    "damage_dice": "1",
+    "style": "melee",
+    "proficiency": 6.0,
+    "weapon_proficient": true,
+    "untrained_armor": [
+     "pauldron"
+    ],
+    "saves": {
+     "STR": 9.0,
+     "DEX": 11.0,
+     "CON": 6.0,
+     "INT": 4.0,
+     "WIS": 6.0,
+     "CHA": 4.0
+    }
+   }
+  }
+ ]
+}

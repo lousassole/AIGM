@@ -1,0 +1,38 @@
+{
+  "blueprint_id": "loot_cache",
+  "blueprint_kind": "prefab",
+  "version": 1,
+  "dimension": "2d",
+  "parameters": {
+    "cache_id": {
+      "type": "string",
+      "default": "camp_cache"
+    }
+  },
+  "components": [
+    {
+      "type": "inventory",
+      "component_id": "inventory",
+      "values": {
+        "loot_table": "raider_guard_loot",
+        "grid": [
+          24,
+          12
+        ],
+        "can_equip": false
+      }
+    }
+  ],
+  "children": [],
+  "references": [
+    {
+      "resource_type": "loot_table",
+      "target": "raider_guard_loot",
+      "selection_mode": "weighted"
+    }
+  ],
+  "metadata": {
+    "runtime_scene": "res://scenes/pickup.tscn",
+    "role": "loot_cache"
+  }
+}

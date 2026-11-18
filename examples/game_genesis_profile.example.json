@@ -1,0 +1,53 @@
+{
+  "profile_id": "ashen_frontier",
+  "schema_version": 1,
+  "profile_version": 1,
+  "source": "guided_interview",
+  "source_prompt": null,
+  "status": "draft",
+  "concept": {
+    "premise": "A frontier settlement survives on the edge of a vast ash desert.",
+    "player_role": "A newly appointed pathfinder responsible for keeping trade routes open."
+  },
+  "genre_setting": {
+    "primary_genre": "survival adventure with light RPG elements",
+    "setting": "A low-fantasy volcanic frontier",
+    "tone": "Mysterious, dangerous, but ultimately hopeful"
+  },
+  "art_direction": {
+    "style": "Stylized hand-painted fantasy",
+    "complexity": "Moderately detailed",
+    "palette_atmosphere": "Warm ember highlights against cool ash-grey shadows"
+  },
+  "presentation": {
+    "camera_perspective": "Isometric",
+    "presentation_mode": "Real-time exploration with pause-and-plan encounters"
+  },
+  "gameplay_loops": {
+    "primary": "Explore routes -> gather supplies -> return safely -> improve the settlement",
+    "secondary": ["Crafting", "Trading", "Faction diplomacy", "Creature tracking"]
+  },
+  "combat_conflict": {
+    "model": "Real-time action combat with stealth and negotiation alternatives",
+    "challenge_and_failure": "Failure costs supplies and changes local faction conditions; it does not erase the campaign."
+  },
+  "progression": {
+    "model": "Equipment, settlement upgrades, learned routes, and relationships"
+  },
+  "world_simulation": {
+    "systems": ["Weather", "Trade routes", "Creature migration", "Settlement needs"],
+    "factions_and_relationships": "Factions remember deals and react to supply, territory, and player choices."
+  },
+  "narrative": {
+    "structure": "Emergent sandbox with authored regional mysteries",
+    "player_freedom": "High; players may ignore the main mystery and reshape the frontier."
+  },
+  "ai_configuration": {
+    "agents_and_director": "Important NPCs and creatures have independent goals; the World Director maintains pacing but does not force a main quest."
+  },
+  "technical_requirements": {},
+  "confirmed_decisions": [],
+  "assumptions": [],
+  "unresolved_questions": [],
+  "decision_log": []
+}

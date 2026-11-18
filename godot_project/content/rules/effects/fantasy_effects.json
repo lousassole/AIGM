@@ -1,0 +1,307 @@
+{
+ "module_id": "fantasy_effects",
+ "kind": "effects",
+ "format": 1,
+ "name": "Fantasy effects",
+ "description": "The magic effects of the heroic fantasy system. Items, spells, potions, and enchantments all draw on this library.",
+ "effects": [
+  {
+   "id": "fortify_strength",
+   "name": "Fortify Strength",
+   "apply": "modifier",
+   "describe": "+{v} Strength",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "attr.STR",
+   "op": "add",
+   "school": "restoration"
+  },
+  {
+   "id": "fortify_dexterity",
+   "name": "Fortify Dexterity",
+   "apply": "modifier",
+   "describe": "+{v} Dexterity",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "attr.DEX",
+   "op": "add",
+   "school": "restoration"
+  },
+  {
+   "id": "fortify_constitution",
+   "name": "Fortify Constitution",
+   "apply": "modifier",
+   "describe": "+{v} Constitution",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "attr.CON",
+   "op": "add",
+   "school": "restoration"
+  },
+  {
+   "id": "fortify_intelligence",
+   "name": "Fortify Intelligence",
+   "apply": "modifier",
+   "describe": "+{v} Intelligence",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "attr.INT",
+   "op": "add",
+   "school": "restoration"
+  },
+  {
+   "id": "fortify_wisdom",
+   "name": "Fortify Wisdom",
+   "apply": "modifier",
+   "describe": "+{v} Wisdom",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "attr.WIS",
+   "op": "add",
+   "school": "restoration"
+  },
+  {
+   "id": "fortify_charisma",
+   "name": "Fortify Charisma",
+   "apply": "modifier",
+   "describe": "+{v} Charisma",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "attr.CHA",
+   "op": "add",
+   "school": "restoration"
+  },
+  {
+   "id": "fortify_attack",
+   "name": "Fortify Attack",
+   "apply": "modifier",
+   "describe": "+{v} attack",
+   "harmful": false,
+   "base_cost": 2,
+   "target": "combat.attack_power",
+   "op": "add",
+   "school": "alteration"
+  },
+  {
+   "id": "fortify_health",
+   "name": "Fortify Health",
+   "apply": "modifier",
+   "describe": "+{v} maximum health",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "health.max_health",
+   "op": "add",
+   "school": "restoration"
+  },
+  {
+   "id": "shield",
+   "name": "Shield",
+   "apply": "modifier",
+   "describe": "+{v} armor",
+   "harmful": false,
+   "base_cost": 2,
+   "target": "health.armor",
+   "op": "add",
+   "school": "alteration"
+  },
+  {
+   "id": "fortify_speed",
+   "name": "Swiftness",
+   "apply": "modifier",
+   "describe": "+{v}% movement speed",
+   "harmful": false,
+   "base_cost": 2,
+   "target": "movement.speed",
+   "op": "percent",
+   "school": "alteration"
+  },
+  {
+   "id": "fortify_detection",
+   "name": "Keen Senses",
+   "apply": "modifier",
+   "describe": "+{v} detection range",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "perception.detection_range",
+   "op": "add",
+   "school": "mysticism"
+  },
+  {
+   "id": "regenerate",
+   "name": "Regenerate",
+   "apply": "tick",
+   "describe": "restores {v} health per second",
+   "harmful": false,
+   "base_cost": 5,
+   "target": "health",
+   "school": "restoration"
+  },
+  {
+   "id": "restore_health",
+   "name": "Restore Health",
+   "apply": "heal",
+   "describe": "restores {v} health",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "health",
+   "school": "restoration"
+  },
+  {
+   "id": "fire_damage",
+   "name": "Fire Damage",
+   "apply": "damage",
+   "describe": "{v} fire damage",
+   "harmful": true,
+   "base_cost": 3,
+   "damage_type": "fire",
+   "school": "destruction"
+  },
+  {
+   "id": "frost_damage",
+   "name": "Frost Damage",
+   "apply": "damage",
+   "describe": "{v} frost damage",
+   "harmful": true,
+   "base_cost": 3,
+   "damage_type": "frost",
+   "school": "destruction"
+  },
+  {
+   "id": "shock_damage",
+   "name": "Shock Damage",
+   "apply": "damage",
+   "describe": "{v} shock damage",
+   "harmful": true,
+   "base_cost": 3,
+   "damage_type": "shock",
+   "school": "destruction"
+  },
+  {
+   "id": "poison",
+   "name": "Poison",
+   "apply": "tick",
+   "describe": "drains {v} health per second",
+   "harmful": true,
+   "base_cost": 4,
+   "target": "health",
+   "school": "destruction",
+   "sign": -1
+  },
+  {
+   "id": "identify",
+   "name": "Identify",
+   "apply": "special",
+   "describe": "reveals an item's properties",
+   "harmful": false,
+   "base_cost": 5,
+   "school": "mysticism"
+  },
+  {
+   "id": "repair",
+   "name": "Mend",
+   "apply": "special",
+   "describe": "restores {v} durability",
+   "harmful": false,
+   "base_cost": 2,
+   "school": "alteration"
+  },
+  {
+   "id": "unbreakable",
+   "name": "Unbreakable",
+   "apply": "special",
+   "describe": "never loses durability",
+   "harmful": false,
+   "base_cost": 10,
+   "school": "alteration"
+  },
+  {
+   "id": "restore_mana",
+   "name": "Restore Mana",
+   "apply": "change",
+   "describe": "restores {v} mana",
+   "harmful": false,
+   "base_cost": 2,
+   "target": "tracker.mana",
+   "school": "mysticism"
+  },
+  {
+   "id": "drain_mana",
+   "name": "Drain Mana",
+   "apply": "change",
+   "describe": "drains {v} mana",
+   "harmful": true,
+   "base_cost": 2,
+   "target": "tracker.mana",
+   "sign": -1,
+   "school": "mysticism"
+  },
+  {
+   "id": "charm",
+   "name": "Charm",
+   "apply": "event",
+   "describe": "makes the target friendlier by {v}",
+   "harmful": false,
+   "base_cost": 3,
+   "school": "mysticism"
+  },
+  {
+   "id": "light",
+   "name": "Light",
+   "apply": "event",
+   "describe": "sheds light",
+   "harmful": false,
+   "base_cost": 1,
+   "school": "alteration"
+  },
+  {
+   "id": "paralyze",
+   "name": "Paralyze",
+   "apply": "condition",
+   "condition": "paralyzed",
+   "describe": "paralyzes",
+   "harmful": true,
+   "base_cost": 6,
+   "school": "mysticism"
+  },
+  {
+   "id": "frighten",
+   "name": "Frighten",
+   "apply": "condition",
+   "condition": "frightened",
+   "describe": "frightens",
+   "harmful": true,
+   "base_cost": 3,
+   "school": "mysticism"
+  },
+  {
+   "id": "knock_prone",
+   "name": "Knock Prone",
+   "apply": "condition",
+   "condition": "prone",
+   "describe": "knocks prone",
+   "harmful": true,
+   "base_cost": 2,
+   "school": "alteration"
+  },
+  {
+   "id": "blind",
+   "name": "Blind",
+   "apply": "condition",
+   "condition": "blinded",
+   "describe": "blinds",
+   "harmful": true,
+   "base_cost": 4,
+   "school": "alteration"
+  },
+  {
+   "id": "invisibility",
+   "name": "Invisibility",
+   "apply": "condition",
+   "condition": "invisible",
+   "describe": "turns invisible",
+   "harmful": false,
+   "base_cost": 5,
+   "school": "alteration"
+  }
+ ]
+}

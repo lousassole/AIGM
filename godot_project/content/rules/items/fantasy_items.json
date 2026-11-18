@@ -1,0 +1,3167 @@
+{
+ "module_id": "fantasy_items",
+ "kind": "items",
+ "format": 1,
+ "name": "Fantasy items",
+ "effects": "fantasy_effects",
+ "description": "Arms, armor, trinkets, and supplies for heroic fantasy: seven tiers from common to unique, with prefixes and suffixes.",
+ "item_level": "1 + floor(distance/2) + depth*3",
+ "slots": [
+  "main_hand",
+  "off_hand",
+  "neck",
+  "ring",
+  "bag"
+ ],
+ "tiers": [
+  {
+   "id": "common",
+   "name": "Common",
+   "color": "#c8c8c8",
+   "quality": 1.0,
+   "rarity": 400,
+   "min_level": 1,
+   "name_format": "{base}"
+  },
+  {
+   "id": "well_made",
+   "name": "Well-made",
+   "color": "#e8e8e8",
+   "quality": 1.15,
+   "rarity": 200,
+   "min_level": 1,
+   "name_format": "Well-made {base}",
+   "value": 1.3
+  },
+  {
+   "id": "high_quality",
+   "name": "High quality",
+   "color": "#9fd8a0",
+   "quality": 1.3,
+   "rarity": 90,
+   "min_level": 4,
+   "name_format": "High-quality {base}",
+   "value": 1.8
+  },
+  {
+   "id": "mastercrafted",
+   "name": "Mastercrafted",
+   "color": "#7fb3ff",
+   "quality": 1.5,
+   "rarity": 30,
+   "min_level": 8,
+   "name_format": "Mastercrafted {base}",
+   "value": 3.0
+  },
+  {
+   "id": "magic",
+   "name": "Magic",
+   "color": "#6c8cff",
+   "quality": 1.0,
+   "rarity": 160,
+   "min_level": 1,
+   "affixes": [
+    1,
+    2
+   ],
+   "prefixes": 1,
+   "suffixes": 1,
+   "name_format": "{prefix} {base} {suffix}",
+   "value": 2.0
+  },
+  {
+   "id": "legendary",
+   "name": "Legendary",
+   "color": "#ffd24a",
+   "quality": 1.1,
+   "rarity": 25,
+   "min_level": 6,
+   "affixes": [
+    3,
+    5
+   ],
+   "prefixes": 3,
+   "suffixes": 3,
+   "name_format": "{rare}",
+   "value": 5.0
+  },
+  {
+   "id": "unique",
+   "name": "Unique",
+   "color": "#d08a3a",
+   "quality": 1.0,
+   "rarity": 6,
+   "min_level": 5,
+   "unique": true,
+   "fallback": "legendary",
+   "name_format": "{unique}",
+   "value": 8.0
+  }
+ ],
+ "bases": [
+  {
+   "id": "dagger",
+   "name": "Dagger",
+   "kind": "weapon",
+   "slot": "main_hand",
+   "level": 1,
+   "weight": 1.0,
+   "value": 8,
+   "rarity": 100,
+   "durability": 30,
+   "art": "item.fantasy.dagger",
+   "damage_dice": "1d4",
+   "style": "finesse",
+   "proficiency": "simple"
+  },
+  {
+   "id": "longsword",
+   "name": "Longsword",
+   "kind": "weapon",
+   "slot": "main_hand",
+   "level": 1,
+   "weight": 3.0,
+   "value": 15,
+   "rarity": 100,
+   "durability": 40,
+   "art": "item.fantasy.longsword",
+   "damage_dice": "1d8",
+   "style": "melee",
+   "proficiency": "martial"
+  },
+  {
+   "id": "war_axe",
+   "name": "War Axe",
+   "kind": "weapon",
+   "slot": "main_hand",
+   "level": 3,
+   "weight": 4.0,
+   "value": 20,
+   "rarity": 100,
+   "durability": 45,
+   "art": "item.fantasy.war_axe",
+   "damage_dice": "1d10",
+   "style": "melee",
+   "proficiency": "martial"
+  },
+  {
+   "id": "mace",
+   "name": "Mace",
+   "kind": "weapon",
+   "slot": "main_hand",
+   "level": 2,
+   "weight": 4.0,
+   "value": 16,
+   "rarity": 100,
+   "durability": 60,
+   "art": "item.fantasy.mace",
+   "damage_dice": "1d6",
+   "style": "melee",
+   "proficiency": "simple"
+  },
+  {
+   "id": "greatsword",
+   "name": "Greatsword",
+   "kind": "weapon",
+   "slot": "main_hand",
+   "level": 8,
+   "weight": 7.0,
+   "value": 45,
+   "rarity": 60,
+   "durability": 55,
+   "art": "item.fantasy.greatsword",
+   "damage_dice": "2d6",
+   "style": "melee",
+   "proficiency": "martial"
+  },
+  {
+   "id": "shortbow",
+   "name": "Shortbow",
+   "kind": "weapon",
+   "slot": "main_hand",
+   "level": 1,
+   "weight": 1.0,
+   "value": 25,
+   "rarity": 80,
+   "durability": 50,
+   "art": "item.fantasy.shortbow",
+   "damage_dice": "1d6",
+   "style": "ranged",
+   "proficiency": "simple",
+   "modifiers": {
+    "combat.attack_range": {
+     "add": 220
+    }
+   }
+  },
+  {
+   "id": "round_shield",
+   "name": "Round Shield",
+   "kind": "armor",
+   "slot": "off_hand",
+   "level": 1,
+   "weight": 5.0,
+   "value": 12,
+   "rarity": 100,
+   "durability": 50,
+   "art": "item.fantasy.round_shield",
+   "ac": 2,
+   "proficiency": "shield"
+  },
+  {
+   "id": "leather_cap",
+   "name": "Leather Cap",
+   "kind": "armor",
+   "level": 1,
+   "weight": 1.0,
+   "value": 5,
+   "rarity": 100,
+   "durability": 25,
+   "art": "item.fantasy.leather_cap",
+   "layer": "armor",
+   "covers": [
+    "head"
+   ],
+   "armor": 1,
+   "ac": 0,
+   "proficiency": "light"
+  },
+  {
+   "id": "iron_helm",
+   "name": "Iron Helm",
+   "kind": "armor",
+   "level": 4,
+   "weight": 3.0,
+   "value": 18,
+   "rarity": 100,
+   "durability": 45,
+   "art": "item.fantasy.iron_helm",
+   "layer": "armor",
+   "covers": [
+    "head",
+    "face"
+   ],
+   "armor": 3,
+   "ac": 1,
+   "proficiency": "heavy"
+  },
+  {
+   "id": "leather_armor",
+   "name": "Leather Armor",
+   "kind": "armor",
+   "level": 1,
+   "weight": 6.0,
+   "value": 20,
+   "rarity": 100,
+   "durability": 40,
+   "art": "item.fantasy.leather_armor",
+   "layer": "armor",
+   "covers": [
+    "torso",
+    "waist"
+   ],
+   "armor": 2,
+   "ac": 1,
+   "proficiency": "light"
+  },
+  {
+   "id": "chain_mail",
+   "name": "Chain Mail",
+   "kind": "armor",
+   "level": 5,
+   "weight": 12.0,
+   "value": 60,
+   "rarity": 100,
+   "durability": 60,
+   "art": "item.fantasy.chain_mail",
+   "layer": "mail",
+   "covers": [
+    "torso",
+    "waist",
+    "shoulder_l",
+    "shoulder_r",
+    "upper_arm_l",
+    "upper_arm_r"
+   ],
+   "armor": 3,
+   "ac": 3,
+   "dex_cap": 2,
+   "proficiency": "medium"
+  },
+  {
+   "id": "plate_armor",
+   "name": "Plate Cuirass",
+   "kind": "armor",
+   "level": 10,
+   "weight": 20.0,
+   "value": 150,
+   "rarity": 50,
+   "durability": 80,
+   "art": "item.fantasy.plate_armor",
+   "layer": "armor",
+   "covers": [
+    "torso",
+    "waist"
+   ],
+   "armor": 5,
+   "ac": 3,
+   "dex_cap": 0,
+   "proficiency": "heavy"
+  },
+  {
+   "id": "loincloth",
+   "name": "Loincloth",
+   "kind": "armor",
+   "level": 1,
+   "weight": 0.2,
+   "value": 1,
+   "rarity": 60,
+   "durability": 10,
+   "layer": "under",
+   "covers": [
+    "waist"
+   ],
+   "armor": 0,
+   "art": "item.fantasy.loincloth"
+  },
+  {
+   "id": "linen_shirt",
+   "name": "Linen Shirt",
+   "kind": "armor",
+   "level": 1,
+   "weight": 0.5,
+   "value": 3,
+   "rarity": 100,
+   "durability": 15,
+   "layer": "clothing",
+   "covers": [
+    "torso",
+    "upper_arm_l",
+    "upper_arm_r",
+    "forearm_l",
+    "forearm_r"
+   ],
+   "armor": 0,
+   "art": "item.fantasy.linen_shirt"
+  },
+  {
+   "id": "trousers",
+   "name": "Trousers",
+   "kind": "armor",
+   "level": 1,
+   "weight": 0.8,
+   "value": 3,
+   "rarity": 100,
+   "durability": 15,
+   "layer": "clothing",
+   "covers": [
+    "waist",
+    "thigh_l",
+    "thigh_r",
+    "shin_l",
+    "shin_r"
+   ],
+   "armor": 0,
+   "art": "item.fantasy.trousers"
+  },
+  {
+   "id": "glove",
+   "name": "Leather Glove",
+   "kind": "armor",
+   "level": 1,
+   "weight": 0.25,
+   "value": 3,
+   "rarity": 100,
+   "durability": 20,
+   "layer": "clothing",
+   "covers": [
+    "hand"
+   ],
+   "armor": 1,
+   "art": "item.fantasy.glove",
+   "sided": true,
+   "pair": true
+  },
+  {
+   "id": "boot",
+   "name": "Leather Boot",
+   "kind": "armor",
+   "level": 1,
+   "weight": 0.75,
+   "value": 4,
+   "rarity": 100,
+   "durability": 25,
+   "layer": "clothing",
+   "covers": [
+    "foot"
+   ],
+   "armor": 1,
+   "art": "item.fantasy.boot",
+   "sided": true,
+   "pair": true
+  },
+  {
+   "id": "gambeson",
+   "name": "Gambeson",
+   "kind": "armor",
+   "level": 2,
+   "weight": 4.0,
+   "value": 10,
+   "rarity": 100,
+   "durability": 30,
+   "layer": "padding",
+   "covers": [
+    "torso",
+    "waist",
+    "shoulder_l",
+    "shoulder_r",
+    "upper_arm_l",
+    "upper_arm_r"
+   ],
+   "armor": 1,
+   "art": "item.fantasy.gambeson",
+   "ac": 1,
+   "proficiency": "light"
+  },
+  {
+   "id": "vambrace",
+   "name": "Vambrace",
+   "kind": "armor",
+   "level": 3,
+   "weight": 1.0,
+   "value": 6,
+   "rarity": 100,
+   "durability": 35,
+   "layer": "armor",
+   "covers": [
+    "forearm"
+   ],
+   "armor": 1,
+   "art": "item.fantasy.vambrace",
+   "sided": true,
+   "pair": true,
+   "ac": 0,
+   "proficiency": "medium"
+  },
+  {
+   "id": "gauntlet",
+   "name": "Gauntlet",
+   "kind": "armor",
+   "level": 4,
+   "weight": 1.0,
+   "value": 8,
+   "rarity": 100,
+   "durability": 40,
+   "layer": "armor",
+   "covers": [
+    "hand"
+   ],
+   "armor": 2,
+   "art": "item.fantasy.gauntlet",
+   "sided": true,
+   "pair": true,
+   "ac": 0,
+   "proficiency": "heavy"
+  },
+  {
+   "id": "pauldron",
+   "name": "Pauldron",
+   "kind": "armor",
+   "level": 4,
+   "weight": 2.0,
+   "value": 9,
+   "rarity": 100,
+   "durability": 45,
+   "layer": "armor",
+   "covers": [
+    "shoulder"
+   ],
+   "armor": 2,
+   "art": "item.fantasy.pauldron",
+   "sided": true,
+   "pair": true,
+   "ac": 0,
+   "proficiency": "heavy"
+  },
+  {
+   "id": "greave",
+   "name": "Greave",
+   "kind": "armor",
+   "level": 5,
+   "weight": 1.5,
+   "value": 8,
+   "rarity": 100,
+   "durability": 45,
+   "layer": "armor",
+   "covers": [
+    "shin"
+   ],
+   "armor": 2,
+   "art": "item.fantasy.greave",
+   "sided": true,
+   "pair": true,
+   "ac": 0,
+   "proficiency": "heavy"
+  },
+  {
+   "id": "sabaton",
+   "name": "Sabaton",
+   "kind": "armor",
+   "level": 5,
+   "weight": 1.5,
+   "value": 8,
+   "rarity": 100,
+   "durability": 45,
+   "layer": "armor",
+   "covers": [
+    "foot"
+   ],
+   "armor": 2,
+   "art": "item.fantasy.sabaton",
+   "sided": true,
+   "pair": true,
+   "ac": 0,
+   "proficiency": "heavy"
+  },
+  {
+   "id": "cloak",
+   "name": "Cloak",
+   "kind": "armor",
+   "level": 1,
+   "weight": 1.5,
+   "value": 5,
+   "rarity": 100,
+   "durability": 20,
+   "layer": "over",
+   "covers": [
+    "torso",
+    "shoulder_l",
+    "shoulder_r"
+   ],
+   "armor": 0,
+   "art": "item.fantasy.cloak"
+  },
+  {
+   "id": "ring",
+   "name": "Ring",
+   "kind": "jewelry",
+   "slot": "ring",
+   "level": 1,
+   "weight": 0.1,
+   "value": 25,
+   "rarity": 50,
+   "tiers": [
+    "magic",
+    "legendary",
+    "unique"
+   ],
+   "art": "item.fantasy.ring"
+  },
+  {
+   "id": "amulet",
+   "name": "Amulet",
+   "kind": "jewelry",
+   "slot": "neck",
+   "level": 3,
+   "weight": 0.2,
+   "value": 40,
+   "rarity": 35,
+   "tiers": [
+    "magic",
+    "legendary",
+    "unique"
+   ],
+   "art": "item.fantasy.amulet"
+  },
+  {
+   "id": "healing_potion",
+   "name": "Healing Potion",
+   "kind": "consumable",
+   "slot": "",
+   "level": 1,
+   "weight": 0.5,
+   "value": 10,
+   "rarity": 100,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "use": {
+    "effect": "restore_health",
+    "value": 30
+   },
+   "art": "item.fantasy.healing_potion"
+  },
+  {
+   "id": "identify_scroll",
+   "name": "Scroll of Identify",
+   "kind": "consumable",
+   "slot": "",
+   "level": 1,
+   "weight": 0.1,
+   "value": 20,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "use": {
+    "effect": "identify",
+    "value": 1,
+    "target": "item"
+   },
+   "art": "item.fantasy.identify_scroll"
+  },
+  {
+   "id": "mending_scroll",
+   "name": "Scroll of Mending",
+   "kind": "consumable",
+   "slot": "",
+   "level": 3,
+   "weight": 0.1,
+   "value": 25,
+   "rarity": 30,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "use": {
+    "effect": "repair",
+    "value": 30,
+    "target": "item"
+   },
+   "art": "item.fantasy.mending_scroll"
+  },
+  {
+   "id": "repair_kit",
+   "name": "Repair Kit",
+   "kind": "consumable",
+   "slot": "",
+   "level": 1,
+   "weight": 1.0,
+   "value": 12,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.repair_kit"
+  },
+  {
+   "id": "satchel",
+   "name": "Satchel",
+   "kind": "bag",
+   "slot": "bag",
+   "level": 1,
+   "weight": 1.0,
+   "value": 20,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "bag": [
+    16,
+    8
+   ],
+   "art": "item.fantasy.satchel"
+  },
+  {
+   "id": "potion",
+   "name": "Potion",
+   "kind": "consumable",
+   "slot": "",
+   "level": 1,
+   "weight": 0.5,
+   "value": 5,
+   "rarity": 0,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.potion"
+  },
+  {
+   "id": "arcane_dust",
+   "name": "Arcane Dust",
+   "kind": "material",
+   "slot": "",
+   "level": 1,
+   "weight": 0.05,
+   "value": 8,
+   "rarity": 30,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.arcane_dust",
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "restore_mana",
+      "potency": 0.8
+     },
+     {
+      "effect": "fortify_intelligence",
+      "potency": 0.9
+     }
+    ],
+    "source": "mineral",
+    "biomes": [
+     "highlands",
+     "badlands",
+     "dungeon"
+    ]
+   }
+  },
+  {
+   "id": "bright_ichor",
+   "name": "Bright Ichor",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 6,
+   "weight": 0.1,
+   "value": 10,
+   "rarity": 52,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_charisma",
+      "potency": 0.62
+     },
+     {
+      "effect": "fortify_strength",
+      "potency": 1.29
+     },
+     {
+      "effect": "poison",
+      "potency": 1.4
+     },
+     {
+      "effect": "fortify_wisdom",
+      "potency": 1.1
+     }
+    ],
+    "source": "creature",
+    "biomes": [
+     "grassland",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.creature_part"
+  },
+  {
+   "id": "saint_berry",
+   "name": "Saint Berry",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 6,
+   "weight": 0.1,
+   "value": 7,
+   "rarity": 69,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_health",
+      "potency": 1.32
+     },
+     {
+      "effect": "fortify_attack",
+      "potency": 0.74
+     },
+     {
+      "effect": "frost_damage",
+      "potency": 0.79
+     }
+    ],
+    "source": "herb",
+    "biomes": [
+     "grassland",
+     "highlands"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.herb"
+  },
+  {
+   "id": "stone_wing",
+   "name": "Stone Wing",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 3,
+   "weight": 0.1,
+   "value": 11,
+   "rarity": 88,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "paralyze",
+      "potency": 0.91
+     },
+     {
+      "effect": "fortify_attack",
+      "potency": 1.14
+     },
+     {
+      "effect": "invisibility",
+      "potency": 1.36
+     },
+     {
+      "effect": "shock_damage",
+      "potency": 1.09
+     }
+    ],
+    "source": "creature",
+    "biomes": [
+     "grassland",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.creature_part"
+  },
+  {
+   "id": "star_shard",
+   "name": "Star Shard",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 1,
+   "weight": 0.1,
+   "value": 8,
+   "rarity": 36,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "blind",
+      "potency": 0.82
+     },
+     {
+      "effect": "fortify_constitution",
+      "potency": 1.05
+     },
+     {
+      "effect": "poison",
+      "potency": 1.16
+     }
+    ],
+    "source": "mineral",
+    "biomes": [
+     "highlands",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.mineral"
+  },
+  {
+   "id": "pale_cap",
+   "name": "Pale Cap",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 7,
+   "weight": 0.1,
+   "value": 8,
+   "rarity": 87,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_detection",
+      "potency": 1.07
+     },
+     {
+      "effect": "shock_damage",
+      "potency": 0.64
+     },
+     {
+      "effect": "restore_mana",
+      "potency": 1.01
+     },
+     {
+      "effect": "blind",
+      "potency": 0.62
+     }
+    ],
+    "source": "herb",
+    "biomes": [
+     "grassland",
+     "highlands"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.herb"
+  },
+  {
+   "id": "saint_dust",
+   "name": "Saint Dust",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 7,
+   "weight": 0.1,
+   "value": 7,
+   "rarity": 51,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_intelligence",
+      "potency": 0.63
+     },
+     {
+      "effect": "paralyze",
+      "potency": 0.87
+     },
+     {
+      "effect": "invisibility",
+      "potency": 1.02
+     }
+    ],
+    "source": "mineral",
+    "biomes": [
+     "highlands",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.mineral"
+  },
+  {
+   "id": "aether_bulb",
+   "name": "Aether Bulb",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 5,
+   "weight": 0.1,
+   "value": 6,
+   "rarity": 46,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "restore_mana",
+      "potency": 0.82
+     },
+     {
+      "effect": "fortify_speed",
+      "potency": 0.78
+     },
+     {
+      "effect": "fortify_health",
+      "potency": 0.66
+     }
+    ],
+    "source": "herb",
+    "biomes": [
+     "grassland",
+     "highlands"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.herb"
+  },
+  {
+   "id": "silver_scale",
+   "name": "Silver Scale",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 2,
+   "weight": 0.1,
+   "value": 7,
+   "rarity": 78,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "knock_prone",
+      "potency": 0.73
+     },
+     {
+      "effect": "fortify_health",
+      "potency": 0.9
+     },
+     {
+      "effect": "fortify_intelligence",
+      "potency": 0.94
+     }
+    ],
+    "source": "creature",
+    "biomes": [
+     "grassland",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.creature_part"
+  },
+  {
+   "id": "raven_salt",
+   "name": "Raven Salt",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 4,
+   "weight": 0.1,
+   "value": 9,
+   "rarity": 78,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "regenerate",
+      "potency": 1.12
+     },
+     {
+      "effect": "drain_mana",
+      "potency": 0.71
+     },
+     {
+      "effect": "fortify_dexterity",
+      "potency": 0.86
+     },
+     {
+      "effect": "fortify_speed",
+      "potency": 1.08
+     }
+    ],
+    "source": "mineral",
+    "biomes": [
+     "highlands",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.mineral"
+  },
+  {
+   "id": "bull_ore",
+   "name": "Bull Ore",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 3,
+   "weight": 0.1,
+   "value": 8,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_strength",
+      "potency": 1.29
+     },
+     {
+      "effect": "frost_damage",
+      "potency": 1.06
+     },
+     {
+      "effect": "blind",
+      "potency": 1.12
+     }
+    ],
+    "source": "mineral",
+    "biomes": [
+     "highlands",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.mineral"
+  },
+  {
+   "id": "sun_dust",
+   "name": "Sun Dust",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 3,
+   "weight": 0.1,
+   "value": 11,
+   "rarity": 77,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_attack",
+      "potency": 1.22
+     },
+     {
+      "effect": "fortify_constitution",
+      "potency": 1.15
+     },
+     {
+      "effect": "fortify_strength",
+      "potency": 1.26
+     },
+     {
+      "effect": "knock_prone",
+      "potency": 0.98
+     }
+    ],
+    "source": "mineral",
+    "biomes": [
+     "highlands",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.mineral"
+  },
+  {
+   "id": "ghost_dust",
+   "name": "Ghost Dust",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 3,
+   "weight": 0.1,
+   "value": 8,
+   "rarity": 51,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "drain_mana",
+      "potency": 0.8
+     },
+     {
+      "effect": "paralyze",
+      "potency": 1.06
+     },
+     {
+      "effect": "restore_health",
+      "potency": 1.39
+     }
+    ],
+    "source": "mineral",
+    "biomes": [
+     "highlands",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.mineral"
+  },
+  {
+   "id": "wyrm_root",
+   "name": "Wyrm Root",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 3,
+   "weight": 0.1,
+   "value": 7,
+   "rarity": 67,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_dexterity",
+      "potency": 0.91
+     },
+     {
+      "effect": "fortify_wisdom",
+      "potency": 0.63
+     },
+     {
+      "effect": "frost_damage",
+      "potency": 1.27
+     }
+    ],
+    "source": "herb",
+    "biomes": [
+     "grassland",
+     "highlands"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.herb"
+  },
+  {
+   "id": "raven_berry",
+   "name": "Raven Berry",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 2,
+   "weight": 0.1,
+   "value": 10,
+   "rarity": 76,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "frighten",
+      "potency": 0.89
+     },
+     {
+      "effect": "drain_mana",
+      "potency": 1.28
+     },
+     {
+      "effect": "fortify_charisma",
+      "potency": 0.83
+     },
+     {
+      "effect": "shield",
+      "potency": 1.39
+     }
+    ],
+    "source": "herb",
+    "biomes": [
+     "grassland",
+     "highlands"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.herb"
+  },
+  {
+   "id": "cinder_dust",
+   "name": "Cinder Dust",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 4,
+   "weight": 0.1,
+   "value": 8,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fire_damage",
+      "potency": 0.91
+     },
+     {
+      "effect": "fortify_detection",
+      "potency": 1.02
+     },
+     {
+      "effect": "regenerate",
+      "potency": 1.09
+     }
+    ],
+    "source": "mineral",
+    "biomes": [
+     "highlands",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.mineral"
+  },
+  {
+   "id": "cinder_ichor",
+   "name": "Cinder Ichor",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 8,
+   "weight": 0.1,
+   "value": 7,
+   "rarity": 35,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fire_damage",
+      "potency": 1.04
+     },
+     {
+      "effect": "shock_damage",
+      "potency": 0.63
+     },
+     {
+      "effect": "frighten",
+      "potency": 1.06
+     }
+    ],
+    "source": "creature",
+    "biomes": [
+     "grassland",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.creature_part"
+  },
+  {
+   "id": "marsh_wing",
+   "name": "Marsh Wing",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 8,
+   "weight": 0.1,
+   "value": 6,
+   "rarity": 63,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_charisma",
+      "potency": 0.93
+     },
+     {
+      "effect": "fortify_speed",
+      "potency": 0.73
+     },
+     {
+      "effect": "restore_mana",
+      "potency": 0.83
+     }
+    ],
+    "source": "creature",
+    "biomes": [
+     "grassland",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.creature_part"
+  },
+  {
+   "id": "blight_pearl",
+   "name": "Blight Pearl",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 5,
+   "weight": 0.1,
+   "value": 8,
+   "rarity": 80,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "poison",
+      "potency": 1.09
+     },
+     {
+      "effect": "fortify_detection",
+      "potency": 0.62
+     },
+     {
+      "effect": "fire_damage",
+      "potency": 0.77
+     },
+     {
+      "effect": "restore_health",
+      "potency": 0.86
+     }
+    ],
+    "source": "mineral",
+    "biomes": [
+     "highlands",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.mineral"
+  },
+  {
+   "id": "hollow_berry",
+   "name": "Hollow Berry",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 5,
+   "weight": 0.1,
+   "value": 11,
+   "rarity": 72,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "frighten",
+      "potency": 1.16
+     },
+     {
+      "effect": "regenerate",
+      "potency": 0.99
+     },
+     {
+      "effect": "fortify_constitution",
+      "potency": 1.36
+     },
+     {
+      "effect": "knock_prone",
+      "potency": 1.37
+     }
+    ],
+    "source": "herb",
+    "biomes": [
+     "grassland",
+     "highlands"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.herb"
+  },
+  {
+   "id": "hollow_salt",
+   "name": "Hollow Salt",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 1,
+   "weight": 0.1,
+   "value": 8,
+   "rarity": 90,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_wisdom",
+      "potency": 1.27
+     },
+     {
+      "effect": "invisibility",
+      "potency": 0.6
+     },
+     {
+      "effect": "fortify_intelligence",
+      "potency": 1.13
+     }
+    ],
+    "source": "mineral",
+    "biomes": [
+     "highlands",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.mineral"
+  },
+  {
+   "id": "witch_fang",
+   "name": "Witch Fang",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 4,
+   "weight": 0.1,
+   "value": 10,
+   "rarity": 64,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_dexterity",
+      "potency": 1.36
+     },
+     {
+      "effect": "shield",
+      "potency": 1.13
+     },
+     {
+      "effect": "restore_health",
+      "potency": 0.97
+     },
+     {
+      "effect": "blind",
+      "potency": 0.65
+     }
+    ],
+    "source": "creature",
+    "biomes": [
+     "grassland",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.creature_part"
+  },
+  {
+   "id": "wyrm_cap",
+   "name": "Wyrm Cap",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 4,
+   "weight": 0.1,
+   "value": 9,
+   "rarity": 49,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "shield",
+      "potency": 1.18
+     },
+     {
+      "effect": "regenerate",
+      "potency": 0.87
+     },
+     {
+      "effect": "drain_mana",
+      "potency": 1.01
+     },
+     {
+      "effect": "frighten",
+      "potency": 0.84
+     }
+    ],
+    "source": "herb",
+    "biomes": [
+     "grassland",
+     "highlands"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.herb"
+  },
+  {
+   "id": "mire_bulb",
+   "name": "Mire Bulb",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 3,
+   "weight": 0.1,
+   "value": 12,
+   "rarity": 71,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_intelligence",
+      "potency": 1.38
+     },
+     {
+      "effect": "knock_prone",
+      "potency": 1.38
+     },
+     {
+      "effect": "fortify_attack",
+      "potency": 1.35
+     },
+     {
+      "effect": "regenerate",
+      "potency": 1.18
+     }
+    ],
+    "source": "herb",
+    "biomes": [
+     "grassland",
+     "highlands"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.herb"
+  },
+  {
+   "id": "marsh_dust",
+   "name": "Marsh Dust",
+   "kind": "ingredient",
+   "slot": "",
+   "level": 2,
+   "weight": 0.1,
+   "value": 8,
+   "rarity": 87,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "fortify_detection",
+      "potency": 1.36
+     },
+     {
+      "effect": "restore_mana",
+      "potency": 1.1
+     },
+     {
+      "effect": "fortify_health",
+      "potency": 0.81
+     }
+    ],
+    "source": "mineral",
+    "biomes": [
+     "highlands",
+     "badlands",
+     "dungeon"
+    ]
+   },
+   "generated": "fantasy",
+   "art": "item.fantasy.mineral"
+  },
+  {
+   "id": "hatchet",
+   "name": "Hatchet",
+   "kind": "tool",
+   "slot": "main_hand",
+   "level": 1,
+   "weight": 2.0,
+   "value": 8,
+   "rarity": 40,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.hatchet",
+   "tool": {
+    "functions": [
+     "chop",
+     "camp"
+    ],
+    "bonus": {
+     "survival": 1
+    }
+   },
+   "damage_dice": "1d6",
+   "style": "melee",
+   "proficiency": "simple",
+   "durability": 40
+  },
+  {
+   "id": "pickaxe",
+   "name": "Pickaxe",
+   "kind": "tool",
+   "slot": "main_hand",
+   "level": 1,
+   "weight": 4.0,
+   "value": 10,
+   "rarity": 40,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.pickaxe",
+   "tool": {
+    "functions": [
+     "mine",
+     "dig"
+    ],
+    "bonus": {
+     "athletics": 1
+    }
+   },
+   "damage_dice": "1d6",
+   "style": "melee",
+   "proficiency": "simple",
+   "durability": 50
+  },
+  {
+   "id": "skinning_knife",
+   "name": "Skinning Knife",
+   "kind": "tool",
+   "slot": "main_hand",
+   "level": 1,
+   "weight": 0.5,
+   "value": 6,
+   "rarity": 40,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.skinning_knife",
+   "tool": {
+    "functions": [
+     "skin",
+     "cut"
+    ],
+    "bonus": {
+     "survival": 1,
+     "medicine": 1
+    }
+   },
+   "damage_dice": "1d4",
+   "style": "finesse",
+   "proficiency": "simple",
+   "durability": 30
+  },
+  {
+   "id": "sickle",
+   "name": "Sickle",
+   "kind": "tool",
+   "slot": "main_hand",
+   "level": 1,
+   "weight": 1.0,
+   "value": 6,
+   "rarity": 40,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.sickle",
+   "tool": {
+    "functions": [
+     "forage",
+     "cut"
+    ],
+    "bonus": {
+     "alchemy": 1,
+     "survival": 1
+    }
+   },
+   "damage_dice": "1d4",
+   "style": "finesse",
+   "proficiency": "simple",
+   "durability": 30
+  },
+  {
+   "id": "shovel",
+   "name": "Shovel",
+   "kind": "tool",
+   "slot": "main_hand",
+   "level": 1,
+   "weight": 3.0,
+   "value": 6,
+   "rarity": 40,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.shovel",
+   "tool": {
+    "functions": [
+     "dig",
+     "camp"
+    ],
+    "bonus": {
+     "athletics": 1
+    }
+   },
+   "damage_dice": "1d4",
+   "style": "melee",
+   "proficiency": "simple",
+   "durability": 40
+  },
+  {
+   "id": "smiths_hammer",
+   "name": "Smith's Hammer",
+   "kind": "tool",
+   "slot": "main_hand",
+   "level": 1,
+   "weight": 2.0,
+   "value": 12,
+   "rarity": 40,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.smiths_hammer",
+   "tool": {
+    "functions": [
+     "repair",
+     "smith"
+    ],
+    "bonus": {
+     "crafting": 2
+    }
+   },
+   "damage_dice": "1d4",
+   "style": "melee",
+   "proficiency": "simple",
+   "durability": 60
+  },
+  {
+   "id": "mortar_and_pestle",
+   "name": "Mortar and Pestle",
+   "kind": "tool",
+   "slot": "",
+   "level": 1,
+   "weight": 1.5,
+   "value": 10,
+   "rarity": 40,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.mortar_and_pestle",
+   "tool": {
+    "functions": [
+     "brew",
+     "grind"
+    ],
+    "bonus": {
+     "alchemy": 2,
+     "medicine": 1
+    }
+   }
+  },
+  {
+   "id": "enchanters_stylus",
+   "name": "Enchanter's Stylus",
+   "kind": "tool",
+   "slot": "",
+   "level": 3,
+   "weight": 0.2,
+   "value": 30,
+   "rarity": 20,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.enchanters_stylus",
+   "tool": {
+    "functions": [
+     "enchant",
+     "inscribe"
+    ],
+    "bonus": {
+     "enchanting": 2,
+     "lore": 1
+    }
+   }
+  },
+  {
+   "id": "lockpicks",
+   "name": "Lockpicks",
+   "kind": "tool",
+   "slot": "",
+   "level": 1,
+   "weight": 0.2,
+   "value": 15,
+   "rarity": 30,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.lockpicks",
+   "tool": {
+    "functions": [
+     "pick_lock",
+     "disarm"
+    ],
+    "bonus": {
+     "sleight_of_hand": 2,
+     "perception": 1
+    }
+   }
+  },
+  {
+   "id": "tinderbox",
+   "name": "Tinderbox",
+   "kind": "tool",
+   "slot": "",
+   "level": 1,
+   "weight": 0.3,
+   "value": 3,
+   "rarity": 60,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.tinderbox",
+   "tool": {
+    "functions": [
+     "camp",
+     "light"
+    ],
+    "bonus": {
+     "survival": 2
+    }
+   }
+  },
+  {
+   "id": "bedroll",
+   "name": "Bedroll",
+   "kind": "tool",
+   "slot": "",
+   "level": 1,
+   "weight": 2.5,
+   "value": 4,
+   "rarity": 50,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.bedroll",
+   "tool": {
+    "functions": [
+     "camp",
+     "sleep"
+    ],
+    "bonus": {
+     "survival": 1
+    }
+   }
+  },
+  {
+   "id": "rope",
+   "name": "Rope",
+   "kind": "tool",
+   "slot": "",
+   "level": 1,
+   "weight": 2.0,
+   "value": 4,
+   "rarity": 60,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.rope",
+   "tool": {
+    "functions": [
+     "climb",
+     "bind"
+    ],
+    "bonus": {
+     "athletics": 2,
+     "acrobatics": 1
+    }
+   }
+  },
+  {
+   "id": "whetstone",
+   "name": "Whetstone",
+   "kind": "tool",
+   "slot": "",
+   "level": 1,
+   "weight": 0.5,
+   "value": 4,
+   "rarity": 50,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.whetstone",
+   "tool": {
+    "functions": [
+     "sharpen",
+     "repair"
+    ],
+    "bonus": {
+     "crafting": 1
+    }
+   }
+  },
+  {
+   "id": "log",
+   "name": "Log",
+   "kind": "material",
+   "slot": "",
+   "level": 1,
+   "weight": 3.0,
+   "value": 2,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.log"
+  },
+  {
+   "id": "branch",
+   "name": "Branch",
+   "kind": "material",
+   "slot": "",
+   "level": 1,
+   "weight": 0.5,
+   "value": 1,
+   "rarity": 60,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.branch"
+  },
+  {
+   "id": "plank",
+   "name": "Plank",
+   "kind": "material",
+   "slot": "",
+   "level": 1,
+   "weight": 1.5,
+   "value": 3,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.plank"
+  },
+  {
+   "id": "stone",
+   "name": "Stone",
+   "kind": "material",
+   "slot": "",
+   "level": 1,
+   "weight": 1.0,
+   "value": 1,
+   "rarity": 60,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.stone"
+  },
+  {
+   "id": "iron_ore",
+   "name": "Iron Ore",
+   "kind": "material",
+   "slot": "",
+   "level": 1,
+   "weight": 2.0,
+   "value": 6,
+   "rarity": 25,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.iron_ore"
+  },
+  {
+   "id": "nails",
+   "name": "Nails",
+   "kind": "material",
+   "slot": "",
+   "level": 1,
+   "weight": 0.02,
+   "value": 1,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.nails"
+  },
+  {
+   "id": "saw",
+   "name": "Saw",
+   "kind": "tool",
+   "slot": "main_hand",
+   "level": 1,
+   "weight": 1.5,
+   "value": 10,
+   "rarity": 30,
+   "tiers": [
+    "common",
+    "well_made",
+    "high_quality",
+    "mastercrafted"
+   ],
+   "art": "item.fantasy.saw",
+   "tool": {
+    "functions": [
+     "saw",
+     "cut"
+    ],
+    "bonus": {
+     "crafting": 1
+    }
+   },
+   "damage_dice": "1d4",
+   "style": "melee",
+   "proficiency": "simple",
+   "durability": 40
+  },
+  {
+   "id": "torch",
+   "name": "Torch",
+   "kind": "tool",
+   "slot": "",
+   "level": 1,
+   "weight": 0.5,
+   "value": 2,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "art": "item.fantasy.torch",
+   "tool": {
+    "functions": [
+     "light"
+    ],
+    "bonus": {
+     "perception": 1
+    }
+   }
+  },
+  {
+   "id": "raw_meat",
+   "name": "Raw Meat",
+   "kind": "food",
+   "slot": "",
+   "level": 1,
+   "weight": 0.5,
+   "value": 2,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.raw_meat",
+   "food": {
+    "hunger": 15,
+    "spoils_hours": 24,
+    "sick": {
+     "condition": "poisoned",
+     "chance": 35,
+     "hours": 1
+    },
+    "rotten": {
+     "condition": "poisoned",
+     "chance": 80,
+     "hours": 2
+    }
+   }
+  },
+  {
+   "id": "cooked_meat",
+   "name": "Cooked Meat",
+   "kind": "food",
+   "slot": "",
+   "level": 1,
+   "weight": 0.4,
+   "value": 5,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.cooked_meat",
+   "food": {
+    "hunger": 35,
+    "spoils_hours": 72,
+    "rotten": {
+     "condition": "poisoned",
+     "chance": 50,
+     "hours": 2
+    }
+   }
+  },
+  {
+   "id": "raw_fish",
+   "name": "Raw Fish",
+   "kind": "food",
+   "slot": "",
+   "level": 1,
+   "weight": 0.4,
+   "value": 2,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.raw_fish",
+   "food": {
+    "hunger": 12,
+    "thirst": 2,
+    "spoils_hours": 18,
+    "sick": {
+     "condition": "poisoned",
+     "chance": 25,
+     "hours": 1
+    },
+    "rotten": {
+     "condition": "poisoned",
+     "chance": 80,
+     "hours": 2
+    }
+   }
+  },
+  {
+   "id": "cooked_fish",
+   "name": "Cooked Fish",
+   "kind": "food",
+   "slot": "",
+   "level": 1,
+   "weight": 0.3,
+   "value": 4,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.cooked_fish",
+   "food": {
+    "hunger": 28,
+    "spoils_hours": 48,
+    "rotten": {
+     "condition": "poisoned",
+     "chance": 50,
+     "hours": 2
+    }
+   }
+  },
+  {
+   "id": "jerky",
+   "name": "Jerky",
+   "kind": "food",
+   "slot": "",
+   "level": 1,
+   "weight": 0.2,
+   "value": 6,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.jerky",
+   "food": {
+    "hunger": 25,
+    "thirst": -5,
+    "spoils_hours": 720
+   }
+  },
+  {
+   "id": "berries",
+   "name": "Berries",
+   "kind": "food",
+   "slot": "",
+   "level": 1,
+   "weight": 0.1,
+   "value": 1,
+   "rarity": 60,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.berries",
+   "food": {
+    "hunger": 8,
+    "thirst": 4,
+    "spoils_hours": 48
+   },
+   "ingredient": {
+    "effects": [
+     {
+      "effect": "restore_health",
+      "potency": 0.6
+     },
+     {
+      "effect": "fortify_speed",
+      "potency": 0.7
+     }
+    ],
+    "source": "herb",
+    "biomes": [
+     "grassland",
+     "highlands"
+    ]
+   }
+  },
+  {
+   "id": "dirty_water",
+   "name": "Dirty Water",
+   "kind": "food",
+   "slot": "",
+   "level": 1,
+   "weight": 1.0,
+   "value": 0,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.dirty_water",
+   "food": {
+    "thirst": 25,
+    "sick": {
+     "condition": "poisoned",
+     "chance": 25,
+     "hours": 1
+    }
+   }
+  },
+  {
+   "id": "clean_water",
+   "name": "Clean Water",
+   "kind": "food",
+   "slot": "",
+   "level": 1,
+   "weight": 1.0,
+   "value": 1,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.clean_water",
+   "food": {
+    "thirst": 35
+   }
+  },
+  {
+   "id": "herbal_tea",
+   "name": "Herbal Tea",
+   "kind": "food",
+   "slot": "",
+   "level": 1,
+   "weight": 1.0,
+   "value": 3,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "stack": true,
+   "art": "item.fantasy.herbal_tea",
+   "food": {
+    "thirst": 25,
+    "fatigue": 10,
+    "spoils_hours": 12
+   }
+  },
+  {
+   "id": "waterskin",
+   "name": "Waterskin",
+   "kind": "tool",
+   "slot": "",
+   "level": 1,
+   "weight": 0.5,
+   "value": 5,
+   "rarity": 50,
+   "tiers": [
+    "common"
+   ],
+   "art": "item.fantasy.waterskin",
+   "tool": {
+    "functions": [
+     "carry_water"
+    ],
+    "bonus": {
+     "survival": 1
+    }
+   }
+  },
+  {
+   "id": "fishing_rod",
+   "name": "Fishing Rod",
+   "kind": "tool",
+   "slot": "",
+   "level": 1,
+   "weight": 1.0,
+   "value": 6,
+   "rarity": 40,
+   "tiers": [
+    "common"
+   ],
+   "art": "item.fantasy.fishing_rod",
+   "durability": 30,
+   "tool": {
+    "functions": [
+     "fish"
+    ],
+    "bonus": {
+     "survival": 1
+    }
+   }
+  }
+ ],
+ "affixes": [
+  {
+   "id": "sharp",
+   "type": "prefix",
+   "name": "Sharp",
+   "effect": "fortify_attack",
+   "level": 1,
+   "value": [
+    1,
+    3
+   ],
+   "kinds": [
+    "weapon"
+   ],
+   "group": "attack",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "keen",
+   "type": "prefix",
+   "name": "Keen",
+   "effect": "fortify_attack",
+   "level": 6,
+   "value": [
+    4,
+    7
+   ],
+   "kinds": [
+    "weapon"
+   ],
+   "group": "attack",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "vicious",
+   "type": "prefix",
+   "name": "Vicious",
+   "effect": "fortify_attack",
+   "level": 12,
+   "value": [
+    8,
+    12
+   ],
+   "kinds": [
+    "weapon"
+   ],
+   "group": "attack",
+   "rarity": 60,
+   "trigger": "equipped"
+  },
+  {
+   "id": "searing",
+   "type": "prefix",
+   "name": "Searing",
+   "effect": "fire_damage",
+   "level": 1,
+   "value": [
+    1,
+    4
+   ],
+   "kinds": [
+    "weapon"
+   ],
+   "group": "fire",
+   "rarity": 100,
+   "trigger": "on_hit"
+  },
+  {
+   "id": "blazing",
+   "type": "prefix",
+   "name": "Blazing",
+   "effect": "fire_damage",
+   "level": 8,
+   "value": [
+    5,
+    10
+   ],
+   "kinds": [
+    "weapon"
+   ],
+   "group": "fire",
+   "rarity": 60,
+   "trigger": "on_hit"
+  },
+  {
+   "id": "chilling",
+   "type": "prefix",
+   "name": "Chilling",
+   "effect": "frost_damage",
+   "level": 3,
+   "value": [
+    2,
+    5
+   ],
+   "kinds": [
+    "weapon"
+   ],
+   "group": "frost",
+   "rarity": 100,
+   "trigger": "on_hit"
+  },
+  {
+   "id": "crackling",
+   "type": "prefix",
+   "name": "Crackling",
+   "effect": "shock_damage",
+   "level": 5,
+   "value": [
+    2,
+    6
+   ],
+   "kinds": [
+    "weapon"
+   ],
+   "group": "shock",
+   "rarity": 100,
+   "trigger": "on_hit"
+  },
+  {
+   "id": "sturdy",
+   "type": "prefix",
+   "name": "Sturdy",
+   "effect": "shield",
+   "level": 1,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "armor"
+   ],
+   "group": "armor",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "reinforced",
+   "type": "prefix",
+   "name": "Reinforced",
+   "effect": "shield",
+   "level": 6,
+   "value": [
+    3,
+    5
+   ],
+   "kinds": [
+    "armor"
+   ],
+   "group": "armor",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "bulwark",
+   "type": "prefix",
+   "name": "Bulwark",
+   "effect": "shield",
+   "level": 12,
+   "value": [
+    6,
+    9
+   ],
+   "kinds": [
+    "armor"
+   ],
+   "group": "armor",
+   "rarity": 50,
+   "trigger": "equipped"
+  },
+  {
+   "id": "hale",
+   "type": "prefix",
+   "name": "Hale",
+   "effect": "fortify_health",
+   "level": 1,
+   "value": [
+    5,
+    10
+   ],
+   "kinds": [
+    "armor",
+    "jewelry"
+   ],
+   "group": "health",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "robust",
+   "type": "prefix",
+   "name": "Robust",
+   "effect": "fortify_health",
+   "level": 7,
+   "value": [
+    11,
+    20
+   ],
+   "kinds": [
+    "armor",
+    "jewelry"
+   ],
+   "group": "health",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "everlasting",
+   "type": "prefix",
+   "name": "Everlasting",
+   "effect": "unbreakable",
+   "level": 10,
+   "value": [
+    1,
+    1
+   ],
+   "kinds": [
+    "weapon",
+    "armor"
+   ],
+   "group": "durability",
+   "rarity": 15,
+   "trigger": "equipped"
+  },
+  {
+   "id": "of_the_ox",
+   "type": "suffix",
+   "name": "of the Ox",
+   "effect": "fortify_strength",
+   "level": 1,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "weapon",
+    "armor",
+    "jewelry"
+   ],
+   "group": "strength",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "of_the_bear",
+   "type": "suffix",
+   "name": "of the Bear",
+   "effect": "fortify_strength",
+   "level": 8,
+   "value": [
+    3,
+    4
+   ],
+   "kinds": [
+    "weapon",
+    "armor",
+    "jewelry"
+   ],
+   "group": "strength",
+   "rarity": 60,
+   "trigger": "equipped"
+  },
+  {
+   "id": "of_the_fox",
+   "type": "suffix",
+   "name": "of the Fox",
+   "effect": "fortify_dexterity",
+   "level": 1,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "weapon",
+    "armor",
+    "jewelry"
+   ],
+   "group": "dexterity",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "of_the_cat",
+   "type": "suffix",
+   "name": "of the Cat",
+   "effect": "fortify_dexterity",
+   "level": 8,
+   "value": [
+    3,
+    4
+   ],
+   "kinds": [
+    "weapon",
+    "armor",
+    "jewelry"
+   ],
+   "group": "dexterity",
+   "rarity": 60,
+   "trigger": "equipped"
+  },
+  {
+   "id": "of_the_oak",
+   "type": "suffix",
+   "name": "of the Oak",
+   "effect": "fortify_constitution",
+   "level": 1,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "armor",
+    "jewelry"
+   ],
+   "group": "constitution",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "of_the_owl",
+   "type": "suffix",
+   "name": "of the Owl",
+   "effect": "fortify_intelligence",
+   "level": 1,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "armor",
+    "jewelry"
+   ],
+   "group": "intelligence",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "of_insight",
+   "type": "suffix",
+   "name": "of Insight",
+   "effect": "fortify_wisdom",
+   "level": 1,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "armor",
+    "jewelry"
+   ],
+   "group": "wisdom",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "of_the_herald",
+   "type": "suffix",
+   "name": "of the Herald",
+   "effect": "fortify_charisma",
+   "level": 1,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "armor",
+    "jewelry"
+   ],
+   "group": "charisma",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "of_haste",
+   "type": "suffix",
+   "name": "of Haste",
+   "effect": "fortify_speed",
+   "level": 3,
+   "value": [
+    5,
+    10
+   ],
+   "kinds": [
+    "armor",
+    "jewelry"
+   ],
+   "group": "speed",
+   "rarity": 100,
+   "trigger": "equipped",
+   "slots": [
+    "foot",
+    "ring",
+    "neck"
+   ]
+  },
+  {
+   "id": "of_mending",
+   "type": "suffix",
+   "name": "of Mending",
+   "effect": "regenerate",
+   "level": 4,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "armor",
+    "jewelry"
+   ],
+   "group": "regenerate",
+   "rarity": 50,
+   "trigger": "equipped"
+  },
+  {
+   "id": "of_vigilance",
+   "type": "suffix",
+   "name": "of Vigilance",
+   "effect": "fortify_detection",
+   "level": 1,
+   "value": [
+    20,
+    40
+   ],
+   "kinds": [
+    "armor",
+    "jewelry"
+   ],
+   "group": "detection",
+   "rarity": 100,
+   "trigger": "equipped",
+   "slots": [
+    "head",
+    "neck",
+    "ring"
+   ]
+  }
+ ],
+ "uniques": [
+  {
+   "id": "cinder_fang",
+   "name": "Cinder Fang",
+   "base": "longsword",
+   "level": 5,
+   "rarity": 100,
+   "affixes": [
+    {
+     "effect": "fire_damage",
+     "trigger": "on_hit",
+     "value": [
+      5,
+      9
+     ]
+    },
+    {
+     "effect": "fortify_attack",
+     "value": [
+      3,
+      5
+     ]
+    },
+    {
+     "effect": "unbreakable",
+     "value": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wardens_band",
+   "name": "Warden's Band",
+   "base": "ring",
+   "level": 5,
+   "rarity": 100,
+   "affixes": [
+    {
+     "effect": "fortify_health",
+     "value": [
+      15,
+      25
+     ]
+    },
+    {
+     "effect": "shield",
+     "value": [
+      2,
+      3
+     ]
+    },
+    {
+     "effect": "regenerate",
+     "value": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stormhide",
+   "name": "Stormhide",
+   "base": "leather_armor",
+   "level": 7,
+   "rarity": 80,
+   "affixes": [
+    {
+     "effect": "shield",
+     "value": [
+      4,
+      6
+     ]
+    },
+    {
+     "effect": "fortify_speed",
+     "value": [
+      10,
+      15
+     ]
+    },
+    {
+     "effect": "fortify_dexterity",
+     "value": [
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "rare_names": {
+  "first": [
+   "Grim",
+   "Storm",
+   "Dusk",
+   "Iron",
+   "Blood",
+   "Ash",
+   "Raven",
+   "Gloom",
+   "Wolf",
+   "Bone",
+   "Ember",
+   "Hollow"
+  ],
+  "second": {
+   "weapon": [
+    "Bite",
+    "Edge",
+    "Fang",
+    "Song",
+    "Thirst",
+    "Reaver"
+   ],
+   "armor": [
+    "Shell",
+    "Ward",
+    "Hide",
+    "Coat",
+    "Mantle",
+    "Guard"
+   ],
+   "jewelry": [
+    "Loop",
+    "Eye",
+    "Coil",
+    "Star",
+    "Knot",
+    "Spiral"
+   ]
+  }
+ },
+ "identification": {
+  "enabled": true,
+  "tiers": [
+   "magic",
+   "legendary",
+   "unique"
+  ],
+  "knowledge": true,
+  "check": {
+   "skill": "lore",
+   "dc": "8 + floor(item_level/2)"
+  },
+  "name_format": "Unidentified {base}"
+ },
+ "durability": {
+  "enabled": true,
+  "kinds": [
+   "armor",
+   "tool",
+   "weapon"
+  ],
+  "wear_chance": "max(0.02, 0.15 - crafting*0.02)",
+  "loss": 1,
+  "repair": {
+   "kit": "repair_kit",
+   "check": {
+    "skill": "crafting",
+    "dc": "6 + floor(item_level/2)"
+   },
+   "amount": "8 + crafting*4 + tool_repair*8",
+   "tool": "repair"
+  }
+ },
+ "tools": {
+  "enabled": true,
+  "carried": true,
+  "min_uses": 2
+ },
+ "body": {
+  "regions": [
+   {
+    "id": "head",
+    "name": "Head",
+    "hit": 8
+   },
+   {
+    "id": "face",
+    "name": "Face",
+    "hit": 3
+   },
+   {
+    "id": "neck",
+    "name": "Neck",
+    "hit": 2
+   },
+   {
+    "id": "torso",
+    "name": "Torso",
+    "hit": 26
+   },
+   {
+    "id": "waist",
+    "name": "Waist",
+    "hit": 8
+   },
+   {
+    "id": "shoulder",
+    "name": "Shoulder",
+    "hit": 3,
+    "sided": true
+   },
+   {
+    "id": "upper_arm",
+    "name": "Upper arm",
+    "hit": 3,
+    "sided": true
+   },
+   {
+    "id": "forearm",
+    "name": "Forearm",
+    "hit": 3,
+    "sided": true
+   },
+   {
+    "id": "hand",
+    "name": "Hand",
+    "hit": 2,
+    "sided": true
+   },
+   {
+    "id": "thigh",
+    "name": "Thigh",
+    "hit": 5,
+    "sided": true
+   },
+   {
+    "id": "shin",
+    "name": "Shin",
+    "hit": 4,
+    "sided": true
+   },
+   {
+    "id": "foot",
+    "name": "Foot",
+    "hit": 2,
+    "sided": true
+   }
+  ],
+  "layers": [
+   {
+    "id": "under",
+    "name": "Under"
+   },
+   {
+    "id": "clothing",
+    "name": "Clothing"
+   },
+   {
+    "id": "padding",
+    "name": "Padding"
+   },
+   {
+    "id": "mail",
+    "name": "Mail"
+   },
+   {
+    "id": "armor",
+    "name": "Armor"
+   },
+   {
+    "id": "over",
+    "name": "Over"
+   }
+  ],
+  "sides": {
+   "l": "left",
+   "r": "right"
+  },
+  "pairs": {
+   "single_percent": 15
+  },
+  "hits": {
+   "enabled": true,
+   "types": [
+    "physical"
+   ],
+   "min_damage": 1
+  }
+ }
+}

@@ -1,0 +1,172 @@
+{
+  "kind": "screen",
+  "id": "pause_menu",
+  "version": 1,
+  "theme": "default",
+  "layer": 80,
+  "modal": true,
+  "description": "The pause menu: the game stops while it is open (docs/MENUS.md).",
+  "initial_focus": "pause_menu/column/first/resume",
+  "root": {
+    "id": "pause_menu",
+    "type": "panel",
+    "props": {
+      "padding": 12
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 8
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.menu.paused"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "first",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "resume",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.resume"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_resume"
+                  }
+                }
+              },
+              {
+                "id": "save",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.save"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_save"
+                  }
+                }
+              },
+              {
+                "id": "load",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.load"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_load"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "second",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "settings",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.settings"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_settings"
+                  }
+                }
+              },
+              {
+                "id": "controls",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.controls"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_controls"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "third",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "title_screen",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.to_title"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_title"
+                  }
+                }
+              },
+              {
+                "id": "quit",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.quit"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_quit"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.menu.message",
+              "wrap": true
+            },
+            "bind": {
+              "message": "menu.message"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "layout": {
+              "min_size": [
+                320,
+                0
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

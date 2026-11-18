@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T02:16:41+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.iron_helm",
+  "bytes": 682,
+  "file": "assets/ui/item.fantasy.iron_helm.png",
+  "format": "png",
+  "height": 40,
+  "history": [
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "0723554c71333317",
+    "mirror": "072355cd71333317",
+    "probes": [
+      "2b4532ccf0337133",
+      "4102d0ccf033b233"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T02:16:41+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "39bf91536f26c65964330a155e4ef056d385a6043b558b98b48be0370d5ae077",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 40
+}

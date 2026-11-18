@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T20:04:47+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.sabaton",
+  "bytes": 251,
+  "file": "assets/ui/item.fantasy.sabaton.png",
+  "format": "png",
+  "height": 40,
+  "history": [
+    {
+      "at": "2026-11-17T20:04:47+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T20:04:47+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "3c3c3c3c3d2d21c8",
+    "mirror": "4343434343437b04",
+    "probes": [
+      "4d4d4d4d4d4d4048",
+      "4d4d4d4d4d4c524c"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T20:04:47+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "89fa2226b73effbbf25ae98fbe3f58701a52170a02f2f060aac057f42514da1e",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 32
+}

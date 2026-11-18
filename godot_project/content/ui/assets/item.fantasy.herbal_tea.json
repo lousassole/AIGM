@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T14:41:40+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.herbal_tea",
+  "bytes": 400,
+  "file": "assets/ui/item.fantasy.herbal_tea.png",
+  "format": "png",
+  "height": 24,
+  "history": [
+    {
+      "at": "2026-11-18T14:41:40+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T14:41:40+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "e8291761c4d4d461",
+    "mirror": "e86b1761c4c4d461",
+    "probes": [
+      "68690740c492a2c4",
+      "68690240c4800180"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T14:41:40+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "f709d8091b3be19f312ba4e27c535a0b0b57869f2b3bd9e2286a501dc8d00cad",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 16
+}

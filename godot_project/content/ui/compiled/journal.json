@@ -1,0 +1,98 @@
+{
+  "actions": [
+    "close_screen"
+  ],
+  "assets": [],
+  "bindings": [
+    "canon.journal.list"
+  ],
+  "format": 1,
+  "initial_focus": "journal/column/list",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "journal/column/heading",
+            "props": {
+              "text_key": "ui.journal"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "items": "canon.journal.list"
+            },
+            "layout": {
+              "expand_v": true,
+              "min_size": [
+                320,
+                180
+              ]
+            },
+            "on": {
+              "selected": {
+                "action": "close_screen"
+              }
+            },
+            "path": "journal/column/list",
+            "type": "item_list"
+          },
+          {
+            "on": {
+              "pressed": {
+                "action": "close_screen"
+              }
+            },
+            "path": "journal/column/close",
+            "props": {
+              "text_key": "ui.close"
+            },
+            "style": {
+              "background": "#2b4034",
+              "border_color": "#58705f",
+              "border_width": 1,
+              "color": "#e8e6df",
+              "font_size": 18,
+              "radius": 3
+            },
+            "type": "button"
+          }
+        ],
+        "path": "journal/column",
+        "props": {
+          "separation": 8
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "journal",
+    "props": {
+      "padding": 12
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "journal",
+  "source_hash": "4876939cc3ceae5661a159534efc090437e3cbc5da7cd423d72d91bcee216965",
+  "text_keys": [
+    "ui.close",
+    "ui.journal"
+  ],
+  "theme_id": "default"
+}

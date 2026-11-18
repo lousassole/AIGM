@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T14:07:53+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.smiths_hammer",
+  "bytes": 174,
+  "file": "assets/ui/item.fantasy.smiths_hammer.png",
+  "format": "png",
+  "height": 40,
+  "history": [
+    {
+      "at": "2026-11-18T14:07:53+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T14:07:53+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "4d31b0b0b0b0b0b0",
+    "mirror": "4d71f27272727272",
+    "probes": [
+      "0430313131313131",
+      "2061616161616161"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T14:07:53+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "6fb2e8c55d70ec8f7059b315ca2d562a7730e1895a18a01f97ea4bfe6b45cae9",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 16
+}

@@ -1,0 +1,116 @@
+{
+  "kind": "screen",
+  "id": "settings",
+  "version": 1,
+  "theme": "default",
+  "layer": 90,
+  "modal": true,
+  "description": "Settings: volume per audio bus, fullscreen, vertical sync, interface size, and HUD options; the list comes from content/ui/menu.json (docs/MENUS.md).",
+  "initial_focus": "settings/column/rows",
+  "root": {
+    "id": "settings",
+    "type": "panel",
+    "props": {
+      "padding": 12
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 8
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.settings.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "rows",
+            "type": "item_list",
+            "layout": {
+              "min_size": [
+                440,
+                180
+              ]
+            },
+            "bind": {
+              "items": "settings.rows"
+            },
+            "on": {
+              "selected": {
+                "action": "settings_pick"
+              }
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "lower",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.settings.lower"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "settings_lower"
+                  }
+                }
+              },
+              {
+                "id": "raise",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.settings.raise"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "settings_raise"
+                  }
+                }
+              },
+              {
+                "id": "reset",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.settings.reset"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "settings_reset"
+                  }
+                }
+              },
+              {
+                "id": "back",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.back"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_back"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

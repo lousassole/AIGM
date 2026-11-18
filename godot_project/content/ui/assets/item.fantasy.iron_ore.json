@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T14:07:53+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.iron_ore",
+  "bytes": 375,
+  "file": "assets/ui/item.fantasy.iron_ore.png",
+  "format": "png",
+  "height": 16,
+  "history": [
+    {
+      "at": "2026-11-18T14:07:53+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T14:07:53+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "70ecd2a08093ec70",
+    "mirror": "f1c884828206c8f1",
+    "probes": [
+      "e8c2a1400021c6e8",
+      "c2a04000008001d2"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T14:07:53+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "0b440ccdf351e97a586c27b6d769d39e3b6fb280d83d3c8ccba913087a915196",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 16
+}

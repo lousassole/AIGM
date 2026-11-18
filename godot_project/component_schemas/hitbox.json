@@ -1,0 +1,25 @@
+{
+  "component_type": "hitbox",
+  "version": 1,
+  "description": "Collision-driven attack volume. Requires a configured Area2D or Area3D child.",
+  "fields": {
+    "area_path": {
+      "type": "string",
+      "default": "HitboxArea"
+    },
+    "damage": {
+      "type": "number",
+      "default": 1,
+      "min": 0
+    },
+    "damage_type": {
+      "type": "string",
+      "default": "physical"
+    },
+    "faction_filter": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "allow_extra_fields": false
+}

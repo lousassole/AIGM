@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T20:04:47+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.loincloth",
+  "bytes": 425,
+  "file": "assets/ui/item.fantasy.loincloth.png",
+  "format": "png",
+  "height": 32,
+  "history": [
+    {
+      "at": "2026-11-17T20:04:47+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T20:04:47+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "c00b179796969696",
+    "mirror": "c023171696969696",
+    "probes": [
+      "232b2b0b17979696",
+      "2123232b2b139397"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T20:04:47+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "8aa017af9fefc7734b5e7dc9d759b4380d7fe682dfd96e29be470d41b76a5dc6",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 32
+}

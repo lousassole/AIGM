@@ -1,0 +1,410 @@
+{
+  "format": 1,
+  "races": {
+    "human": {
+      "lifespan": [
+        60,
+        88
+      ],
+      "adult": 16,
+      "fertility": 0.3,
+      "governments": [
+        "monarchy",
+        "elective",
+        "monarchy"
+      ],
+      "onset": [
+        "b",
+        "br",
+        "c",
+        "d",
+        "dr",
+        "f",
+        "g",
+        "h",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "p",
+        "r",
+        "s",
+        "st",
+        "t",
+        "th",
+        "v",
+        "w"
+      ],
+      "vowel": [
+        "a",
+        "e",
+        "i",
+        "o",
+        "u",
+        "ae",
+        "ia",
+        "ei"
+      ],
+      "coda": [
+        "",
+        "",
+        "l",
+        "n",
+        "r",
+        "s",
+        "d",
+        "th",
+        "nd",
+        "rd",
+        "ric",
+        "wyn"
+      ],
+      "place_suffix": [
+        "ford",
+        "wick",
+        "mere",
+        "ton",
+        "haven",
+        "bridge",
+        "field",
+        "stead"
+      ],
+      "civ_patterns": [
+        "Kingdom of {X}",
+        "{X} Crown",
+        "Realm of {X}",
+        "{X} Dominion"
+      ]
+    },
+    "dwarf": {
+      "lifespan": [
+        140,
+        190
+      ],
+      "adult": 30,
+      "fertility": 0.16,
+      "governments": [
+        "monarchy",
+        "elective"
+      ],
+      "onset": [
+        "b",
+        "d",
+        "dh",
+        "g",
+        "gr",
+        "k",
+        "kr",
+        "m",
+        "n",
+        "th",
+        "tr",
+        "z",
+        "v",
+        "br"
+      ],
+      "vowel": [
+        "a",
+        "o",
+        "u",
+        "ar",
+        "or",
+        "i"
+      ],
+      "coda": [
+        "",
+        "k",
+        "m",
+        "n",
+        "r",
+        "rin",
+        "dun",
+        "gar",
+        "li",
+        "dur",
+        "in"
+      ],
+      "place_suffix": [
+        "hold",
+        "delve",
+        "deep",
+        "forge",
+        "gate",
+        "crag",
+        "mine"
+      ],
+      "civ_patterns": [
+        "{X} Holds",
+        "Clans of {X}",
+        "{X} Deepkingdom",
+        "Mountainhome of {X}"
+      ]
+    },
+    "elf": {
+      "lifespan": [
+        300,
+        480
+      ],
+      "adult": 60,
+      "fertility": 0.07,
+      "governments": [
+        "elective",
+        "monarchy"
+      ],
+      "onset": [
+        "a",
+        "ae",
+        "el",
+        "il",
+        "l",
+        "ly",
+        "m",
+        "n",
+        "ny",
+        "s",
+        "sy",
+        "th",
+        "v",
+        "f",
+        "ear"
+      ],
+      "vowel": [
+        "a",
+        "e",
+        "i",
+        "ia",
+        "ae",
+        "ei",
+        "ou",
+        "y"
+      ],
+      "coda": [
+        "",
+        "l",
+        "n",
+        "r",
+        "s",
+        "th",
+        "riel",
+        "wen",
+        "dil",
+        "las",
+        "ndor"
+      ],
+      "place_suffix": [
+        "glade",
+        "vale",
+        "wood",
+        "spire",
+        "mere",
+        "bough",
+        "dell"
+      ],
+      "civ_patterns": [
+        "{X} Concord",
+        "Court of {X}",
+        "Realm of {X}",
+        "{X} Circle"
+      ]
+    },
+    "goblin": {
+      "lifespan": [
+        32,
+        52
+      ],
+      "adult": 10,
+      "fertility": 0.55,
+      "governments": [
+        "tribal",
+        "tribal",
+        "monarchy"
+      ],
+      "onset": [
+        "g",
+        "gr",
+        "gn",
+        "k",
+        "kr",
+        "m",
+        "n",
+        "r",
+        "sk",
+        "sn",
+        "t",
+        "z",
+        "zk",
+        "b"
+      ],
+      "vowel": [
+        "a",
+        "i",
+        "u",
+        "o",
+        "ig",
+        "ok"
+      ],
+      "coda": [
+        "",
+        "k",
+        "g",
+        "t",
+        "z",
+        "x",
+        "nk",
+        "zz",
+        "rk",
+        "gnash"
+      ],
+      "place_suffix": [
+        "pit",
+        "warren",
+        "tooth",
+        "mound",
+        "scrap",
+        "fang"
+      ],
+      "civ_patterns": [
+        "{X} Horde",
+        "Tribes of {X}",
+        "{X} Warband",
+        "The {X} Clans"
+      ]
+    }
+  },
+  "affinity": {
+    "human:human": 5,
+    "human:dwarf": 10,
+    "human:elf": 0,
+    "human:goblin": -30,
+    "dwarf:dwarf": 10,
+    "dwarf:elf": -10,
+    "dwarf:goblin": -45,
+    "elf:elf": 15,
+    "elf:goblin": -40,
+    "goblin:goblin": -10
+  },
+  "titles": {
+    "monarchy": {
+      "m": "King",
+      "f": "Queen"
+    },
+    "elective": {
+      "m": "Consul",
+      "f": "Consul"
+    },
+    "tribal": {
+      "m": "Warchief",
+      "f": "Warchief"
+    }
+  },
+  "traits": [
+    "brave",
+    "cruel",
+    "wise",
+    "ambitious",
+    "pious",
+    "greedy",
+    "kind",
+    "paranoid",
+    "cunning",
+    "stubborn"
+  ],
+  "values": [
+    "martial",
+    "scholarly",
+    "mercantile",
+    "isolationist",
+    "expansionist",
+    "pious"
+  ],
+  "epithets": {
+    "brave": "the Bold",
+    "cruel": "the Cruel",
+    "wise": "the Wise",
+    "ambitious": "the Ambitious",
+    "pious": "the Pious",
+    "greedy": "the Gilded",
+    "kind": "the Gentle",
+    "paranoid": "the Watchful",
+    "cunning": "the Sly",
+    "stubborn": "the Unyielding"
+  },
+  "beast_kinds": [
+    "dragon",
+    "wyrm",
+    "giant",
+    "wraith",
+    "troll",
+    "hydra"
+  ],
+  "beast_names": {
+    "onset": [
+      "Az",
+      "Bor",
+      "Cael",
+      "Dra",
+      "Eth",
+      "Gor",
+      "Hur",
+      "Kar",
+      "Mor",
+      "Nyx",
+      "Skar",
+      "Vor",
+      "Zar"
+    ],
+    "tail": [
+      "gath",
+      "rax",
+      "moth",
+      "dul",
+      "thorn",
+      "gor",
+      "yx",
+      "nak",
+      "wraith",
+      "umbra"
+    ]
+  },
+  "casus": [
+    "an old grudge",
+    "a border dispute",
+    "a raid on a frontier town",
+    "an insult to the crown",
+    "a disputed succession",
+    "a broken trade pact"
+  ],
+  "deeds": [
+    "drove off raiders",
+    "led a relief column to a besieged town",
+    "mapped an uncharted pass",
+    "ended a bandit scourge",
+    "defended a ford against a larger force",
+    "won a famous duel",
+    "rescued hostages from a stronghold"
+  ],
+  "disasters": [
+    "flood",
+    "earthquake",
+    "great fire",
+    "landslide"
+  ],
+  "discoveries": [
+    "a method of smelting harder steel",
+    "a cure for the wasting fever",
+    "a safe road through the high pass",
+    "a way to keep grain through wet winters",
+    "the true course of the great river",
+    "a deep seam of silver",
+    "a calendar that predicts the floods"
+  ],
+  "monster_epithet": {
+    "dragon": "Dragonbane",
+    "wyrm": "Wyrmslayer",
+    "giant": "Giantfall",
+    "wraith": "Wraithward",
+    "troll": "Trollbane",
+    "hydra": "Hydrabane"
+  }
+}

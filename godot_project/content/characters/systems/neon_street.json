@@ -1,0 +1,288 @@
+{
+ "system_id": "neon_street",
+ "format": 1,
+ "name": "Neon street",
+ "description": "Ten stats from 2 to 8 bought with points, a d10 that explodes on ten plus stat plus skill. Chrome, debts, and humanity that wears thin.",
+ "modules": {
+  "effects": "street_effects",
+  "items": "street_items",
+  "inventory": "street_inventory"
+ },
+ "attributes": [
+  {
+   "id": "INT",
+   "name": "Intellect",
+   "min": 2,
+   "max": 8
+  },
+  {
+   "id": "REF",
+   "name": "Reflexes",
+   "min": 2,
+   "max": 8
+  },
+  {
+   "id": "DEX",
+   "name": "Dexterity",
+   "min": 2,
+   "max": 8
+  },
+  {
+   "id": "TECH",
+   "name": "Technique",
+   "min": 2,
+   "max": 8
+  },
+  {
+   "id": "COOL",
+   "name": "Cool",
+   "min": 2,
+   "max": 8
+  },
+  {
+   "id": "WILL",
+   "name": "Willpower",
+   "min": 2,
+   "max": 8
+  },
+  {
+   "id": "LUCK",
+   "name": "Luck",
+   "min": 2,
+   "max": 8
+  },
+  {
+   "id": "MOVE",
+   "name": "Movement",
+   "min": 2,
+   "max": 8
+  },
+  {
+   "id": "BODY",
+   "name": "Body",
+   "min": 2,
+   "max": 8
+  },
+  {
+   "id": "EMP",
+   "name": "Empathy",
+   "min": 2,
+   "max": 8
+  }
+ ],
+ "generation": {
+  "method": "point_buy",
+  "base": 2,
+  "budget": 42,
+  "pool": 0,
+  "cap": 8,
+  "floor": 2
+ },
+ "skills": [
+  {
+   "id": "brawling",
+   "attribute": "DEX"
+  },
+  {
+   "id": "handgun",
+   "attribute": "REF"
+  },
+  {
+   "id": "stealth",
+   "attribute": "DEX"
+  },
+  {
+   "id": "athletics",
+   "attribute": "DEX"
+  },
+  {
+   "id": "perception",
+   "attribute": "INT"
+  },
+  {
+   "id": "interface",
+   "attribute": "INT"
+  },
+  {
+   "id": "persuasion",
+   "attribute": "COOL"
+  },
+  {
+   "id": "streetwise",
+   "attribute": "COOL"
+  },
+  {
+   "id": "tech",
+   "attribute": "TECH"
+  },
+  {
+   "id": "first_aid",
+   "attribute": "TECH"
+  },
+  {
+   "id": "driving",
+   "attribute": "REF"
+  },
+  {
+   "id": "bribery",
+   "attribute": "COOL"
+  }
+ ],
+ "max_skill_rank": 6,
+ "archetypes": [
+  {
+   "id": "fixer",
+   "name": "Fixer",
+   "priorities": [
+    "COOL",
+    "INT",
+    "EMP"
+   ],
+   "skills": [
+    "streetwise",
+    "bribery",
+    "persuasion"
+   ]
+  },
+  {
+   "id": "netrunner",
+   "name": "Netrunner",
+   "priorities": [
+    "INT",
+    "TECH",
+    "REF"
+   ],
+   "skills": [
+    "interface",
+    "tech",
+    "perception"
+   ]
+  },
+  {
+   "id": "solo",
+   "name": "Solo",
+   "priorities": [
+    "REF",
+    "BODY",
+    "DEX"
+   ],
+   "skills": [
+    "handgun",
+    "brawling",
+    "athletics"
+   ]
+  },
+  {
+   "id": "medtech",
+   "name": "Medtech",
+   "priorities": [
+    "TECH",
+    "INT",
+    "EMP"
+   ],
+   "skills": [
+    "first_aid",
+    "tech",
+    "perception"
+   ]
+  },
+  {
+   "id": "nomad",
+   "name": "Nomad",
+   "priorities": [
+    "REF",
+    "MOVE",
+    "WILL"
+   ],
+   "skills": [
+    "driving",
+    "athletics",
+    "handgun"
+   ]
+  },
+  {
+   "id": "enforcer",
+   "name": "Enforcer",
+   "priorities": [
+    "BODY",
+    "WILL",
+    "COOL"
+   ],
+   "skills": [
+    "brawling",
+    "streetwise",
+    "handgun"
+   ]
+  }
+ ],
+ "trackers": [
+  {
+   "id": "humanity",
+   "name": "Humanity",
+   "min": 0,
+   "max": 80,
+   "start_formula": "EMP*10"
+  },
+  {
+   "id": "eddies",
+   "name": "Money",
+   "min": 0,
+   "max": 1000000,
+   "start": 500
+  }
+ ],
+ "derived": {
+  "hit_points": "10 + 5*ceil((BODY+WILL)/2)",
+  "death_save": "BODY"
+ },
+ "components": {
+  "health.max_health": "hit_points*1.5",
+  "movement.speed": "60 + MOVE*10",
+  "combat.attack_power": "3 + max(REF, DEX) + brawling",
+  "perception.detection_range": "150 + INT*20"
+ },
+ "checks": {
+  "style": "total",
+  "dice": "1d10!",
+  "attribute_mod": "x",
+  "skill_mod": "s",
+  "default_dc": 13,
+  "critical": {
+   "failure_at": 1
+  }
+ },
+ "advancement": {
+  "model": "spend",
+  "costs": {
+   "attribute": "",
+   "skill": "new*20"
+  },
+  "awards": {
+   "quest": 60,
+   "foe": 10,
+   "check": 2
+  },
+  "skill_choice": "any",
+  "approval": "auto"
+ },
+ "reflex_lines": {
+  "cheerful": [
+   "Hey, choom.",
+   "Good to see a face."
+  ],
+  "neutral": [
+   "What's the job?",
+   "Talk."
+  ],
+  "curt": [
+   "Walk.",
+   "Not buying."
+  ],
+  "pained": [
+   "Gah!"
+  ],
+  "subdued": [
+   "...not today."
+  ]
+ }
+}

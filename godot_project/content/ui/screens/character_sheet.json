@@ -1,0 +1,145 @@
+{
+  "kind": "screen",
+  "id": "character_sheet",
+  "version": 1,
+  "theme": "default",
+  "layer": 64,
+  "modal": true,
+  "description": "The player's character sheet: level, experience, attributes and skills with the price of each raise, and a Raise button.",
+  "initial_focus": "sheet/column/row/attributes",
+  "root": {
+    "id": "sheet",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.sheet.title"
+            },
+            "style": {
+              "variant": "title"
+            },
+            "bind": {
+              "title": "sheet.title"
+            }
+          },
+          {
+            "id": "progress",
+            "type": "label",
+            "props": {
+              "text_key": "ui.sheet.progress"
+            },
+            "bind": {
+              "progress": "sheet.progress"
+            }
+          },
+          {
+            "id": "row",
+            "type": "hbox",
+            "props": {
+              "separation": 12
+            },
+            "children": [
+              {
+                "id": "attributes",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    270,
+                    230
+                  ]
+                },
+                "bind": {
+                  "items": "sheet.attributes"
+                },
+                "on": {
+                  "selected": {
+                    "action": "sheet_select"
+                  }
+                }
+              },
+              {
+                "id": "skills",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    270,
+                    230
+                  ]
+                },
+                "bind": {
+                  "items": "sheet.skills"
+                },
+                "on": {
+                  "selected": {
+                    "action": "sheet_select"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.sheet.message"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "bind": {
+              "message": "sheet.message"
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "raise",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.sheet.raise"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "sheet_raise"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

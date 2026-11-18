@@ -1,0 +1,44 @@
+{
+  "component_type": "state_machine",
+  "version": 1,
+  "description": "Event-driven AI state machine with action hooks into existing runtime components.",
+  "fields": {
+    "initial_state": {
+      "type": "string",
+      "default": "idle"
+    },
+    "states": {
+      "type": "object",
+      "default": {}
+    },
+    "transitions": {
+      "type": "array",
+      "default": []
+    },
+    "attack_range": {
+      "type": "number",
+      "default": 48.0,
+      "min": 1,
+      "description": "Distance at which the chase state switches to attack."
+    },
+    "move_speed_scale": {
+      "type": "number",
+      "default": 1.0,
+      "min": 0,
+      "description": "Movement speed multiplier while chasing."
+    },
+    "patrol_speed_scale": {
+      "type": "number",
+      "default": 0.65,
+      "min": 0,
+      "description": "Movement speed multiplier while patrolling."
+    },
+    "arrive_tolerance": {
+      "type": "number",
+      "default": 8.0,
+      "min": 0,
+      "description": "How close to a patrol point or home counts as reaching it."
+    }
+  },
+  "allow_extra_fields": false
+}

@@ -1,0 +1,22 @@
+{
+ "module_id": "learn_by_doing",
+ "kind": "progression",
+ "format": 1,
+ "name": "Learn by doing",
+ "description": "Skills rise with use: checks, blows, and spells exercise the skill they use (docs/PROGRESSION.md).",
+ "enabled": true,
+ "gain": {
+  "check": "1 + success",
+  "attack": "0.5 + hit*0.5",
+  "cast": "1 + cost/10",
+  "craft": "1 + value/40",
+  "work": "0.5 + seconds/10"
+ },
+ "need": "10*(rank+1)*(rank+1)",
+ "attack_skills": {
+  "melee": "athletics",
+  "finesse": "acrobatics",
+  "ranged": "perception"
+ },
+ "raise_award": "25*(rank)"
+}

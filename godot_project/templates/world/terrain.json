@@ -1,0 +1,29 @@
+{
+  "template_id": "terrain",
+  "category": "world",
+  "extends": "base_entity",
+  "version": 1,
+  "description": "Terrain, biome, or environmental tile definition.",
+  "fields": {
+    "biome": {
+      "type": "string",
+      "default": "temperate"
+    },
+    "movement_cost": {
+      "type": "number",
+      "default": 1
+    },
+    "walkable": {
+      "type": "boolean",
+      "default": true
+    },
+    "hazards": {
+      "type": "array",
+      "default": []
+    },
+    "environment_properties": {
+      "type": "object",
+      "default": {}
+    }
+  }
+}

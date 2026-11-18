@@ -1,0 +1,224 @@
+{
+  "actions": [
+    "close_screen",
+    "gear_move",
+    "gear_select",
+    "gear_take_all"
+  ],
+  "assets": [],
+  "bindings": [
+    "gear.container",
+    "gear.container.title",
+    "gear.detail",
+    "gear.message",
+    "gear.pack",
+    "gear.weight"
+  ],
+  "format": 1,
+  "initial_focus": "container/column/row/theirs",
+  "kind": "compiled_screen",
+  "layer": 64,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "bind": {
+              "title": "gear.container.title"
+            },
+            "path": "container/column/title",
+            "props": {
+              "text_key": "ui.container.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "weight": "gear.weight"
+            },
+            "path": "container/column/weight",
+            "props": {
+              "text_key": "ui.inventory.weight"
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "bind": {
+                  "grid": "gear.pack"
+                },
+                "on": {
+                  "moved": {
+                    "action": "gear_move"
+                  },
+                  "selected": {
+                    "action": "gear_select"
+                  }
+                },
+                "path": "container/column/row/mine",
+                "props": {
+                  "cell_size": 8
+                },
+                "type": "item_grid"
+              },
+              {
+                "bind": {
+                  "grid": "gear.container"
+                },
+                "on": {
+                  "moved": {
+                    "action": "gear_move"
+                  },
+                  "selected": {
+                    "action": "gear_select"
+                  }
+                },
+                "path": "container/column/row/theirs",
+                "props": {
+                  "cell_size": 8
+                },
+                "type": "item_grid"
+              }
+            ],
+            "path": "container/column/row",
+            "props": {
+              "separation": 16
+            },
+            "type": "hbox"
+          },
+          {
+            "bind": {
+              "detail": "gear.detail"
+            },
+            "layout": {
+              "min_size": [
+                700,
+                70
+              ]
+            },
+            "path": "container/column/detail",
+            "props": {
+              "text_key": "ui.inventory.detail",
+              "wrap": true
+            },
+            "style": {
+              "color": "#e8e6df",
+              "font_size": 18
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "message": "gear.message"
+            },
+            "layout": {
+              "min_size": [
+                700,
+                0
+              ]
+            },
+            "path": "container/column/message",
+            "props": {
+              "text_key": "ui.inventory.message",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "gear_take_all"
+                  }
+                },
+                "path": "container/column/buttons/take_all",
+                "props": {
+                  "text_key": "ui.container.take_all"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "container/column/buttons/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "container/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "container/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "container",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "container",
+  "source_hash": "ba433a3454949e53cca2d942a2c03a2ca76f41eab7af2db599d10be5aed94c22",
+  "text_keys": [
+    "ui.close",
+    "ui.container.take_all",
+    "ui.container.title",
+    "ui.inventory.detail",
+    "ui.inventory.message",
+    "ui.inventory.weight"
+  ],
+  "theme_id": "default"
+}

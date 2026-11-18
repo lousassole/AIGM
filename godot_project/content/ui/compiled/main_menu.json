@@ -1,0 +1,291 @@
+{
+  "actions": [
+    "menu_continue",
+    "menu_controls",
+    "menu_game",
+    "menu_load",
+    "menu_profiles",
+    "menu_quit",
+    "menu_settings",
+    "menu_start"
+  ],
+  "assets": [],
+  "bindings": [
+    "menu.games",
+    "menu.message",
+    "menu.subtitle",
+    "menu.title"
+  ],
+  "format": 1,
+  "initial_focus": "main_menu/column/top/continue",
+  "kind": "compiled_screen",
+  "layer": 70,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "bind": {
+              "title": "menu.title"
+            },
+            "path": "main_menu/column/title",
+            "props": {
+              "text_key": "ui.menu.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "subtitle": "menu.subtitle"
+            },
+            "path": "main_menu/column/subtitle",
+            "props": {
+              "text_key": "ui.menu.subtitle"
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "menu_continue"
+                  }
+                },
+                "path": "main_menu/column/top/continue",
+                "props": {
+                  "text_key": "ui.menu.continue"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "menu_load"
+                  }
+                },
+                "path": "main_menu/column/top/load",
+                "props": {
+                  "text_key": "ui.menu.load"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "menu_profiles"
+                  }
+                },
+                "path": "main_menu/column/top/profiles",
+                "props": {
+                  "text_key": "ui.menu.profiles"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "main_menu/column/top",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          },
+          {
+            "bind": {
+              "items": "menu.games"
+            },
+            "layout": {
+              "min_size": [
+                420,
+                70
+              ]
+            },
+            "on": {
+              "selected": {
+                "action": "menu_game"
+              }
+            },
+            "path": "main_menu/column/games",
+            "type": "item_list"
+          },
+          {
+            "on": {
+              "pressed": {
+                "action": "menu_start"
+              }
+            },
+            "path": "main_menu/column/start",
+            "props": {
+              "text_key": "ui.menu.start"
+            },
+            "style": {
+              "background": "#2b4034",
+              "border_color": "#58705f",
+              "border_width": 1,
+              "color": "#e8e6df",
+              "font_size": 18,
+              "radius": 3
+            },
+            "type": "button"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "menu_settings"
+                  }
+                },
+                "path": "main_menu/column/bottom/settings",
+                "props": {
+                  "text_key": "ui.menu.settings"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "menu_controls"
+                  }
+                },
+                "path": "main_menu/column/bottom/controls",
+                "props": {
+                  "text_key": "ui.menu.controls"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "menu_quit"
+                  }
+                },
+                "path": "main_menu/column/bottom/quit",
+                "props": {
+                  "text_key": "ui.menu.quit"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "main_menu/column/bottom",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          },
+          {
+            "bind": {
+              "message": "menu.message"
+            },
+            "layout": {
+              "min_size": [
+                420,
+                0
+              ]
+            },
+            "path": "main_menu/column/message",
+            "props": {
+              "text_key": "ui.menu.message",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          }
+        ],
+        "path": "main_menu/column",
+        "props": {
+          "separation": 8
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "main_menu",
+    "props": {
+      "padding": 12
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "main_menu",
+  "source_hash": "7a4b2524e443a113ef81f82244c9faa7db824661aaf3ff14c2c939c05a948c10",
+  "text_keys": [
+    "ui.menu.continue",
+    "ui.menu.controls",
+    "ui.menu.load",
+    "ui.menu.message",
+    "ui.menu.profiles",
+    "ui.menu.quit",
+    "ui.menu.settings",
+    "ui.menu.start",
+    "ui.menu.subtitle",
+    "ui.menu.title"
+  ],
+  "theme_id": "default"
+}

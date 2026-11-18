@@ -1,0 +1,38 @@
+{
+  "kind": "screen",
+  "id": "journal",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "The player's journal, newest first. It is saved in checkpoints.",
+  "initial_focus": "journal/column/list",
+  "root": {
+    "id": "journal",
+    "widget": "menu_list",
+    "layout": {
+      "anchors": "center"
+    },
+    "params": {
+      "title_key": "ui.journal",
+      "items_path": "canon.journal.list",
+      "on_select": "close_screen"
+    },
+    "slots": {
+      "footer": [
+        {
+          "id": "close",
+          "type": "button",
+          "props": {
+            "text_key": "ui.close"
+          },
+          "on": {
+            "pressed": {
+              "action": "close_screen"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

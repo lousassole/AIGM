@@ -1,0 +1,52 @@
+{
+  "blueprint_id": "raider_camp",
+  "blueprint_kind": "prefab",
+  "version": 1,
+  "dimension": "2d",
+  "parameters": {
+    "difficulty": {
+      "type": "integer",
+      "default": 1,
+      "min": 1,
+      "max": 5
+    },
+    "guard_count": {
+      "type": "integer",
+      "default": 1,
+      "min": 1,
+      "max": 8
+    }
+  },
+  "components": [],
+  "children": [
+    {
+      "blueprint_id": "guard_patrol",
+      "instance_id": "north_guard",
+      "parameters": {
+        "health": 70
+      },
+      "transform": {
+        "position": {
+          "x": 650,
+          "y": 350
+        }
+      }
+    },
+    {
+      "blueprint_id": "loot_cache",
+      "instance_id": "camp_loot",
+      "transform": {
+        "position": {
+          "x": 680,
+          "y": 350
+        }
+      }
+    }
+  ],
+  "references": [],
+  "metadata": {
+    "description": "A small hostile camp with a patrol guard and a loot cache",
+    "vertical_slice": true,
+    "generation_seed": 7319
+  }
+}

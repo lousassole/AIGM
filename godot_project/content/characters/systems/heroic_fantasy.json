@@ -1,0 +1,422 @@
+{
+ "system_id": "heroic_fantasy",
+ "format": 1,
+ "name": "Heroic fantasy",
+ "description": "Six attributes from 3 to 20, d20 checks against a difficulty class. Swords, spells, and taverns.",
+ "modules": {
+  "effects": "fantasy_effects",
+  "items": "fantasy_items",
+  "inventory": "grid_inventory",
+  "magic": "fantasy_magic",
+  "combat": "d20_combat",
+  "progression": "learn_by_doing",
+  "rest": "fantasy_rest",
+  "crafting": "fantasy_crafting",
+  "actions": "survival_actions",
+  "needs": "survival_needs",
+  "construction": "survival_construction"
+ },
+ "attributes": [
+  {
+   "id": "STR",
+   "name": "Strength",
+   "min": 3,
+   "max": 20
+  },
+  {
+   "id": "DEX",
+   "name": "Dexterity",
+   "min": 3,
+   "max": 20
+  },
+  {
+   "id": "CON",
+   "name": "Constitution",
+   "min": 3,
+   "max": 20
+  },
+  {
+   "id": "INT",
+   "name": "Intelligence",
+   "min": 3,
+   "max": 20
+  },
+  {
+   "id": "WIS",
+   "name": "Wisdom",
+   "min": 3,
+   "max": 20
+  },
+  {
+   "id": "CHA",
+   "name": "Charisma",
+   "min": 3,
+   "max": 20
+  }
+ ],
+ "generation": {
+  "method": "dice",
+  "dice": "4d6dl1",
+  "pool": 3,
+  "cap": 18,
+  "floor": 3
+ },
+ "skills": [
+  {
+   "id": "athletics",
+   "attribute": "STR"
+  },
+  {
+   "id": "acrobatics",
+   "attribute": "DEX"
+  },
+  {
+   "id": "stealth",
+   "attribute": "DEX"
+  },
+  {
+   "id": "sleight_of_hand",
+   "attribute": "DEX"
+  },
+  {
+   "id": "lore",
+   "attribute": "INT"
+  },
+  {
+   "id": "crafting",
+   "attribute": "INT"
+  },
+  {
+   "id": "perception",
+   "attribute": "WIS"
+  },
+  {
+   "id": "insight",
+   "attribute": "WIS"
+  },
+  {
+   "id": "survival",
+   "attribute": "WIS"
+  },
+  {
+   "id": "medicine",
+   "attribute": "WIS"
+  },
+  {
+   "id": "persuasion",
+   "attribute": "CHA"
+  },
+  {
+   "id": "deception",
+   "attribute": "CHA"
+  },
+  {
+   "id": "intimidation",
+   "attribute": "CHA"
+  },
+  {
+   "id": "destruction",
+   "attribute": "INT"
+  },
+  {
+   "id": "alteration",
+   "attribute": "INT"
+  },
+  {
+   "id": "restoration",
+   "attribute": "WIS"
+  },
+  {
+   "id": "mysticism",
+   "attribute": "WIS"
+  },
+  {
+   "id": "alchemy",
+   "attribute": "INT"
+  },
+  {
+   "id": "enchanting",
+   "attribute": "INT"
+  }
+ ],
+ "max_skill_rank": 5,
+ "archetypes": [
+  {
+   "id": "warrior",
+   "name": "Warrior",
+   "priorities": [
+    "STR",
+    "CON",
+    "DEX"
+   ],
+   "skills": [
+    "athletics",
+    "intimidation"
+   ],
+   "numbers": {
+    "hit_die": 10
+   },
+   "spells": [],
+   "proficiencies": {
+    "saves": [
+     "STR",
+     "CON"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "heavy",
+     "shield"
+    ]
+   }
+  },
+  {
+   "id": "rogue",
+   "name": "Rogue",
+   "priorities": [
+    "DEX",
+    "INT",
+    "CHA"
+   ],
+   "skills": [
+    "stealth",
+    "sleight_of_hand",
+    "deception"
+   ],
+   "numbers": {
+    "hit_die": 8
+   },
+   "spells": [
+    "charm"
+   ],
+   "proficiencies": {
+    "saves": [
+     "DEX",
+     "INT"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light"
+    ]
+   }
+  },
+  {
+   "id": "sage",
+   "name": "Sage",
+   "priorities": [
+    "INT",
+    "WIS",
+    "CHA"
+   ],
+   "skills": [
+    "lore",
+    "medicine",
+    "insight"
+   ],
+   "numbers": {
+    "hit_die": 6
+   },
+   "spells": [
+    "firebolt",
+    "mend_wounds",
+    "shield",
+    "light"
+   ],
+   "proficiencies": {
+    "saves": [
+     "INT",
+     "WIS"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   }
+  },
+  {
+   "id": "ranger",
+   "name": "Ranger",
+   "priorities": [
+    "DEX",
+    "WIS",
+    "CON"
+   ],
+   "skills": [
+    "survival",
+    "stealth",
+    "perception"
+   ],
+   "numbers": {
+    "hit_die": 10
+   },
+   "spells": [
+    "swiftness"
+   ],
+   "proficiencies": {
+    "saves": [
+     "STR",
+     "DEX"
+    ],
+    "weapons": [
+     "simple",
+     "martial"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   }
+  },
+  {
+   "id": "priest",
+   "name": "Priest",
+   "priorities": [
+    "WIS",
+    "CHA",
+    "CON"
+   ],
+   "skills": [
+    "medicine",
+    "insight",
+    "persuasion"
+   ],
+   "numbers": {
+    "hit_die": 8
+   },
+   "spells": [
+    "mend_wounds",
+    "regeneration",
+    "shield"
+   ],
+   "proficiencies": {
+    "saves": [
+     "WIS",
+     "CHA"
+    ],
+    "weapons": [
+     "simple"
+    ],
+    "armor": [
+     "light",
+     "medium",
+     "shield"
+    ]
+   }
+  },
+  {
+   "id": "commoner",
+   "name": "Commoner",
+   "priorities": [
+    "CON",
+    "WIS",
+    "STR"
+   ],
+   "skills": [
+    "crafting"
+   ],
+   "numbers": {
+    "hit_die": 6
+   },
+   "spells": [],
+   "proficiencies": {
+    "saves": [],
+    "weapons": [
+     "simple"
+    ],
+    "armor": []
+   }
+  }
+ ],
+ "trackers": [
+  {
+   "id": "luck",
+   "name": "Luck",
+   "min": 0,
+   "max": 3,
+   "start": 1
+  }
+ ],
+ "derived": {
+  "mod_con": "floor((CON-10)/2)",
+  "hp": "max(1, hit_die + mod_con + (level-1)*(floor(hit_die/2)+1+mod_con))",
+  "defense": "10 + floor((DEX-10)/2)",
+  "initiative": "floor((DEX-10)/2)"
+ },
+ "components": {
+  "health.max_health": "max(10, hp*5)",
+  "movement.speed": "70 + DEX*2",
+  "perception.detection_range": "180 + WIS*6"
+ },
+ "checks": {
+  "style": "total",
+  "dice": "1d20",
+  "attribute_mod": "floor((x-10)/2)",
+  "skill_mod": "s*2",
+  "default_dc": 12,
+  "critical": {
+   "success_at": 20,
+   "failure_at": 1
+  }
+ },
+ "advancement": {
+  "model": "levels",
+  "xp_per_level": [
+   0,
+   300,
+   900,
+   2700,
+   6500,
+   14000,
+   23000,
+   34000,
+   48000,
+   64000
+  ],
+  "per_level": {
+   "skill_points": 1,
+   "attribute_points": 0,
+   "attribute_points_at": {
+    "4": 2,
+    "8": 2
+   }
+  },
+  "costs": {
+   "attribute": "1",
+   "skill": "1"
+  },
+  "awards": {
+   "quest": 300,
+   "foe": 50,
+   "check": 0
+  },
+  "skill_choice": "any",
+  "approval": "auto"
+ },
+ "reflex_lines": {
+  "cheerful": [
+   "Well met!",
+   "A fine day, isn't it?"
+  ],
+  "neutral": [
+   "Yes?",
+   "What do you need?"
+  ],
+  "curt": [
+   "Not now.",
+   "Move along."
+  ],
+  "pained": [
+   "Argh!"
+  ],
+  "subdued": [
+   "...leave me be."
+  ]
+ }
+}

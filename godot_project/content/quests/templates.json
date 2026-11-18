@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "description": "Quest kinds that residents offer, built from what the world holds near them. $target, $direction, $distance, $person, $beast, and $giver fill in. Targets: camp (a raider camp landmark), levels (a dungeon or cave with levels below), settlement (another town and one of its people), relic (loot by a shrine or stone ring), beast (a lore beast in its lair).",
+  "search_radius": 4,
+  "kinds": {
+    "clear_camp": {
+      "title": "Clear out the $target",
+      "pitch": "There's a $target $distance $direction of here. They rob anyone on the road. Drive them off and come back to me.",
+      "givers": ["guard", "innkeeper", "shopkeeper"],
+      "target": "camp",
+      "objectives": [{"type": "destroy", "text": "Defeat the raiders at the $target"}],
+      "return": true,
+      "hours": 72,
+      "reward": {"text": "A purse of silver from the town", "items": [{"id": "silver_purse", "kind": "coin", "name": "Purse of silver", "weight": 0.3}]}
+    },
+    "delve": {
+      "title": "The bottom of $target",
+      "pitch": "Folk say $target, $distance $direction of here, goes deeper than anyone has walked. Go down to the bottom and tell me what you find.",
+      "givers": ["innkeeper", "patron", "resident"],
+      "target": "levels",
+      "objectives": [{"type": "reach_bottom", "text": "Reach the lowest level of $target"}],
+      "return": true,
+      "reward": {"text": "A free room and a tale worth telling", "items": [{"id": "inn_token", "kind": "token", "name": "Inn token", "weight": 0.05}]}
+    },
+    "deliver": {
+      "title": "A letter for $person",
+      "pitch": "Would you carry this letter to $person in $target? It's $distance $direction of here.",
+      "givers": ["shopkeeper", "resident", "innkeeper"],
+      "target": "settlement",
+      "objectives": [{"type": "talk", "text": "Give the letter to $person in $target"}],
+      "give": [{"id": "sealed_letter", "kind": "letter", "name": "Sealed letter", "weight": 0.05}],
+      "take": "sealed_letter",
+      "return": false,
+      "hours": 48,
+      "reward": {"text": "Coin from $person for your trouble", "items": [{"id": "copper_coins", "kind": "coin", "name": "A few coppers", "weight": 0.1}]}
+    },
+    "recover": {
+      "title": "An offering at $target",
+      "pitch": "My family left an offering at $target, $distance $direction of here. Bring back what's left of it.",
+      "givers": ["resident", "patron"],
+      "target": "relic",
+      "objectives": [{"type": "collect", "text": "Find the offering at $target"}],
+      "return": true,
+      "reward": {"text": "The family's gratitude and an old charm", "items": [{"id": "old_charm", "kind": "charm", "name": "Old charm", "weight": 0.05}]}
+    },
+    "hunt": {
+      "title": "Slay $beast",
+      "pitch": "$beast has its lair $distance $direction of here. Nobody here can face it. Can you?",
+      "givers": ["guard"],
+      "target": "beast",
+      "objectives": [{"type": "destroy", "text": "Slay $beast"}],
+      "return": true,
+      "reward": {"text": "A hero's welcome and the town's blade", "items": [{"id": "town_blade", "kind": "weapon", "name": "The town's blade", "weight": 2.0}]}
+    }
+  }
+}

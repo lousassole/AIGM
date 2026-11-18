@@ -1,0 +1,687 @@
+{
+ "format": 1,
+ "cases": [
+  {
+   "system_id": "heroic_fantasy",
+   "levels": {
+    "0": 1,
+    "299": 1,
+    "300": 2,
+    "2699": 3,
+    "2700": 4,
+    "70000": 10
+   },
+   "costs": [
+    [
+     "attribute",
+     0,
+     1.0
+    ],
+    [
+     "attribute",
+     1,
+     1.0
+    ],
+    [
+     "attribute",
+     2,
+     1.0
+    ],
+    [
+     "attribute",
+     3,
+     1.0
+    ],
+    [
+     "skill",
+     0,
+     1.0
+    ],
+    [
+     "skill",
+     1,
+     1.0
+    ],
+    [
+     "skill",
+     2,
+     1.0
+    ],
+    [
+     "skill",
+     3,
+     1.0
+    ]
+   ],
+   "awards": [
+    {
+     "amount": 250,
+     "state": {
+      "xp": 250.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "gained": {
+      "levels": 0,
+      "attribute": 0,
+      "skill": 0
+     }
+    },
+    {
+     "amount": 700,
+     "state": {
+      "xp": 950.0,
+      "spent": 0.0,
+      "level": 3,
+      "points": {
+       "attribute": 0,
+       "skill": 2
+      }
+     },
+     "gained": {
+      "levels": 2,
+      "attribute": 0,
+      "skill": 2
+     }
+    },
+    {
+     "amount": 2000,
+     "state": {
+      "xp": 2950.0,
+      "spent": 0.0,
+      "level": 4,
+      "points": {
+       "attribute": 2,
+       "skill": 3
+      }
+     },
+     "gained": {
+      "levels": 1,
+      "attribute": 2,
+      "skill": 1
+     }
+    },
+    {
+     "amount": 4000,
+     "state": {
+      "xp": 6950.0,
+      "spent": 0.0,
+      "level": 5,
+      "points": {
+       "attribute": 2,
+       "skill": 4
+      }
+     },
+     "gained": {
+      "levels": 1,
+      "attribute": 0,
+      "skill": 1
+     }
+    }
+   ],
+   "derive": [
+    {
+     "attributes": {
+      "STR": 15,
+      "DEX": 13,
+      "CON": 9,
+      "INT": 10,
+      "WIS": 12,
+      "CHA": 8
+     },
+     "skills": {
+      "athletics": 1
+     },
+     "level": 1,
+     "numbers": {
+      "hit_die": 10
+     },
+     "result": {
+      "derived": {
+       "mod_con": -1.0,
+       "hp": 9.0,
+       "defense": 11.0,
+       "initiative": 1.0
+      },
+      "components": {
+       "health.max_health": 45.0,
+       "movement.speed": 96.0,
+       "perception.detection_range": 252.0
+      }
+     }
+    },
+    {
+     "attributes": {
+      "STR": 15,
+      "DEX": 13,
+      "CON": 14,
+      "INT": 10,
+      "WIS": 12,
+      "CHA": 8
+     },
+     "skills": {
+      "athletics": 2
+     },
+     "level": 3,
+     "numbers": {
+      "hit_die": 10
+     },
+     "result": {
+      "derived": {
+       "mod_con": 2.0,
+       "hp": 28.0,
+       "defense": 11.0,
+       "initiative": 1.0
+      },
+      "components": {
+       "health.max_health": 140.0,
+       "movement.speed": 96.0,
+       "perception.detection_range": 252.0
+      }
+     }
+    }
+   ],
+   "raises": [
+    {
+     "kind": "attribute",
+     "id": "STR",
+     "state": {
+      "xp": 5000.0,
+      "spent": 0.0,
+      "level": 4,
+      "points": {
+       "attribute": 2,
+       "skill": 1
+      }
+     },
+     "ok": true,
+     "cost": 1.0
+    },
+    {
+     "kind": "skill",
+     "id": "athletics",
+     "state": {
+      "xp": 5000.0,
+      "spent": 0.0,
+      "level": 4,
+      "points": {
+       "attribute": 2,
+       "skill": 1
+      }
+     },
+     "ok": true,
+     "cost": 1.0
+    },
+    {
+     "kind": "skill",
+     "id": "athletics",
+     "state": {
+      "xp": 0.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "ok": false,
+     "cost": null
+    },
+    {
+     "kind": "skill",
+     "id": "no_such_skill",
+     "state": {
+      "xp": 5000.0,
+      "spent": 0.0,
+      "level": 4,
+      "points": {
+       "attribute": 2,
+       "skill": 1
+      }
+     },
+     "ok": false,
+     "cost": null
+    }
+   ]
+  },
+  {
+   "system_id": "gothic_nocturne",
+   "levels": {
+    "0": 1,
+    "299": 1,
+    "300": 1,
+    "2699": 1,
+    "2700": 1,
+    "70000": 1
+   },
+   "costs": [
+    [
+     "attribute",
+     0,
+     5.0
+    ],
+    [
+     "attribute",
+     1,
+     10.0
+    ],
+    [
+     "attribute",
+     2,
+     15.0
+    ],
+    [
+     "attribute",
+     3,
+     20.0
+    ],
+    [
+     "skill",
+     0,
+     3.0
+    ],
+    [
+     "skill",
+     1,
+     6.0
+    ],
+    [
+     "skill",
+     2,
+     9.0
+    ],
+    [
+     "skill",
+     3,
+     12.0
+    ]
+   ],
+   "awards": [
+    {
+     "amount": 250,
+     "state": {
+      "xp": 250.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "gained": {
+      "levels": 0,
+      "attribute": 0,
+      "skill": 0
+     }
+    },
+    {
+     "amount": 700,
+     "state": {
+      "xp": 950.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "gained": {
+      "levels": 0,
+      "attribute": 0,
+      "skill": 0
+     }
+    },
+    {
+     "amount": 2000,
+     "state": {
+      "xp": 2950.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "gained": {
+      "levels": 0,
+      "attribute": 0,
+      "skill": 0
+     }
+    },
+    {
+     "amount": 4000,
+     "state": {
+      "xp": 6950.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "gained": {
+      "levels": 0,
+      "attribute": 0,
+      "skill": 0
+     }
+    }
+   ],
+   "derive": [
+    {
+     "attributes": {
+      "strength": 2,
+      "dexterity": 3,
+      "stamina": 2,
+      "charisma": 3,
+      "manipulation": 2,
+      "composure": 3,
+      "intelligence": 2,
+      "wits": 3,
+      "resolve": 1
+     },
+     "skills": {
+      "brawl": 2
+     },
+     "level": 1,
+     "numbers": {},
+     "result": {
+      "derived": {
+       "health_track": 5.0,
+       "defense": 3.0
+      },
+      "components": {
+       "health.max_health": 60.0,
+       "movement.speed": 99.0,
+       "combat.attack_power": 10.0,
+       "perception.detection_range": 250.0
+      }
+     }
+    }
+   ],
+   "raises": [
+    {
+     "kind": "attribute",
+     "id": "strength",
+     "state": {
+      "xp": 5000.0,
+      "spent": 0.0,
+      "level": 4,
+      "points": {
+       "attribute": 2,
+       "skill": 1
+      }
+     },
+     "ok": true,
+     "cost": 15.0
+    },
+    {
+     "kind": "skill",
+     "id": "brawl",
+     "state": {
+      "xp": 5000.0,
+      "spent": 0.0,
+      "level": 4,
+      "points": {
+       "attribute": 2,
+       "skill": 1
+      }
+     },
+     "ok": true,
+     "cost": 9.0
+    },
+    {
+     "kind": "skill",
+     "id": "brawl",
+     "state": {
+      "xp": 0.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "ok": false,
+     "cost": null
+    },
+    {
+     "kind": "skill",
+     "id": "no_such_skill",
+     "state": {
+      "xp": 5000.0,
+      "spent": 0.0,
+      "level": 4,
+      "points": {
+       "attribute": 2,
+       "skill": 1
+      }
+     },
+     "ok": false,
+     "cost": null
+    }
+   ]
+  },
+  {
+   "system_id": "neon_street",
+   "levels": {
+    "0": 1,
+    "299": 1,
+    "300": 1,
+    "2699": 1,
+    "2700": 1,
+    "70000": 1
+   },
+   "costs": [
+    [
+     "attribute",
+     0,
+     null
+    ],
+    [
+     "attribute",
+     1,
+     null
+    ],
+    [
+     "attribute",
+     2,
+     null
+    ],
+    [
+     "attribute",
+     3,
+     null
+    ],
+    [
+     "skill",
+     0,
+     20.0
+    ],
+    [
+     "skill",
+     1,
+     40.0
+    ],
+    [
+     "skill",
+     2,
+     60.0
+    ],
+    [
+     "skill",
+     3,
+     80.0
+    ]
+   ],
+   "awards": [
+    {
+     "amount": 250,
+     "state": {
+      "xp": 250.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "gained": {
+      "levels": 0,
+      "attribute": 0,
+      "skill": 0
+     }
+    },
+    {
+     "amount": 700,
+     "state": {
+      "xp": 950.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "gained": {
+      "levels": 0,
+      "attribute": 0,
+      "skill": 0
+     }
+    },
+    {
+     "amount": 2000,
+     "state": {
+      "xp": 2950.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "gained": {
+      "levels": 0,
+      "attribute": 0,
+      "skill": 0
+     }
+    },
+    {
+     "amount": 4000,
+     "state": {
+      "xp": 6950.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "gained": {
+      "levels": 0,
+      "attribute": 0,
+      "skill": 0
+     }
+    }
+   ],
+   "derive": [
+    {
+     "attributes": {
+      "INT": 5,
+      "REF": 7,
+      "DEX": 6,
+      "TECH": 4,
+      "COOL": 6,
+      "WILL": 5,
+      "LUCK": 4,
+      "MOVE": 5,
+      "BODY": 6,
+      "EMP": 4
+     },
+     "skills": {
+      "brawling": 3
+     },
+     "level": 1,
+     "numbers": {},
+     "result": {
+      "derived": {
+       "hit_points": 40.0,
+       "death_save": 6.0
+      },
+      "components": {
+       "health.max_health": 60.0,
+       "movement.speed": 110.0,
+       "combat.attack_power": 13.0,
+       "perception.detection_range": 250.0
+      }
+     }
+    }
+   ],
+   "raises": [
+    {
+     "kind": "attribute",
+     "id": "INT",
+     "state": {
+      "xp": 5000.0,
+      "spent": 0.0,
+      "level": 4,
+      "points": {
+       "attribute": 2,
+       "skill": 1
+      }
+     },
+     "ok": false,
+     "cost": null
+    },
+    {
+     "kind": "skill",
+     "id": "brawling",
+     "state": {
+      "xp": 5000.0,
+      "spent": 0.0,
+      "level": 4,
+      "points": {
+       "attribute": 2,
+       "skill": 1
+      }
+     },
+     "ok": true,
+     "cost": 80.0
+    },
+    {
+     "kind": "skill",
+     "id": "brawling",
+     "state": {
+      "xp": 0.0,
+      "spent": 0.0,
+      "level": 1,
+      "points": {
+       "attribute": 0,
+       "skill": 0
+      }
+     },
+     "ok": false,
+     "cost": null
+    },
+    {
+     "kind": "skill",
+     "id": "no_such_skill",
+     "state": {
+      "xp": 5000.0,
+      "spent": 0.0,
+      "level": 4,
+      "points": {
+       "attribute": 2,
+       "skill": 1
+      }
+     },
+     "ok": false,
+     "cost": null
+    }
+   ]
+  }
+ ]
+}

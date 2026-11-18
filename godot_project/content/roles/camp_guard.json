@@ -1,0 +1,48 @@
+{
+  "role_id": "camp_guard",
+  "format": 1,
+  "blueprint_id": "guard_patrol",
+  "template_id": "fantasy_raider",
+  "control_mode": "autonomous",
+  "name": "Camp Guard",
+  "personality": "Tired, suspicious, loyal to the raiders. Warms up to people who show respect.",
+  "background": "Has stood watch over the raider camp for three winters.",
+  "motivations": [
+    "keep the camp safe",
+    "get through the shift without trouble"
+  ],
+  "goals": [
+    "turn away strangers",
+    "report anything unusual"
+  ],
+  "communication_style": "Short sentences. Gruff. Swears when hurt.",
+  "temperament": {
+    "baseline_mood": "neutral",
+    "irritability": 0.6
+  },
+  "voice": {
+    "voice_id": "low_male",
+    "style": "gruff",
+    "rate": 0.95,
+    "pitch": -2,
+    "volume": 0.9
+  },
+  "reflex_lines": {
+    "cheerful": [
+      "Ha, a visitor. Mind yourself, friend.",
+      "Good day for it, isn't it?"
+    ],
+    "neutral": [
+      "What do you want?",
+      "State your business."
+    ],
+    "curt": [
+      "Move along.",
+      "Not now."
+    ],
+    "pained": [],
+    "subdued": [
+      "...leave me be."
+    ]
+  }
+}

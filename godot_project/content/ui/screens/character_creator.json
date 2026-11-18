@@ -1,0 +1,296 @@
+{
+  "kind": "screen",
+  "id": "character_creator",
+  "version": 1,
+  "theme": "default",
+  "layer": 65,
+  "modal": true,
+  "description": "The player builds a character's look from the GM's pool of approved parts, colors, and proportions, names it, and may offer it to the pool. The GM uses the same screen to restyle an NPC; then Confirm changes that NPC.",
+  "initial_focus": "creator/column/row/pick/categories",
+  "root": {
+    "id": "creator",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.creator.title"
+            },
+            "style": {
+              "variant": "title"
+            },
+            "bind": {
+              "title": "creator.title"
+            }
+          },
+          {
+            "id": "row",
+            "type": "hbox",
+            "props": {
+              "separation": 12
+            },
+            "children": [
+              {
+                "id": "who",
+                "type": "vbox",
+                "props": {
+                  "separation": 6
+                },
+                "children": [
+                  {
+                    "id": "preview",
+                    "type": "avatar",
+                    "props": {
+                      "source": "creator",
+                      "scale": 3
+                    },
+                    "layout": {
+                      "min_size": [
+                        160,
+                        150
+                      ]
+                    }
+                  },
+                  {
+                    "id": "name",
+                    "type": "label",
+                    "props": {
+                      "text_key": "ui.creator.name",
+                      "align": "center"
+                    },
+                    "bind": {
+                      "name": "creator.name"
+                    }
+                  },
+                  {
+                    "id": "name_input",
+                    "type": "text_input",
+                    "props": {
+                      "placeholder_key": "ui.creator.name_hint",
+                      "max_length": 40
+                    },
+                    "on": {
+                      "submitted": {
+                        "action": "creator_name"
+                      }
+                    },
+                    "visible_when": {
+                      "path": "creator.restyling",
+                      "op": "eq",
+                      "value": false
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "pick",
+                "type": "vbox",
+                "props": {
+                  "separation": 6
+                },
+                "children": [
+                  {
+                    "id": "change",
+                    "type": "label",
+                    "props": {
+                      "text_key": "ui.creator.change"
+                    },
+                    "style": {
+                      "variant": "muted"
+                    }
+                  },
+                  {
+                    "id": "categories",
+                    "type": "item_list",
+                    "layout": {
+                      "min_size": [
+                        160,
+                        192
+                      ]
+                    },
+                    "bind": {
+                      "items": "creator.categories"
+                    },
+                    "on": {
+                      "selected": {
+                        "action": "creator_category"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "choose",
+                "type": "vbox",
+                "props": {
+                  "separation": 6
+                },
+                "children": [
+                  {
+                    "id": "category",
+                    "type": "label",
+                    "props": {
+                      "text_key": "ui.creator.category"
+                    },
+                    "style": {
+                      "variant": "muted"
+                    },
+                    "bind": {
+                      "category": "creator.category.name"
+                    }
+                  },
+                  {
+                    "id": "options",
+                    "type": "item_list",
+                    "layout": {
+                      "min_size": [
+                        200,
+                        156
+                      ]
+                    },
+                    "bind": {
+                      "items": "creator.options"
+                    },
+                    "on": {
+                      "selected": {
+                        "action": "creator_pick"
+                      }
+                    }
+                  },
+                  {
+                    "id": "color",
+                    "type": "color_picker",
+                    "layout": {
+                      "min_size": [
+                        200,
+                        28
+                      ]
+                    },
+                    "bind": {
+                      "color": "creator.color"
+                    },
+                    "on": {
+                      "changed": {
+                        "action": "creator_color"
+                      }
+                    },
+                    "visible_when": {
+                      "path": "creator.color_free",
+                      "op": "truthy"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "summary",
+            "type": "label",
+            "props": {
+              "text_key": "ui.creator.summary",
+              "wrap": true
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "bind": {
+              "summary": "creator.summary"
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            }
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.creator.message"
+            },
+            "bind": {
+              "message": "creator.message"
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "randomize",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.creator.randomize"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "creator_randomize"
+                  }
+                }
+              },
+              {
+                "id": "offer",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.creator.offer"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "creator_offer"
+                  }
+                },
+                "visible_when": {
+                  "path": "creator.restyling",
+                  "op": "eq",
+                  "value": false
+                }
+              },
+              {
+                "id": "confirm",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.creator.confirm"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "creator_confirm"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

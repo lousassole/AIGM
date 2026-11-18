@@ -1,0 +1,35 @@
+{
+  "kind": "theme",
+  "id": "default",
+  "version": 1,
+  "description": "Neutral dark placeholder theme.",
+  "colors": {
+    "text.primary": "#e8e6df",
+    "text.muted": "#b4b9ae",
+    "surface.base": "#111a18",
+    "surface.panel": "#1b2a22",
+    "surface.raised": "#2b4034",
+    "accent.primary": "#d9a441",
+    "accent.danger": "#c4574b",
+    "border.default": "#58705f"
+  },
+  "numbers": {
+    "size.sm": 14,
+    "size.md": 18,
+    "size.lg": 26,
+    "radius.sm": 3,
+    "radius.md": 6,
+    "border.thin": 1
+  },
+  "fonts": {
+    "body": {"builtin": "default"}
+  },
+  "variants": {
+    "panel": {"background": "surface.panel", "border_color": "border.default", "border_width": "border.thin", "radius": "radius.md"},
+    "button": {"color": "text.primary", "background": "surface.raised", "border_color": "border.default", "border_width": "border.thin", "radius": "radius.sm"},
+    "title": {"color": "accent.primary", "font_size": "size.lg"},
+    "muted": {"color": "text.muted", "font_size": "size.sm"}
+  },
+  "accessibility": {"min_font_px": 14},
+  "media_policy": {"allowed_kinds": ["icon", "image", "panel_skin", "font"], "style_tags": ["placeholder"]}
+}

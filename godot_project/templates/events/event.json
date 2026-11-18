@@ -1,0 +1,29 @@
+{
+  "template_id": "event",
+  "category": "events",
+  "extends": "base_entity",
+  "version": 1,
+  "description": "World event, quest beat, encounter trigger, or scheduled occurrence.",
+  "fields": {
+    "event_type": {
+      "type": "string",
+      "default": "world"
+    },
+    "trigger": {
+      "type": "object",
+      "default": {}
+    },
+    "conditions": {
+      "type": "array",
+      "default": []
+    },
+    "actions": {
+      "type": "array",
+      "default": []
+    },
+    "repeatable": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

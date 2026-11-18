@@ -1,0 +1,80 @@
+{
+ "template_id": "fantasy_town_guard",
+ "system_id": "heroic_fantasy",
+ "name": "Town guard",
+ "archetype": "warrior",
+ "description": "A watch member: tired, dutiful, suspicious of strangers.",
+ "level": [
+  1,
+  3
+ ],
+ "skills": {
+  "pick": [
+   "perception",
+   "intimidation"
+  ],
+  "ranks": [
+   1,
+   2
+  ]
+ },
+ "appearance_tags": {
+  "allow": [
+   "fantasy"
+  ],
+  "block": []
+ },
+ "detail": {
+  "facets": {
+   "dutifulness": [
+    60,
+    95
+   ],
+   "trust": [
+    10,
+    45
+   ],
+   "bravery": [
+    45,
+    85
+   ]
+  },
+  "values": {
+   "law": [
+    15,
+    50
+   ]
+  }
+ },
+ "names": {
+  "race": "human"
+ },
+ "blueprint_id": "guard_patrol",
+ "faction": "town_watch",
+ "schedule": {
+  "routine": "guard"
+ },
+ "goals": [
+  "keep the peace",
+  "get through the shift"
+ ],
+ "gear": [
+  "spear",
+  "lantern",
+  "watch badge"
+ ],
+ "status": "submitted",
+ "author": "coding",
+ "approvals": {},
+ "global": null,
+ "history": [
+  {
+   "action": "drafted",
+   "by": "coding"
+  },
+  {
+   "action": "submitted",
+   "by": "coding"
+  }
+ ]
+}

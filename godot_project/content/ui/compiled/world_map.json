@@ -1,0 +1,107 @@
+{
+  "actions": [
+    "close_screen"
+  ],
+  "assets": [],
+  "bindings": [
+    "world.map.legend"
+  ],
+  "format": 1,
+  "initial_focus": "map_panel/column/close",
+  "kind": "compiled_screen",
+  "layer": 64,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "map_panel/column/title",
+            "props": {
+              "text_key": "ui.map.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "layout": {
+              "min_size": [
+                560,
+                300
+              ]
+            },
+            "path": "map_panel/column/map",
+            "props": {
+              "radius": 6
+            },
+            "type": "world_map"
+          },
+          {
+            "bind": {
+              "legend": "world.map.legend"
+            },
+            "path": "map_panel/column/legend",
+            "props": {
+              "text_key": "ui.map.legend"
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "on": {
+              "pressed": {
+                "action": "close_screen"
+              }
+            },
+            "path": "map_panel/column/close",
+            "props": {
+              "text_key": "ui.close"
+            },
+            "style": {
+              "background": "#2b4034",
+              "border_color": "#58705f",
+              "border_width": 1,
+              "color": "#e8e6df",
+              "font_size": 18,
+              "radius": 3
+            },
+            "type": "button"
+          }
+        ],
+        "path": "map_panel/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "map_panel",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "world_map",
+  "source_hash": "19b00292731fdcb22f9b03b78d498d53344cf74237b10d26a61a344beef9ae90",
+  "text_keys": [
+    "ui.close",
+    "ui.map.legend",
+    "ui.map.title"
+  ],
+  "theme_id": "default"
+}

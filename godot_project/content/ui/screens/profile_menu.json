@@ -1,0 +1,38 @@
+{
+  "kind": "screen",
+  "id": "profile_menu",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "ui.profiles menu.",
+  "initial_focus": "profile_menu/column/list",
+  "root": {
+    "id": "profile_menu",
+    "widget": "menu_list",
+    "layout": {
+      "anchors": "center"
+    },
+    "params": {
+      "title_key": "ui.profiles",
+      "items_path": "profiles.list",
+      "on_select": "activate_profile"
+    },
+    "slots": {
+      "footer": [
+        {
+          "id": "close",
+          "type": "button",
+          "props": {
+            "text_key": "ui.close"
+          },
+          "on": {
+            "pressed": {
+              "action": "close_screen"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

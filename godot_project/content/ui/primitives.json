@@ -1,0 +1,302 @@
+{
+  "format": 1,
+  "primitives": {
+    "panel": {
+      "container": true,
+      "events": [],
+      "binds": {},
+      "props": {
+        "skin": {
+          "type": "asset",
+          "kinds": [
+            "panel_skin"
+          ],
+          "class": "media"
+        },
+        "padding": {
+          "type": "int",
+          "min": 0,
+          "max": 64,
+          "class": "layout"
+        }
+      }
+    },
+    "vbox": {
+      "container": true,
+      "events": [],
+      "binds": {},
+      "props": {
+        "separation": {
+          "type": "int",
+          "min": 0,
+          "max": 64,
+          "class": "layout"
+        },
+        "align": {
+          "type": "enum",
+          "options": [
+            "begin",
+            "center",
+            "end"
+          ],
+          "class": "layout"
+        }
+      }
+    },
+    "hbox": {
+      "container": true,
+      "events": [],
+      "binds": {},
+      "props": {
+        "separation": {
+          "type": "int",
+          "min": 0,
+          "max": 64,
+          "class": "layout"
+        },
+        "align": {
+          "type": "enum",
+          "options": [
+            "begin",
+            "center",
+            "end"
+          ],
+          "class": "layout"
+        }
+      }
+    },
+    "grid": {
+      "container": true,
+      "events": [],
+      "binds": {},
+      "props": {
+        "columns": {
+          "type": "int",
+          "min": 1,
+          "max": 12,
+          "class": "layout"
+        },
+        "separation": {
+          "type": "int",
+          "min": 0,
+          "max": 64,
+          "class": "layout"
+        }
+      }
+    },
+    "margin": {
+      "container": true,
+      "events": [],
+      "binds": {},
+      "props": {
+        "margin": {
+          "type": "int",
+          "min": 0,
+          "max": 64,
+          "class": "layout"
+        }
+      }
+    },
+    "scroll": {
+      "container": true,
+      "events": [],
+      "binds": {},
+      "props": {}
+    },
+    "label": {
+      "container": false,
+      "events": [],
+      "binds": {
+        "*": "scalar"
+      },
+      "props": {
+        "text_key": {
+          "type": "text_key",
+          "required": true,
+          "class": "content"
+        },
+        "align": {
+          "type": "enum",
+          "options": [
+            "left",
+            "center",
+            "right"
+          ],
+          "class": "layout"
+        },
+        "wrap": {
+          "type": "bool",
+          "class": "layout"
+        }
+      }
+    },
+    "button": {
+      "container": false,
+      "events": [
+        "pressed"
+      ],
+      "binds": {},
+      "props": {
+        "text_key": {
+          "type": "text_key",
+          "required": true,
+          "class": "content"
+        },
+        "icon": {
+          "type": "asset",
+          "kinds": [
+            "icon"
+          ],
+          "class": "media"
+        }
+      }
+    },
+    "progress": {
+      "container": false,
+      "events": [],
+      "binds": {
+        "value": "number",
+        "max": "number"
+      },
+      "required_binds": [
+        "value",
+        "max"
+      ],
+      "props": {}
+    },
+    "texture": {
+      "container": false,
+      "events": [],
+      "binds": {},
+      "props": {
+        "texture": {
+          "type": "asset",
+          "kinds": [
+            "image",
+            "icon"
+          ],
+          "required": true,
+          "class": "media"
+        },
+        "fit": {
+          "type": "enum",
+          "options": [
+            "keep",
+            "stretch",
+            "aspect"
+          ],
+          "class": "layout"
+        }
+      }
+    },
+    "item_list": {
+      "container": false,
+      "events": [
+        "selected"
+      ],
+      "binds": {
+        "items": "list"
+      },
+      "required_binds": [
+        "items"
+      ],
+      "props": {}
+    },
+    "text_input": {
+      "container": false,
+      "events": [
+        "submitted"
+      ],
+      "binds": {},
+      "props": {
+        "placeholder_key": {
+          "type": "text_key",
+          "class": "content"
+        },
+        "max_length": {
+          "type": "int",
+          "min": 1,
+          "max": 500,
+          "class": "logic"
+        }
+      }
+    },
+    "spacer": {
+      "container": false,
+      "events": [],
+      "binds": {},
+      "props": {}
+    },
+    "separator": {
+      "container": false,
+      "events": [],
+      "binds": {},
+      "props": {}
+    },
+    "avatar": {
+      "container": false,
+      "events": [],
+      "binds": {},
+      "props": {
+        "source": {
+          "type": "enum",
+          "options": [
+            "creator",
+            "player"
+          ],
+          "class": "logic"
+        },
+        "scale": {
+          "type": "int",
+          "min": 1,
+          "max": 10,
+          "class": "layout"
+        }
+      }
+    },
+    "world_map": {
+      "container": false,
+      "events": [],
+      "binds": {},
+      "props": {
+        "radius": {
+          "type": "int",
+          "min": 2,
+          "max": 30,
+          "class": "layout"
+        }
+      }
+    },
+    "color_picker": {
+      "container": false,
+      "events": [
+        "changed"
+      ],
+      "binds": {
+        "color": "scalar"
+      },
+      "props": {}
+    },
+    "item_grid": {
+      "container": false,
+      "events": [
+        "selected",
+        "moved"
+      ],
+      "binds": {
+        "grid": "grid"
+      },
+      "required_binds": [
+        "grid"
+      ],
+      "props": {
+        "cell_size": {
+          "type": "int",
+          "min": 4,
+          "max": 24,
+          "class": "layout"
+        }
+      }
+    }
+  }
+}

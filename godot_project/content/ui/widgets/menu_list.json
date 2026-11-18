@@ -1,0 +1,17 @@
+{
+  "kind": "widget", "id": "menu_list", "version": 1,
+  "description": "Titled selectable list. The footer slot holds extra buttons.",
+  "parameters": {
+    "title_key": {"type": "text_key", "default": "ui.checkpoints"},
+    "items_path": {"type": "binding"},
+    "on_select": {"type": "action"}
+  },
+  "root": {"id": "menu", "type": "panel", "props": {"padding": 12}, "children": [
+    {"id": "column", "type": "vbox", "props": {"separation": 8}, "children": [
+      {"id": "heading", "type": "label", "props": {"text_key": "$title_key"}, "style": {"variant": "title"}},
+      {"id": "list", "type": "item_list", "layout": {"min_size": [320, 180], "expand_v": true},
+       "bind": {"items": "$items_path"}, "on": {"selected": {"action": "$on_select"}}},
+      {"id": "footer", "type": "slot"}
+    ]}
+  ]}
+}

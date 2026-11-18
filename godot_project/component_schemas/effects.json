@@ -1,0 +1,9 @@
+{
+  "component_type": "effects",
+  "version": 1,
+  "description": "Buffs, debuffs, and status effects with durations, modifiers on component fields and sheet attributes, and per-second health ticks.",
+  "fields": {
+    "effects": {"type": "array", "default": []}
+  },
+  "allow_extra_fields": false
+}

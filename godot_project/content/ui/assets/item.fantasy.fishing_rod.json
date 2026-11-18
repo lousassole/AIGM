@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T14:41:40+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.fishing_rod",
+  "bytes": 564,
+  "file": "assets/ui/item.fantasy.fishing_rod.png",
+  "format": "png",
+  "height": 48,
+  "history": [
+    {
+      "at": "2026-11-18T14:41:40+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T14:41:40+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "060c18103468c090",
+    "mirror": "90c8e4f4d2890c16",
+    "probes": [
+      "160c18123665c8b0",
+      "060c59326464c810"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T14:41:40+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "af1b2de3728a6a25895c6deca9ad0715f63c02882f061bdb456d50f85a4af117",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 16
+}

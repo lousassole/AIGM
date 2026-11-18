@@ -1,0 +1,8 @@
+{
+  "kind": "widget", "id": "toast", "version": 1,
+  "description": "Panel with one bound message line.",
+  "parameters": {"message_path": {"type": "binding"}},
+  "root": {"id": "frame", "type": "panel", "props": {"padding": 8}, "children": [
+    {"id": "line", "type": "label", "props": {"text_key": "ui.toast", "wrap": true}, "bind": {"message": "$message_path"}}
+  ]}
+}

@@ -1,0 +1,319 @@
+{
+  "actions": [
+    "close_screen",
+    "gear_equip",
+    "gear_identify",
+    "gear_move",
+    "gear_repair",
+    "gear_select",
+    "gear_use"
+  ],
+  "assets": [],
+  "bindings": [
+    "gear.bag",
+    "gear.detail",
+    "gear.has_bag",
+    "gear.message",
+    "gear.pack",
+    "gear.weight",
+    "gear.worn"
+  ],
+  "format": 1,
+  "initial_focus": "inventory/column/row/grids/pack",
+  "kind": "compiled_screen",
+  "layer": 64,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "inventory/column/title",
+            "props": {
+              "text_key": "ui.inventory.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "weight": "gear.weight"
+            },
+            "path": "inventory/column/weight",
+            "props": {
+              "text_key": "ui.inventory.weight"
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "bind": {
+                  "items": "gear.worn"
+                },
+                "layout": {
+                  "min_size": [
+                    150,
+                    200
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "gear_select"
+                  }
+                },
+                "path": "inventory/column/row/worn",
+                "type": "item_list"
+              },
+              {
+                "children": [
+                  {
+                    "bind": {
+                      "grid": "gear.pack"
+                    },
+                    "on": {
+                      "moved": {
+                        "action": "gear_move"
+                      },
+                      "selected": {
+                        "action": "gear_select"
+                      }
+                    },
+                    "path": "inventory/column/row/grids/pack",
+                    "props": {
+                      "cell_size": 8
+                    },
+                    "type": "item_grid"
+                  },
+                  {
+                    "bind": {
+                      "grid": "gear.bag"
+                    },
+                    "on": {
+                      "moved": {
+                        "action": "gear_move"
+                      },
+                      "selected": {
+                        "action": "gear_select"
+                      }
+                    },
+                    "path": "inventory/column/row/grids/bag",
+                    "props": {
+                      "cell_size": 8
+                    },
+                    "type": "item_grid",
+                    "visible_when": {
+                      "op": "truthy",
+                      "path": "gear.has_bag"
+                    }
+                  }
+                ],
+                "path": "inventory/column/row/grids",
+                "props": {
+                  "separation": 6
+                },
+                "type": "vbox"
+              },
+              {
+                "bind": {
+                  "detail": "gear.detail"
+                },
+                "layout": {
+                  "min_size": [
+                    220,
+                    200
+                  ]
+                },
+                "path": "inventory/column/row/detail",
+                "props": {
+                  "text_key": "ui.inventory.detail",
+                  "wrap": true
+                },
+                "style": {
+                  "color": "#e8e6df",
+                  "font_size": 18
+                },
+                "type": "label"
+              }
+            ],
+            "path": "inventory/column/row",
+            "props": {
+              "separation": 12
+            },
+            "type": "hbox"
+          },
+          {
+            "bind": {
+              "message": "gear.message"
+            },
+            "layout": {
+              "min_size": [
+                700,
+                0
+              ]
+            },
+            "path": "inventory/column/message",
+            "props": {
+              "text_key": "ui.inventory.message",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "gear_equip"
+                  }
+                },
+                "path": "inventory/column/buttons/equip",
+                "props": {
+                  "text_key": "ui.inventory.equip"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "gear_identify"
+                  }
+                },
+                "path": "inventory/column/buttons/identify",
+                "props": {
+                  "text_key": "ui.inventory.identify"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "gear_repair"
+                  }
+                },
+                "path": "inventory/column/buttons/repair",
+                "props": {
+                  "text_key": "ui.inventory.repair"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "gear_use"
+                  }
+                },
+                "path": "inventory/column/buttons/use",
+                "props": {
+                  "text_key": "ui.inventory.use"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "inventory/column/buttons/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "inventory/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "inventory/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "inventory",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "inventory",
+  "source_hash": "b2adf1c9684229430b7a8c15e644a28e2199b0e0df1c29e0e965f20c60c5692a",
+  "text_keys": [
+    "ui.close",
+    "ui.inventory.detail",
+    "ui.inventory.equip",
+    "ui.inventory.identify",
+    "ui.inventory.message",
+    "ui.inventory.repair",
+    "ui.inventory.title",
+    "ui.inventory.use",
+    "ui.inventory.weight"
+  ],
+  "theme_id": "default"
+}

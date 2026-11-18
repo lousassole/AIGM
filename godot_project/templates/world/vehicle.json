@@ -1,0 +1,29 @@
+{
+  "template_id": "vehicle",
+  "category": "world",
+  "extends": "base_entity",
+  "version": 1,
+  "description": "Drivable, pilotable, or simulated vehicle.",
+  "fields": {
+    "vehicle_class": {
+      "type": "string",
+      "default": "ground"
+    },
+    "speed": {
+      "type": "number",
+      "default": 0
+    },
+    "capacity": {
+      "type": "integer",
+      "default": 1
+    },
+    "durability": {
+      "type": "number",
+      "default": 100
+    },
+    "modules": {
+      "type": "array",
+      "default": []
+    }
+  }
+}

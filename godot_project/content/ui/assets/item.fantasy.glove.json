@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T20:04:47+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.glove",
+  "bytes": 503,
+  "file": "assets/ui/item.fantasy.glove.png",
+  "format": "png",
+  "height": 32,
+  "history": [
+    {
+      "at": "2026-11-17T20:04:47+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T20:04:47+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "898988ac8c8089d1",
+    "mirror": "6260e28a8a626274",
+    "probes": [
+      "c989a90e0c090909",
+      "5448a85606000000"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T20:04:47+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "c11cdf14369e70ebdbe1066c690ca14943703f6b2ab2fafc49808f94aa068856",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 32
+}

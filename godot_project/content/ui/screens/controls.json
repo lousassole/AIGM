@@ -1,0 +1,193 @@
+{
+  "kind": "screen",
+  "id": "controls",
+  "version": 1,
+  "theme": "default",
+  "layer": 90,
+  "modal": true,
+  "description": "Controls: every action with its keyboard, mouse, and controller bindings; rebind any of them, clear, or reset (docs/MENUS.md).",
+  "initial_focus": "controls/column/rows",
+  "root": {
+    "id": "controls",
+    "type": "panel",
+    "props": {
+      "padding": 12
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 8
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.controls.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "rows",
+            "type": "item_list",
+            "layout": {
+              "min_size": [
+                620,
+                170
+              ]
+            },
+            "bind": {
+              "items": "controls.rows"
+            },
+            "on": {
+              "selected": {
+                "action": "controls_pick"
+              }
+            }
+          },
+          {
+            "id": "detail",
+            "type": "label",
+            "props": {
+              "text_key": "ui.controls.detail",
+              "wrap": true
+            },
+            "bind": {
+              "detail": "controls.detail"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "layout": {
+              "min_size": [
+                620,
+                0
+              ]
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "key_one",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.controls.key_one"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "controls_key_one"
+                  }
+                }
+              },
+              {
+                "id": "key_two",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.controls.key_two"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "controls_key_two"
+                  }
+                }
+              },
+              {
+                "id": "pad",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.controls.pad"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "controls_pad"
+                  }
+                }
+              },
+              {
+                "id": "clear",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.controls.clear"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "controls_clear"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "resets",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "reset_one",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.controls.reset_one"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "controls_reset_one"
+                  }
+                }
+              },
+              {
+                "id": "reset_all",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.controls.reset_all"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "controls_reset_all"
+                  }
+                }
+              },
+              {
+                "id": "steam",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.controls.steam"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "controls_steam"
+                  }
+                }
+              },
+              {
+                "id": "back",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.back"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_back"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

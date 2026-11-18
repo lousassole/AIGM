@@ -1,0 +1,109 @@
+{
+  "actions": [],
+  "assets": [],
+  "bindings": [
+    "needs.status",
+    "player.health.current",
+    "player.health.max",
+    "quest.progress",
+    "quest.title"
+  ],
+  "format": 1,
+  "initial_focus": "",
+  "kind": "compiled_screen",
+  "layer": 10,
+  "modal": false,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "path": "hud/stack/health/caption",
+                "props": {
+                  "text_key": "ui.health"
+                },
+                "style": {
+                  "color": "#e8e6df",
+                  "font_size": 18
+                },
+                "type": "label"
+              },
+              {
+                "bind": {
+                  "max": "player.health.max",
+                  "value": "player.health.current"
+                },
+                "layout": {
+                  "expand_h": true,
+                  "min_size": [
+                    160,
+                    18
+                  ]
+                },
+                "path": "hud/stack/health/meter",
+                "type": "progress"
+              }
+            ],
+            "path": "hud/stack/health",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          },
+          {
+            "bind": {
+              "status": "needs.status"
+            },
+            "path": "hud/stack/needs",
+            "props": {
+              "text_key": "ui.needs"
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "progress": "quest.progress",
+              "title": "quest.title"
+            },
+            "path": "hud/stack/quest",
+            "props": {
+              "text_key": "ui.quest"
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          }
+        ],
+        "path": "hud/stack",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "top_left"
+    },
+    "path": "hud",
+    "props": {
+      "margin": 12
+    },
+    "type": "margin"
+  },
+  "screen_id": "hud",
+  "source_hash": "192704a13013074b08590c33f5d7e1debb687d79a52b4626e84c0ebd1e6f2876",
+  "text_keys": [
+    "ui.health",
+    "ui.needs",
+    "ui.quest"
+  ],
+  "theme_id": "default"
+}

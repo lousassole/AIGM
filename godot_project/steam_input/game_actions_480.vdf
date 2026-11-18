@@ -1,0 +1,93 @@
+"In Game Actions"
+{
+	"actions"
+	{
+		"gameplay"
+		{
+			"title" "#Set_gameplay"
+			"StickPadGyro"
+			{
+				"move" { "title" "#Action_move" "input_mode" "joystick_move" }
+			}
+			"Button"
+			{
+				"attack" "#Action_attack"
+				"interact" "#Action_interact"
+				"save_game" "#Action_save_game"
+				"load_game" "#Action_load_game"
+				"open_menu" "#Action_open_menu"
+				"open_chat" "#Action_open_chat"
+				"talk" "#Action_talk"
+				"open_character" "#Action_open_character"
+				"open_map" "#Action_open_map"
+				"open_quests" "#Action_open_quests"
+				"open_inventory" "#Action_open_inventory"
+				"open_sheet" "#Action_open_sheet"
+				"restyle_npc" "#Action_restyle_npc"
+				"open_tuning" "#Action_open_tuning"
+				"cast_spell" "#Action_cast_spell"
+				"open_spellbook" "#Action_open_spellbook"
+				"open_rest" "#Action_open_rest"
+				"open_alchemy" "#Action_open_alchemy"
+				"open_enchanting" "#Action_open_enchanting"
+				"open_work" "#Action_open_work"
+				"open_build" "#Action_open_build"
+				"rotate_piece" "#Action_rotate_piece"
+			}
+		}
+		"menu"
+		{
+			"title" "#Set_menu"
+			"Button"
+			{
+				"ui_up" "#Action_ui_up"
+				"ui_down" "#Action_ui_down"
+				"ui_left" "#Action_ui_left"
+				"ui_right" "#Action_ui_right"
+				"ui_accept" "#Action_ui_accept"
+				"ui_cancel" "#Action_ui_cancel"
+				"rotate_item_left" "#Action_rotate_item_left"
+				"rotate_item_right" "#Action_rotate_item_right"
+			}
+		}
+	}
+	"localization"
+	{
+		"english"
+		{
+			"Set_gameplay" "Gameplay"
+			"Action_move" "Move"
+			"Action_attack" "Attack"
+			"Action_interact" "Interact"
+			"Action_save_game" "Quick checkpoint"
+			"Action_load_game" "Quick restore"
+			"Action_open_menu" "Open menu"
+			"Action_open_chat" "Speak (chat)"
+			"Action_talk" "Push to talk"
+			"Action_open_character" "Character creator"
+			"Action_open_map" "World map"
+			"Action_open_quests" "Quests"
+			"Action_open_inventory" "Inventory"
+			"Action_open_sheet" "Character sheet"
+			"Action_restyle_npc" "Restyle NPC (GM tools)"
+			"Action_open_tuning" "GM tuning"
+			"Action_cast_spell" "Cast spell"
+			"Action_open_spellbook" "Spellbook"
+			"Action_open_rest" "Rest"
+			"Action_open_alchemy" "Alchemy"
+			"Action_open_enchanting" "Enchanting and infusing"
+			"Action_open_work" "Work (world actions and recipes)"
+			"Action_open_build" "Build"
+			"Action_rotate_piece" "Turn the piece being built"
+			"Set_menu" "Menus"
+			"Action_ui_up" "Menu up"
+			"Action_ui_down" "Menu down"
+			"Action_ui_left" "Menu left"
+			"Action_ui_right" "Menu right"
+			"Action_ui_accept" "Menu accept"
+			"Action_ui_cancel" "Menu back"
+			"Action_rotate_item_left" "Turn item left"
+			"Action_rotate_item_right" "Turn item right"
+		}
+	}
+}

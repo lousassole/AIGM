@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T02:16:41+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.street.duffel_bag",
+  "bytes": 662,
+  "file": "assets/ui/item.street.duffel_bag.png",
+  "format": "png",
+  "height": 40,
+  "history": [
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "69cc5541018000a2",
+    "mirror": "69cc5541018000a2",
+    "probes": [
+      "6dd4224000000000",
+      "c4d6294400000000"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T02:16:41+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "77b5fc3477b0043822e77f6c1e6bd4fc66f44a66dd477829a26fbe7ff7c0a919",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "street"
+  ],
+  "width": 64
+}

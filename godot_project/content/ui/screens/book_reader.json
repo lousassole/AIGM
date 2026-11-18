@@ -1,0 +1,135 @@
+{
+  "kind": "screen",
+  "id": "book_reader",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "Reads one in-game book, a page at a time.",
+  "initial_focus": "book_reader/column/actions/next",
+  "root": {
+    "id": "book_reader",
+    "type": "panel",
+    "props": {
+      "padding": 12
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 8
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.book.title"
+            },
+            "style": {
+              "variant": "title"
+            },
+            "bind": {
+              "title": "lore.book.title"
+            }
+          },
+          {
+            "id": "page",
+            "type": "scroll",
+            "layout": {
+              "min_size": [
+                420,
+                200
+              ],
+              "expand_v": true
+            },
+            "children": [
+              {
+                "id": "text",
+                "type": "label",
+                "props": {
+                  "text_key": "ui.book.page",
+                  "wrap": true
+                },
+                "layout": {
+                  "min_size": [
+                    400,
+                    0
+                  ],
+                  "expand_h": true
+                },
+                "bind": {
+                  "text": "lore.book.page"
+                }
+              }
+            ]
+          },
+          {
+            "id": "counter",
+            "type": "label",
+            "props": {
+              "text_key": "ui.book.counter",
+              "align": "center"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "bind": {
+              "number": "lore.book.page_number",
+              "count": "lore.book.page_count"
+            }
+          },
+          {
+            "id": "actions",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "prev",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.book.prev"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "lore_prev_page"
+                  }
+                }
+              },
+              {
+                "id": "next",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.book.next"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "lore_next_page"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "component_type": "faction",
+  "version": 1,
+  "description": "Faction identity and per-faction relationship overrides.",
+  "fields": {
+    "faction_id": {
+      "type": "string",
+      "default": "neutral"
+    },
+    "relationships": {
+      "type": "object",
+      "default": {}
+    }
+  },
+  "allow_extra_fields": false
+}

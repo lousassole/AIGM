@@ -1,0 +1,111 @@
+{
+ "module_id": "survival_needs",
+ "kind": "needs",
+ "format": 1,
+ "name": "Survival needs",
+ "description": "Hunger, thirst, and fatigue rise with game time (faster while working) and fall with food, drink, and sleep. Each passes levels that weaken the character, then hurt it (docs/NEEDS.md).",
+ "enabled": true,
+ "applies_to": "player",
+ "needs": [
+  {
+   "id": "hunger",
+   "name": "Hunger",
+   "max": 100,
+   "start": 10,
+   "rate": "3 + working*2",
+   "rest_rate": "1.5",
+   "levels": [
+    {
+     "at": 35,
+     "name": "Peckish"
+    },
+    {
+     "at": 60,
+     "name": "Hungry",
+     "modifiers": {
+      "attr.STR": {
+       "add": -1
+      }
+     }
+    },
+    {
+     "at": 85,
+     "name": "Starving",
+     "modifiers": {
+      "attr.STR": {
+       "add": -2
+      },
+      "attr.CON": {
+       "add": -2
+      }
+     },
+     "damage": "2"
+    }
+   ]
+  },
+  {
+   "id": "thirst",
+   "name": "Thirst",
+   "max": 100,
+   "start": 10,
+   "rate": "5 + working*3",
+   "rest_rate": "2",
+   "levels": [
+    {
+     "at": 35,
+     "name": "Thirsty"
+    },
+    {
+     "at": 60,
+     "name": "Parched",
+     "modifiers": {
+      "attr.DEX": {
+       "add": -1
+      },
+      "attr.WIS": {
+       "add": -1
+      }
+     }
+    },
+    {
+     "at": 85,
+     "name": "Dehydrated",
+     "modifiers": {
+      "attr.DEX": {
+       "add": -2
+      },
+      "attr.WIS": {
+       "add": -2
+      }
+     },
+     "damage": "3"
+    }
+   ]
+  },
+  {
+   "id": "fatigue",
+   "name": "Fatigue",
+   "max": 100,
+   "start": 0,
+   "rate": "4 + working*2",
+   "rest_rate": "-12*(1 + tool_sleep/2 + near_fire/4 + near_bed)",
+   "levels": [
+    {
+     "at": 50,
+     "name": "Tired"
+    },
+    {
+     "at": 75,
+     "name": "Exhausted",
+     "condition": "exhausted"
+    },
+    {
+     "at": 95,
+     "name": "Collapsing",
+     "condition": "exhausted",
+     "damage": "1"
+    }
+   ]
+  }
+ ]
+}

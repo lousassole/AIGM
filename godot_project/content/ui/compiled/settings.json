@@ -1,0 +1,173 @@
+{
+  "actions": [
+    "menu_back",
+    "settings_lower",
+    "settings_pick",
+    "settings_raise",
+    "settings_reset"
+  ],
+  "assets": [],
+  "bindings": [
+    "settings.rows"
+  ],
+  "format": 1,
+  "initial_focus": "settings/column/rows",
+  "kind": "compiled_screen",
+  "layer": 90,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "settings/column/title",
+            "props": {
+              "text_key": "ui.settings.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "items": "settings.rows"
+            },
+            "layout": {
+              "min_size": [
+                440,
+                180
+              ]
+            },
+            "on": {
+              "selected": {
+                "action": "settings_pick"
+              }
+            },
+            "path": "settings/column/rows",
+            "type": "item_list"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "settings_lower"
+                  }
+                },
+                "path": "settings/column/buttons/lower",
+                "props": {
+                  "text_key": "ui.settings.lower"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "settings_raise"
+                  }
+                },
+                "path": "settings/column/buttons/raise",
+                "props": {
+                  "text_key": "ui.settings.raise"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "settings_reset"
+                  }
+                },
+                "path": "settings/column/buttons/reset",
+                "props": {
+                  "text_key": "ui.settings.reset"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "menu_back"
+                  }
+                },
+                "path": "settings/column/buttons/back",
+                "props": {
+                  "text_key": "ui.menu.back"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "settings/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "settings/column",
+        "props": {
+          "separation": 8
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "settings",
+    "props": {
+      "padding": 12
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "settings",
+  "source_hash": "bfe328d186456503cbb042188bf4f2c33c76068e2aa76b0459a94fcea24ef0fa",
+  "text_keys": [
+    "ui.menu.back",
+    "ui.settings.lower",
+    "ui.settings.raise",
+    "ui.settings.reset",
+    "ui.settings.title"
+  ],
+  "theme_id": "default"
+}

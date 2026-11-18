@@ -1,0 +1,131 @@
+{
+  "kind": "screen",
+  "id": "quests",
+  "version": 1,
+  "theme": "default",
+  "layer": 64,
+  "modal": true,
+  "description": "The player's quests: active ones first, then finished ones, with the objectives of the selected quest.",
+  "initial_focus": "quests/column/row/list",
+  "root": {
+    "id": "quests",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.quests.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "clock",
+            "type": "label",
+            "props": {
+              "text_key": "ui.quests.clock"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "bind": {
+              "clock": "clock.text"
+            }
+          },
+          {
+            "id": "row",
+            "type": "hbox",
+            "props": {
+              "separation": 12
+            },
+            "children": [
+              {
+                "id": "list",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    220,
+                    260
+                  ]
+                },
+                "bind": {
+                  "items": "quests.list"
+                },
+                "on": {
+                  "selected": {
+                    "action": "quest_select"
+                  }
+                }
+              },
+              {
+                "id": "detail",
+                "type": "label",
+                "props": {
+                  "text_key": "ui.quests.detail",
+                  "wrap": true
+                },
+                "bind": {
+                  "detail": "quests.detail"
+                },
+                "layout": {
+                  "min_size": [
+                    330,
+                    260
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "abandon",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.quests.abandon"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "quest_abandon"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

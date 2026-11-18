@@ -1,0 +1,379 @@
+{
+ "module_id": "survival_construction",
+ "kind": "construction",
+ "format": 1,
+ "name": "Survival construction",
+ "description": "Pieces built on the region grid: walls (log, plank, stone), windows, doors and gates, fences, floors, crates, beds, workbenches, enchanting tables, and fire pits. Each costs materials and tool functions, takes time, has hit points, blocks or not, and returns part of its cost when dismantled (docs/BUILDING.md).",
+ "enabled": true,
+ "salvage": 50,
+ "pieces": {
+  "log_wall": {
+   "name": "Log wall",
+   "color": "#6b4a2b",
+   "cells": [
+    1,
+    1
+   ],
+   "blocks": true,
+   "hp": 150,
+   "materials": [
+    {
+     "base": "log",
+     "count": 3
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "max(3, 8 - crafting)",
+   "tools": {
+    "any": [
+     "chop"
+    ]
+   }
+  },
+  "plank_wall": {
+   "name": "Plank wall",
+   "color": "#9a7448",
+   "cells": [
+    1,
+    1
+   ],
+   "blocks": true,
+   "hp": 200,
+   "materials": [
+    {
+     "base": "plank",
+     "count": 3
+    },
+    {
+     "base": "nails",
+     "count": 4
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "max(3, 8 - crafting)",
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   }
+  },
+  "stone_wall": {
+   "name": "Stone wall",
+   "color": "#7d7d78",
+   "cells": [
+    1,
+    1
+   ],
+   "blocks": true,
+   "hp": 400,
+   "materials": [
+    {
+     "base": "stone",
+     "count": 6
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "max(5, 14 - crafting)",
+   "tools": {
+    "any": [
+     "mine",
+     "smith"
+    ]
+   }
+  },
+  "window": {
+   "name": "Window",
+   "color": "#8fb0c8",
+   "cells": [
+    1,
+    1
+   ],
+   "blocks": true,
+   "hp": 60,
+   "materials": [
+    {
+     "base": "plank",
+     "count": 2
+    },
+    {
+     "base": "nails",
+     "count": 2
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "max(3, 8 - crafting)",
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "sight": true
+  },
+  "plank_door": {
+   "name": "Plank door",
+   "color": "#7a5530",
+   "cells": [
+    1,
+    1
+   ],
+   "blocks": true,
+   "hp": 120,
+   "materials": [
+    {
+     "base": "plank",
+     "count": 3
+    },
+    {
+     "base": "nails",
+     "count": 3
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "max(3, 8 - crafting)",
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "door": true
+  },
+  "fence": {
+   "name": "Fence",
+   "color": "#8a7a55",
+   "cells": [
+    1,
+    1
+   ],
+   "blocks": true,
+   "hp": 50,
+   "materials": [
+    {
+     "base": "branch",
+     "count": 4
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "3"
+  },
+  "gate": {
+   "name": "Gate",
+   "color": "#8a7040",
+   "cells": [
+    1,
+    1
+   ],
+   "blocks": true,
+   "hp": 60,
+   "materials": [
+    {
+     "base": "branch",
+     "count": 3
+    },
+    {
+     "base": "plank",
+     "count": 1
+    },
+    {
+     "base": "nails",
+     "count": 2
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "4",
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "door": true
+  },
+  "floor": {
+   "name": "Floor",
+   "color": "#a88a62",
+   "cells": [
+    1,
+    1
+   ],
+   "blocks": false,
+   "hp": 80,
+   "materials": [
+    {
+     "base": "plank",
+     "count": 2
+    },
+    {
+     "base": "nails",
+     "count": 2
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "3",
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "layer": "floor"
+  },
+  "crate": {
+   "name": "Crate",
+   "color": "#8c6a3c",
+   "cells": [
+    1,
+    1
+   ],
+   "blocks": true,
+   "hp": 80,
+   "materials": [
+    {
+     "base": "plank",
+     "count": 4
+    },
+    {
+     "base": "nails",
+     "count": 4
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "5",
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "container": [
+    8,
+    6
+   ]
+  },
+  "bed": {
+   "name": "Bed",
+   "color": "#7a5a7a",
+   "cells": [
+    1,
+    2
+   ],
+   "blocks": false,
+   "hp": 80,
+   "materials": [
+    {
+     "base": "plank",
+     "count": 4
+    },
+    {
+     "base": "nails",
+     "count": 4
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "6",
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "tags": [
+    "bed"
+   ]
+  },
+  "workbench": {
+   "name": "Workbench",
+   "color": "#7a6040",
+   "cells": [
+    2,
+    1
+   ],
+   "blocks": true,
+   "hp": 120,
+   "materials": [
+    {
+     "base": "plank",
+     "count": 4
+    },
+    {
+     "base": "nails",
+     "count": 6
+    },
+    {
+     "base": "log",
+     "count": 1
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "8",
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "tags": [
+    "workbench"
+   ]
+  },
+  "enchanting_table": {
+   "name": "Enchanting table",
+   "color": "#5a4a8a",
+   "cells": [
+    1,
+    1
+   ],
+   "blocks": true,
+   "hp": 100,
+   "materials": [
+    {
+     "base": "plank",
+     "count": 2
+    },
+    {
+     "base": "stone",
+     "count": 2
+    },
+    {
+     "base": "arcane_dust",
+     "count": 3
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "10",
+   "tools": {
+    "all": [
+     "smith",
+     "enchant"
+    ]
+   },
+   "tags": [
+    "enchanting"
+   ],
+   "services": [
+    "enchanting"
+   ]
+  },
+  "fire_pit": {
+   "name": "Fire pit",
+   "color": "#5a4a3a",
+   "cells": [
+    1,
+    1
+   ],
+   "blocks": false,
+   "hp": 100,
+   "materials": [
+    {
+     "base": "stone",
+     "count": 4
+    },
+    {
+     "base": "branch",
+     "count": 2
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "5",
+   "uses": 1,
+   "lit_color": "#f08030",
+   "tags_lit": [
+    "fire"
+   ]
+  }
+ }
+}

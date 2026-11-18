@@ -1,0 +1,37 @@
+{
+ "module_id": "grid_inventory",
+ "kind": "inventory",
+ "format": 1,
+ "name": "Grid inventory",
+ "description": "A Diablo-style pack at four cells to the classic square: each item's shape comes from its art, and items turn to any angle. Carry weight slows, then stops.",
+ "grid": {
+  "width": 40,
+  "height": 16,
+  "cell_px": 8,
+  "rotation": "free",
+  "default_cells": [
+   3,
+   3
+  ]
+ },
+ "weight": {
+  "enabled": true,
+  "capacity": "40 + STR*4",
+  "slow": "1 - clamp((load - 0.5) * 1.2, 0, 0.6)",
+  "stop_at": 1.0
+ },
+ "bags": {
+  "enabled": true,
+  "slot": "bag"
+ },
+ "containers": {
+  "chest": [
+   24,
+   12
+  ],
+  "corpse": [
+   32,
+   16
+  ]
+ }
+}

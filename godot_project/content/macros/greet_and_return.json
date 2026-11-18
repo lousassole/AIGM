@@ -1,0 +1,15 @@
+{
+  "macro_id": "greet_and_return",
+  "version": 1,
+  "description": "Walk up to someone, say a line, pause, and return to where you started.",
+  "params": {
+    "target": {"type": "entity"},
+    "line": {"type": "string", "default": "Well met."}
+  },
+  "steps": [
+    {"do": "move", "args": {"toward": "$target"}},
+    {"do": "speak", "args": {"text": "$line", "emote": "nod"}},
+    {"do": "wait", "args": {"seconds": 1.0}},
+    {"do": "move", "args": {"x": "$origin_x", "y": "$origin_y"}}
+  ]
+}

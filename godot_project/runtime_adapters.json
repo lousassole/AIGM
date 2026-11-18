@@ -1,0 +1,216 @@
+{
+  "runtime_adapter_version": 6,
+  "engine": "Godot 4.5+",
+  "component_root": "res://addons/game_master/runtime/",
+  "adapters": {
+    "health": {
+      "script": "gm_health_component.gd",
+      "capabilities": [
+        "damage",
+        "healing",
+        "death_signal"
+      ]
+    },
+    "movement": {
+      "script": "gm_movement_component.gd",
+      "capabilities": [
+        "2d_body",
+        "3d_body",
+        "node_translation",
+        "jump"
+      ]
+    },
+    "inventory": {
+      "script": "gm_inventory_component.gd",
+      "capabilities": [
+        "add_item",
+        "remove_item",
+        "capacity",
+        "weight"
+      ]
+    },
+    "combat": {
+      "script": "gm_combat_component.gd",
+      "capabilities": [
+        "range_check",
+        "cooldown",
+        "health_damage"
+      ]
+    },
+    "interaction": {
+      "script": "gm_interaction_component.gd",
+      "capabilities": [
+        "range_check",
+        "interaction_signal"
+      ]
+    },
+    "ai_behavior": {
+      "script": "gm_ai_behavior_component.gd",
+      "capabilities": [
+        "behavior_state",
+        "target_state"
+      ]
+    },
+    "dialogue": {
+      "script": "gm_dialogue_component.gd",
+      "capabilities": [
+        "dialogue_request_signal",
+        "repeat_policy"
+      ]
+    },
+    "trigger": {
+      "script": "gm_trigger_component.gd",
+      "capabilities": [
+        "event_activation",
+        "once_policy"
+      ]
+    },
+    "navigation": {
+      "script": "gm_navigation_component.gd",
+      "capabilities": [
+        "navigation_agent_2d",
+        "navigation_agent_3d",
+        "set_destination",
+        "arrival_signal"
+      ]
+    },
+    "perception": {
+      "script": "gm_perception_component.gd",
+      "capabilities": [
+        "group_scanning",
+        "range_detection",
+        "optional_line_of_sight",
+        "target_detected_signal",
+        "target_lost_signal"
+      ]
+    },
+    "player_controller": {
+      "script": "gm_player_controller_component.gd",
+      "capabilities": [
+        "input_map_binding",
+        "2d_3d_movement_input",
+        "jump_input"
+      ]
+    },
+    "faction": {
+      "script": "gm_faction_component.gd",
+      "capabilities": [
+        "faction_identity",
+        "friendly_hostile_neutral_relations"
+      ]
+    },
+    "hitbox": {
+      "script": "gm_hitbox_component.gd",
+      "capabilities": [
+        "area2d_area3d_collision",
+        "damage_application",
+        "faction_filter"
+      ]
+    },
+    "hurtbox": {
+      "script": "gm_hurtbox_component.gd",
+      "capabilities": [
+        "area2d_area3d_receiver",
+        "health_integration",
+        "invulnerability"
+      ]
+    },
+    "quest": {
+      "script": "gm_quest_component.gd",
+      "capabilities": [
+        "event_driven_objectives",
+        "progress_tracking",
+        "completion_signals"
+      ]
+    },
+    "state_machine": {
+      "script": "gm_state_machine_component.gd",
+      "capabilities": [
+        "event_driven_transitions",
+        "navigation_actions",
+        "combat_actions",
+        "interaction_actions",
+        "continuous_pursuit_movement",
+        "return_to_home_state",
+        "attack_then_resume_transition",
+        "patrol_waypoints"
+      ]
+    },
+    "sheet": {
+      "script": "gm_sheet_component.gd",
+      "capabilities": [
+        "attributes",
+        "skills",
+        "trackers",
+        "checks",
+        "opposed_checks"
+      ]
+    },
+    "effects": {
+      "script": "gm_effects_component.gd",
+      "capabilities": [
+        "buffs",
+        "debuffs",
+        "status_effects",
+        "durations",
+        "health_ticks"
+      ]
+    },
+    "appearance": {
+      "script": "gm_appearance_component.gd",
+      "capabilities": [
+        "layered_avatar",
+        "channel_colors",
+        "proportion_morphs",
+        "runtime_restyle"
+      ]
+    }
+  },
+  "services": {
+    "save_manager": {
+      "autoload": "GMSaves",
+      "script": "gm_save_manager.gd",
+      "capabilities": [
+        "persistent_node_snapshots",
+        "2d_3d_transforms",
+        "health_inventory_quest_faction_ai_state",
+        "versioned_json_save_slots"
+      ]
+    },
+    "event_bus": {
+      "autoload": "GMEvents",
+      "script": "gm_event_bus.gd"
+    },
+    "world_manager": {
+      "autoload": "GMWorld",
+      "script": "gm_world_manager.gd",
+      "capabilities": [
+        "runtime_entity_spawn_despawn",
+        "stable_persistent_ids",
+        "blueprint_provenance",
+        "entity_reference_validation",
+        "world_reconstruction"
+      ]
+    },
+    "loot_tables": {
+      "script": "gm_loot_table.gd",
+      "capabilities": [
+        "weighted_selection",
+        "deterministic_seeded_rolls",
+        "quantity_ranges"
+      ]
+    },
+    "world_director": {
+      "autoload": "GMDirector",
+      "script": "gm_world_director.gd",
+      "capabilities": [
+        "event_observation",
+        "personality_profile",
+        "announcement_broadcasts",
+        "permission_gated_action_requests",
+        "gm_override",
+        "state_inspection"
+      ]
+    }
+  }
+}

@@ -1,0 +1,613 @@
+{
+ "format": 1,
+ "facets": {
+  "anxiety": {
+   "low": "rarely worries",
+   "high": "worries constantly"
+  },
+  "anger": {
+   "low": "slow to anger",
+   "high": "quick to anger"
+  },
+  "melancholy": {
+   "low": "rarely downcast",
+   "high": "often sinks into gloom"
+  },
+  "self_consciousness": {
+   "low": "unbothered by others' eyes",
+   "high": "painfully self-conscious"
+  },
+  "impulsiveness": {
+   "low": "deliberate and restrained",
+   "high": "acts on every urge"
+  },
+  "vulnerability": {
+   "low": "steady under pressure",
+   "high": "crumbles under pressure"
+  },
+  "warmth": {
+   "low": "cold and distant",
+   "high": "openly warm"
+  },
+  "gregariousness": {
+   "low": "prefers solitude",
+   "high": "seeks company"
+  },
+  "assertiveness": {
+   "low": "yields to others",
+   "high": "takes charge"
+  },
+  "energy": {
+   "low": "slow-paced",
+   "high": "restless and energetic"
+  },
+  "thrill_seeking": {
+   "low": "avoids risk",
+   "high": "craves excitement"
+  },
+  "cheerfulness": {
+   "low": "dour",
+   "high": "cheerful"
+  },
+  "imagination": {
+   "low": "literal-minded",
+   "high": "lost in daydreams"
+  },
+  "aesthetic_sense": {
+   "low": "indifferent to beauty",
+   "high": "moved by beauty"
+  },
+  "emotional_awareness": {
+   "low": "blind to own feelings",
+   "high": "attuned to own feelings"
+  },
+  "curiosity": {
+   "low": "incurious",
+   "high": "endlessly curious"
+  },
+  "openness_to_change": {
+   "low": "set in their ways",
+   "high": "eager for the new"
+  },
+  "trust": {
+   "low": "suspicious of everyone",
+   "high": "trusts easily"
+  },
+  "candor": {
+   "low": "guarded and evasive",
+   "high": "blunt and candid"
+  },
+  "altruism": {
+   "low": "looks out for themselves",
+   "high": "gives freely"
+  },
+  "cooperation": {
+   "low": "contrary",
+   "high": "accommodating"
+  },
+  "modesty": {
+   "low": "boastful",
+   "high": "self-effacing"
+  },
+  "compassion": {
+   "low": "unmoved by suffering",
+   "high": "deeply compassionate"
+  },
+  "confidence": {
+   "low": "doubts themselves",
+   "high": "sure of themselves"
+  },
+  "orderliness": {
+   "low": "messy",
+   "high": "fastidious"
+  },
+  "dutifulness": {
+   "low": "shirks duty",
+   "high": "bound by duty"
+  },
+  "ambition": {
+   "low": "content with little",
+   "high": "driven to achieve"
+  },
+  "discipline": {
+   "low": "easily distracted",
+   "high": "relentless"
+  },
+  "caution": {
+   "low": "reckless",
+   "high": "cautious"
+  },
+  "greed": {
+   "low": "indifferent to wealth",
+   "high": "covets wealth"
+  },
+  "bravery": {
+   "low": "fearful",
+   "high": "fearless"
+  },
+  "humor": {
+   "low": "humorless",
+   "high": "always joking"
+  },
+  "vengefulness": {
+   "low": "forgives easily",
+   "high": "never forgets a slight"
+  },
+  "piety": {
+   "low": "skeptical of the divine",
+   "high": "devout"
+  }
+ },
+ "values": {
+  "law": {
+   "rejects": "sees laws as chains",
+   "holds": "respects the law"
+  },
+  "loyalty": {
+   "rejects": "loyalty is for fools",
+   "holds": "loyalty above all"
+  },
+  "family": {
+   "rejects": "family is an accident",
+   "holds": "family is everything"
+  },
+  "friendship": {
+   "rejects": "friends are a liability",
+   "holds": "friendship is sacred"
+  },
+  "power": {
+   "rejects": "distrusts power",
+   "holds": "respects strength and power"
+  },
+  "truth": {
+   "rejects": "lies when convenient",
+   "holds": "truth at any cost"
+  },
+  "cunning": {
+   "rejects": "despises trickery",
+   "holds": "admires a clever scheme"
+  },
+  "eloquence": {
+   "rejects": "distrusts smooth talkers",
+   "holds": "prizes fine words"
+  },
+  "fairness": {
+   "rejects": "life is not fair",
+   "holds": "insists on fairness"
+  },
+  "decorum": {
+   "rejects": "scorns manners",
+   "holds": "values proper conduct"
+  },
+  "tradition": {
+   "rejects": "tradition is dead weight",
+   "holds": "honors the old ways"
+  },
+  "artistry": {
+   "rejects": "art is a waste",
+   "holds": "art is worth living for"
+  },
+  "independence": {
+   "rejects": "needs a group",
+   "holds": "values freedom"
+  },
+  "stoicism": {
+   "rejects": "shows every feeling",
+   "holds": "endures in silence"
+  },
+  "self_control": {
+   "rejects": "indulges freely",
+   "holds": "masters their appetites"
+  },
+  "harmony": {
+   "rejects": "thrives on conflict",
+   "holds": "keeps the peace"
+  },
+  "merriment": {
+   "rejects": "frowns on revelry",
+   "holds": "loves a good time"
+  },
+  "craftsmanship": {
+   "rejects": "good enough is fine",
+   "holds": "work done right"
+  },
+  "martial_prowess": {
+   "rejects": "violence solves nothing",
+   "holds": "respects a strong arm"
+  },
+  "hard_work": {
+   "rejects": "work is for others",
+   "holds": "idleness is shameful"
+  },
+  "sacrifice": {
+   "rejects": "looks after themselves first",
+   "holds": "gives up anything for others"
+  },
+  "competition": {
+   "rejects": "dislikes rivalry",
+   "holds": "lives to win"
+  },
+  "commerce": {
+   "rejects": "distrusts merchants",
+   "holds": "trade makes the world turn"
+  },
+  "nature": {
+   "rejects": "nature is to be tamed",
+   "holds": "reveres the wild"
+  },
+  "knowledge": {
+   "rejects": "ignorance is bliss",
+   "holds": "knowledge is precious"
+  },
+  "mercy": {
+   "rejects": "mercy is weakness",
+   "holds": "mercy is strength"
+  }
+ },
+ "likes": {
+  "foods": [
+   "fresh bread",
+   "smoked fish",
+   "honey cakes",
+   "spiced stew",
+   "roast fowl",
+   "hard cheese",
+   "pickled roots",
+   "sweet plums",
+   "street noodles",
+   "black coffee"
+  ],
+  "drinks": [
+   "dark ale",
+   "plum wine",
+   "strong tea",
+   "spring water",
+   "spiced cider",
+   "cheap gin",
+   "mulled wine",
+   "milk"
+  ],
+  "materials": [
+   "oak",
+   "silver",
+   "copper",
+   "leather",
+   "silk",
+   "granite",
+   "glass",
+   "bone",
+   "iron",
+   "jade"
+  ],
+  "creatures": [
+   "crows",
+   "cats",
+   "dogs",
+   "horses",
+   "owls",
+   "foxes",
+   "moths",
+   "goats",
+   "eels",
+   "hawks"
+  ],
+  "colors": [
+   "crimson",
+   "ochre",
+   "slate grey",
+   "deep green",
+   "midnight blue",
+   "amber",
+   "violet",
+   "white",
+   "black",
+   "teal"
+  ],
+  "pastimes": [
+   "dice games",
+   "whittling",
+   "singing",
+   "storytelling",
+   "fishing",
+   "card games",
+   "reading",
+   "gardening",
+   "wrestling",
+   "drawing"
+  ],
+  "weather": [
+   "rain",
+   "snow",
+   "fog",
+   "summer heat",
+   "thunderstorms",
+   "crisp mornings"
+  ]
+ },
+ "fears": [
+  "deep water",
+  "fire",
+  "heights",
+  "enclosed spaces",
+  "the dark",
+  "being forgotten",
+  "sickness",
+  "spiders",
+  "crowds",
+  "betrayal",
+  "failure",
+  "the dead",
+  "open sky",
+  "debt",
+  "losing control",
+  "silence"
+ ],
+ "quirks": [
+  "hums when thinking",
+  "counts things under their breath",
+  "never sits with their back to a door",
+  "collects small stones",
+  "talks to animals",
+  "cracks knuckles before speaking",
+  "always eats dessert first",
+  "keeps a lucky coin",
+  "mispronounces names on purpose",
+  "taps the table twice before leaving",
+  "laughs at the wrong moments",
+  "speaks of themselves in the third person when angry",
+  "keeps meticulous notes",
+  "bites nails",
+  "salutes superiors out of old habit",
+  "whistles off-key"
+ ],
+ "habits": [
+  "rises before dawn",
+  "drinks every night",
+  "prays at meals",
+  "sharpens their blade daily",
+  "walks the same route each day",
+  "writes letters they never send",
+  "gambles on payday",
+  "trains every morning",
+  "sleeps with a weapon",
+  "feeds stray animals"
+ ],
+ "needs": [
+  "socialize",
+  "solitude",
+  "rest",
+  "faith",
+  "drink",
+  "fine food",
+  "craft something",
+  "fight",
+  "learn",
+  "wander",
+  "help others",
+  "make money",
+  "be admired",
+  "feel safe"
+ ],
+ "appearance": {
+  "build": [
+   "gaunt",
+   "wiry",
+   "lean",
+   "average",
+   "stocky",
+   "broad",
+   "heavy"
+  ],
+  "height": [
+   "very short",
+   "short",
+   "average height",
+   "tall",
+   "very tall"
+  ],
+  "hair": [
+   "shaved",
+   "close-cropped",
+   "shoulder-length",
+   "long and braided",
+   "wild and tangled",
+   "thinning",
+   "tied back",
+   "dyed bright"
+  ],
+  "hair_color": [
+   "black",
+   "dark brown",
+   "brown",
+   "auburn",
+   "red",
+   "blond",
+   "ash",
+   "grey",
+   "white"
+  ],
+  "eyes": [
+   "dark brown",
+   "brown",
+   "hazel",
+   "green",
+   "grey",
+   "blue",
+   "amber",
+   "pale"
+  ],
+  "skin": [
+   "very dark",
+   "dark",
+   "brown",
+   "olive",
+   "tan",
+   "light",
+   "pale",
+   "ruddy",
+   "freckled"
+  ],
+  "marks": [
+   "a scar across one cheek",
+   "a crooked nose",
+   "a missing finger",
+   "a burn scar on one hand",
+   "a tattoo on the neck",
+   "a notched ear",
+   "a gold tooth",
+   "a limp",
+   "calloused hands",
+   "a pockmarked face",
+   "an old brand on the wrist",
+   "none"
+  ],
+  "dress": [
+   "patched and practical",
+   "neat and plain",
+   "flashy and loud",
+   "worn finery",
+   "stained work clothes",
+   "dark and severe",
+   "uniform",
+   "mismatched"
+  ]
+ },
+ "voice": {
+  "style": [
+   "gruff",
+   "soft",
+   "raspy",
+   "booming",
+   "nasal",
+   "melodic",
+   "flat",
+   "quick",
+   "measured",
+   "hoarse"
+  ]
+ },
+ "speech": [
+  "short sentences",
+  "long rambling stories",
+  "formal and precise",
+  "heavy slang",
+  "quiet, chooses words carefully",
+  "swears often",
+  "asks many questions",
+  "answers questions with questions",
+  "speaks in proverbs",
+  "interrupts others"
+ ],
+ "background": {
+  "upbringing": [
+   "raised in a busy town",
+   "raised on a remote farm",
+   "grew up on the streets",
+   "raised by a strict guardian",
+   "grew up in a temple",
+   "raised among soldiers",
+   "grew up in a wealthy household that fell on hard times",
+   "raised by grandparents",
+   "orphaned young",
+   "raised on the road"
+  ],
+  "formative": [
+   "lost a sibling to illness",
+   "survived a fire",
+   "was betrayed by a close friend",
+   "saved a stranger's life",
+   "won a contest everyone thought impossible",
+   "watched their home burn in a raid",
+   "was falsely accused",
+   "fell in love and lost it",
+   "found an old map",
+   "served in a war",
+   "spent a winter starving",
+   "was spared by an enemy"
+  ],
+  "secret": [
+   "owes a dangerous person money",
+   "deserted from an army",
+   "stole something they still keep",
+   "is not who they claim to be",
+   "once let someone die",
+   "secretly cannot read",
+   "informs for a rival faction",
+   "is hiding a sickness",
+   "has a child no one knows about",
+   "none"
+  ],
+  "regret": [
+   "words spoken in anger",
+   "a promise broken",
+   "leaving home",
+   "a debt unpaid",
+   "a friend abandoned",
+   "a chance not taken",
+   "a fight they started"
+  ],
+  "ambition": [
+   "to own land",
+   "to be remembered",
+   "to settle an old score",
+   "to see the far coast",
+   "to master their craft",
+   "to protect their family",
+   "to pay off a debt",
+   "to rise in rank",
+   "to find a lost relative",
+   "to retire in peace"
+  ]
+ },
+ "names": {
+  "given": [
+   "Ada",
+   "Bram",
+   "Corin",
+   "Dessa",
+   "Edrin",
+   "Fen",
+   "Garr",
+   "Hale",
+   "Isolde",
+   "Jory",
+   "Kael",
+   "Lira",
+   "Marek",
+   "Nim",
+   "Orla",
+   "Pell",
+   "Quill",
+   "Rhea",
+   "Soren",
+   "Tamsin",
+   "Ulric",
+   "Vesna",
+   "Wren",
+   "Yara",
+   "Zev"
+  ],
+  "family": [
+   "Ashdown",
+   "Blackwater",
+   "Corley",
+   "Dunmore",
+   "Ember",
+   "Fallow",
+   "Greaves",
+   "Hollis",
+   "Ironside",
+   "Kestrel",
+   "Locke",
+   "Marsh",
+   "Norwood",
+   "Oakes",
+   "Pike",
+   "Rook",
+   "Stone",
+   "Thorne",
+   "Vale",
+   "Wick"
+  ]
+ }
+}

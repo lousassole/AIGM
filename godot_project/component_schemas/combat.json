@@ -1,0 +1,37 @@
+{
+  "component_type": "combat",
+  "version": 1,
+  "description": "Combat stats and targeting configuration.",
+  "fields": {
+    "attack_power": {
+      "type": "number",
+      "default": 1.0,
+      "min": 0
+    },
+    "attack_range": {
+      "type": "number",
+      "default": 1.5,
+      "min": 0
+    },
+    "attack_cooldown": {
+      "type": "number",
+      "default": 1.0,
+      "min": 0
+    },
+    "faction": {
+      "type": "string",
+      "default": "neutral"
+    },
+    "targeting": {
+      "type": "enum",
+      "options": [
+        "none",
+        "hostile",
+        "all_except_self",
+        "custom"
+      ],
+      "default": "hostile"
+    }
+  },
+  "allow_extra_fields": false
+}

@@ -1,0 +1,37 @@
+{
+ "module_id": "street_inventory",
+ "kind": "inventory",
+ "format": 1,
+ "name": "Street inventory",
+ "description": "A grid pack for the neon street: shapes from art, any angle; BODY sets how much gear a runner hauls before slowing.",
+ "grid": {
+  "width": 36,
+  "height": 14,
+  "cell_px": 8,
+  "rotation": "free",
+  "default_cells": [
+   3,
+   3
+  ]
+ },
+ "weight": {
+  "enabled": true,
+  "capacity": "30 + BODY*8",
+  "slow": "1 - clamp((load - 0.5) * 1.2, 0, 0.6)",
+  "stop_at": 1.0
+ },
+ "bags": {
+  "enabled": true,
+  "slot": "bag"
+ },
+ "containers": {
+  "chest": [
+   24,
+   12
+  ],
+  "corpse": [
+   32,
+   16
+  ]
+ }
+}

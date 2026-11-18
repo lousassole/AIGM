@@ -1,0 +1,139 @@
+{
+ "module_id": "street_effects",
+ "kind": "effects",
+ "format": 1,
+ "name": "Street effects",
+ "description": "Chrome, chems, and firmware for the neon street system.",
+ "effects": [
+  {
+   "id": "boost_reflexes",
+   "name": "Reflex Boost",
+   "apply": "modifier",
+   "describe": "+{v} REF",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "attr.REF",
+   "op": "add"
+  },
+  {
+   "id": "boost_body",
+   "name": "Body Boost",
+   "apply": "modifier",
+   "describe": "+{v} BODY",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "attr.BODY",
+   "op": "add"
+  },
+  {
+   "id": "boost_tech",
+   "name": "Tech Boost",
+   "apply": "modifier",
+   "describe": "+{v} TECH",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "attr.TECH",
+   "op": "add"
+  },
+  {
+   "id": "boost_cool",
+   "name": "Cool Boost",
+   "apply": "modifier",
+   "describe": "+{v} COOL",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "attr.COOL",
+   "op": "add"
+  },
+  {
+   "id": "boost_damage",
+   "name": "Damage Boost",
+   "apply": "modifier",
+   "describe": "+{v} damage",
+   "harmful": false,
+   "base_cost": 2,
+   "target": "combat.attack_power",
+   "op": "add"
+  },
+  {
+   "id": "plating",
+   "name": "Subdermal Plating",
+   "apply": "modifier",
+   "describe": "+{v} armor",
+   "harmful": false,
+   "base_cost": 2,
+   "target": "health.armor",
+   "op": "add"
+  },
+  {
+   "id": "boost_speed",
+   "name": "Overclock",
+   "apply": "modifier",
+   "describe": "+{v}% movement speed",
+   "harmful": false,
+   "base_cost": 2,
+   "target": "movement.speed",
+   "op": "percent"
+  },
+  {
+   "id": "nanorepair",
+   "name": "Nanorepair",
+   "apply": "tick",
+   "describe": "restores {v} health per second",
+   "harmful": false,
+   "base_cost": 5,
+   "target": "health"
+  },
+  {
+   "id": "stim",
+   "name": "Stim",
+   "apply": "heal",
+   "describe": "restores {v} health",
+   "harmful": false,
+   "base_cost": 1,
+   "target": "health"
+  },
+  {
+   "id": "shock_damage",
+   "name": "Shock Damage",
+   "apply": "damage",
+   "describe": "{v} shock damage",
+   "harmful": true,
+   "base_cost": 3,
+   "damage_type": "shock"
+  },
+  {
+   "id": "incendiary",
+   "name": "Incendiary",
+   "apply": "damage",
+   "describe": "{v} fire damage",
+   "harmful": true,
+   "base_cost": 3,
+   "damage_type": "fire"
+  },
+  {
+   "id": "identify",
+   "name": "Scan",
+   "apply": "special",
+   "describe": "reveals an item's properties",
+   "harmful": false,
+   "base_cost": 5
+  },
+  {
+   "id": "repair",
+   "name": "Patch",
+   "apply": "special",
+   "describe": "restores {v} condition",
+   "harmful": false,
+   "base_cost": 2
+  },
+  {
+   "id": "unbreakable",
+   "name": "Self-repairing",
+   "apply": "special",
+   "describe": "never loses condition",
+   "harmful": false,
+   "base_cost": 10
+  }
+ ]
+}

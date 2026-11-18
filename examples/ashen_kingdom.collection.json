@@ -1,0 +1,20 @@
+{
+  "collection_format_version": 1,
+  "collection_id": "ashen_kingdom",
+  "version": "1.0.0",
+  "title": "The Ashen Kingdom",
+  "description": "A modular dark-fantasy setting assembled from independently versioned community packages.",
+  "author": "Example Collection",
+  "tags": ["dark-fantasy", "kingdom", "ash", "example"],
+  "license": {"name": "Collection manifest example", "note": "Each referenced package retains its own license and attribution."},
+  "packages": [
+    {"package_id": "ashen_environment_pack", "version": "^1.0.0", "required": true, "role": "environment"},
+    {"package_id": "ruined_keep_blueprints", "version": "~1.2.0", "required": true, "role": "blueprints"},
+    {"package_id": "ash_wraith_creatures", "version": ">=1.0.0,<2.0.0", "required": true, "role": "creatures"},
+    {"package_id": "ashen_npc_agents", "version": "^1.0.0", "required": true, "role": "agents"},
+    {"package_id": "kingdom_questlines", "version": "^1.0.0", "required": true, "role": "quests"},
+    {"package_id": "cursed_loot_tables", "version": "*", "required": true, "role": "loot"},
+    {"package_id": "ashen_director_profile", "version": "^1.0.0", "required": false, "role": "world-director"},
+    {"package_id": "kingdom_ambient_audio", "version": "^1.0.0", "required": false, "role": "audio"}
+  ]
+}

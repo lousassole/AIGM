@@ -1,0 +1,979 @@
+{
+ "module_id": "fantasy_crafting",
+ "kind": "crafting",
+ "format": 1,
+ "name": "Fantasy crafting",
+ "description": "Alchemy (brew potions and poisons from ingredients that share effects; infuse gear with a potion), enchanting (bind a known effect to gear at an enchanter; learn effects by disenchanting), and stacking (the same crafted effect grows stronger in layers; fuse two items' crafted effects into one). Ingredients and enchantment affixes can be generated; every generated value stays editable.",
+ "effects": "fantasy_effects",
+ "min_uses": 2,
+ "min_recipes": 2,
+ "alchemy": {
+  "enabled": true,
+  "skill": "alchemy",
+  "station": "",
+  "ingredients": [
+   2,
+   3
+  ],
+  "shared": 2,
+  "max_effects": 4,
+  "chance": "clamp(70 + alchemy*6 + INT/2 + tool_brew*10, 0, 100)",
+  "fail_consumes": true,
+  "count": "1 + floor(alchemy/5)",
+  "lasting": [
+   "modifier",
+   "tick",
+   "condition",
+   "heal",
+   "damage"
+  ],
+  "magnitude": "max(1, floor(potency*(4 + alchemy*2 + level)/base_cost))",
+  "duration": "floor(potency*(20 + alchemy*6))",
+  "value": "max(1, floor(4 + base_cost_total*(magnitude_total/3 + duration_total/30)))",
+  "potion_base": "potion",
+  "names": {
+   "potion": "Potion of {effects}",
+   "poison": "Poison of {effects}"
+  },
+  "effect_names": {
+   "restore_health": "Healing",
+   "regenerate": "Regeneration",
+   "restore_mana": "Mana",
+   "drain_mana": "Mana Drain",
+   "fortify_strength": "Strength",
+   "fortify_dexterity": "Dexterity",
+   "fortify_constitution": "Fortitude",
+   "fortify_intelligence": "Intellect",
+   "fortify_wisdom": "Insight",
+   "fortify_charisma": "Charm",
+   "fortify_attack": "Might",
+   "fortify_health": "Vigor",
+   "shield": "Stoneskin",
+   "fortify_speed": "Swiftness",
+   "fortify_detection": "Keen Senses",
+   "fire_damage": "Burning",
+   "frost_damage": "Frostbite",
+   "shock_damage": "Shock",
+   "poison": "Venom",
+   "paralyze": "Paralysis",
+   "frighten": "Dread",
+   "knock_prone": "Stumbling",
+   "blind": "Blindness",
+   "invisibility": "Invisibility"
+  },
+  "effects": {
+   "restore_health": {
+    "magnitude": "max(1, floor(potency*(10 + alchemy*4 + level*2)))",
+    "duration": "0"
+   },
+   "restore_mana": {
+    "magnitude": "max(1, floor(potency*(8 + alchemy*3 + level)))",
+    "duration": "0"
+   },
+   "drain_mana": {
+    "duration": "0"
+   },
+   "fire_damage": {
+    "duration": "0"
+   },
+   "frost_damage": {
+    "duration": "0"
+   },
+   "shock_damage": {
+    "duration": "0"
+   }
+  },
+  "knowledge": {
+   "enabled": true,
+   "known": "floor(alchemy/2)",
+   "eat_reveals": 1,
+   "brew_reveals": true
+  },
+  "eat": {
+   "enabled": true,
+   "magnitude": "max(1, floor(potency*2))",
+   "duration": "floor(potency*10)"
+  },
+  "poison": {
+   "enabled": true,
+   "hits": "1 + floor(alchemy/3)"
+  },
+  "infuse": {
+   "enabled": true,
+   "station": "",
+   "max_per_item": 2,
+   "magic_items": false,
+   "kinds": {
+    "weapon": {
+     "on_hit": [
+      "damage",
+      "tick",
+      "condition"
+     ],
+     "equipped": [
+      "modifier",
+      "tick"
+     ]
+    },
+    "armor": {
+     "equipped": [
+      "modifier",
+      "tick"
+     ]
+    },
+    "jewelry": {
+     "equipped": [
+      "modifier",
+      "tick"
+     ]
+    },
+    "tool": {
+     "on_hit": [
+      "damage",
+      "tick",
+      "condition"
+     ],
+     "equipped": [
+      "modifier",
+      "tick"
+     ]
+    }
+   },
+   "magnitude": "max(1, floor(potion_magnitude/3 + alchemy/2))",
+   "effects": {
+    "fortify_health": {
+     "magnitude": "max(1, floor(potion_magnitude/2 + alchemy))"
+    }
+   },
+   "value": "value + magnitude*base_cost*8",
+   "name_format": "Infused {item}"
+  },
+  "recipes": [
+   {
+    "id": "saints_draught",
+    "name": "Saint's Draught",
+    "ingredients": [
+     "ghost_dust",
+     "witch_fang"
+    ],
+    "effects": [
+     {
+      "effect": "restore_health",
+      "magnitude": 60,
+      "duration": 0
+     },
+     {
+      "effect": "regenerate",
+      "magnitude": 3,
+      "duration": 30
+     }
+    ],
+    "value": 90
+   },
+   {
+    "id": "crimson_philter",
+    "name": "Crimson Philter",
+    "ingredients": [
+     "aether_bulb",
+     "arcane_dust",
+     "pale_cap"
+    ],
+    "effects": [
+     {
+      "effect": "restore_mana",
+      "magnitude": 28.5,
+      "duration": 0.0
+     }
+    ],
+    "value": 32,
+    "generated": "fantasy"
+   },
+   {
+    "id": "sage_s_blight",
+    "name": "Sage's Blight",
+    "ingredients": [
+     "blight_pearl",
+     "cinder_ichor",
+     "star_shard"
+    ],
+    "effects": [
+     {
+      "effect": "poison",
+      "magnitude": 6.0,
+      "duration": 63.0
+     },
+     {
+      "effect": "fire_damage",
+      "magnitude": 6.0,
+      "duration": 0.0
+     }
+    ],
+    "value": 64,
+    "generated": "fantasy"
+   },
+   {
+    "id": "pilgrim_s_cordial",
+    "name": "Pilgrim's Cordial",
+    "ingredients": [
+     "bright_ichor",
+     "hollow_salt",
+     "stone_wing"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_wisdom",
+      "magnitude": 25.5,
+      "duration": 67.5
+     },
+     {
+      "effect": "invisibility",
+      "magnitude": 3.0,
+      "duration": 55.5
+     }
+    ],
+    "value": 116,
+    "generated": "fantasy"
+   },
+   {
+    "id": "wolf_s_bane",
+    "name": "Wolf's Bane",
+    "ingredients": [
+     "bull_ore",
+     "pale_cap",
+     "witch_fang"
+    ],
+    "effects": [
+     {
+      "effect": "blind",
+      "magnitude": 3.0,
+      "duration": 45.0
+     }
+    ],
+    "value": 20,
+    "generated": "fantasy"
+   },
+   {
+    "id": "knight_s_cordial",
+    "name": "Knight's Cordial",
+    "ingredients": [
+     "cinder_dust",
+     "mire_bulb"
+    ],
+    "effects": [
+     {
+      "effect": "regenerate",
+      "magnitude": 4.5,
+      "duration": 64.5
+     }
+    ],
+    "value": 32,
+    "generated": "fantasy"
+   },
+   {
+    "id": "widow_s_bane",
+    "name": "Widow's Bane",
+    "ingredients": [
+     "hollow_berry",
+     "mire_bulb"
+    ],
+    "effects": [
+     {
+      "effect": "knock_prone",
+      "magnitude": 15.0,
+      "duration": 78.0
+     },
+     {
+      "effect": "regenerate",
+      "magnitude": 4.5,
+      "duration": 61.5
+     }
+    ],
+    "value": 112,
+    "generated": "fantasy"
+   },
+   {
+    "id": "sage_s_tonic",
+    "name": "Sage's Tonic",
+    "ingredients": [
+     "marsh_dust",
+     "arcane_dust",
+     "cinder_dust"
+    ],
+    "effects": [
+     {
+      "effect": "restore_mana",
+      "magnitude": 30.0,
+      "duration": 0.0
+     },
+     {
+      "effect": "fortify_detection",
+      "magnitude": 25.5,
+      "duration": 67.5
+     }
+    ],
+    "value": 90,
+    "generated": "fantasy"
+   },
+   {
+    "id": "emberglow_tincture",
+    "name": "Emberglow Tincture",
+    "ingredients": [
+     "marsh_wing",
+     "aether_bulb"
+    ],
+    "effects": [
+     {
+      "effect": "restore_mana",
+      "magnitude": 27.0,
+      "duration": 0.0
+     },
+     {
+      "effect": "fortify_speed",
+      "magnitude": 7.5,
+      "duration": 42.0
+     }
+    ],
+    "value": 76,
+    "generated": "fantasy"
+   },
+   {
+    "id": "crimson_toxin",
+    "name": "Crimson Toxin",
+    "ingredients": [
+     "raven_berry",
+     "cinder_ichor"
+    ],
+    "effects": [
+     {
+      "effect": "frighten",
+      "magnitude": 6.0,
+      "duration": 55.5
+     }
+    ],
+    "value": 22,
+    "generated": "fantasy"
+   },
+   {
+    "id": "golden_sting",
+    "name": "Golden Sting",
+    "ingredients": [
+     "raven_salt",
+     "raven_berry"
+    ],
+    "effects": [
+     {
+      "effect": "drain_mana",
+      "magnitude": 10.5,
+      "duration": 0.0
+     }
+    ],
+    "value": 16,
+    "generated": "fantasy"
+   },
+   {
+    "id": "midnight_elixir",
+    "name": "Midnight Elixir",
+    "ingredients": [
+     "saint_berry",
+     "stone_wing"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_attack",
+      "magnitude": 10.5,
+      "duration": 52.5
+     }
+    ],
+    "value": 22,
+    "generated": "fantasy"
+   },
+   {
+    "id": "midnight_balm",
+    "name": "Midnight Balm",
+    "ingredients": [
+     "saint_dust",
+     "silver_scale"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_intelligence",
+      "magnitude": 16.5,
+      "duration": 43.5
+     }
+    ],
+    "value": 16,
+    "generated": "fantasy"
+   },
+   {
+    "id": "wolf_s_draught",
+    "name": "Wolf's Draught",
+    "ingredients": [
+     "sun_dust",
+     "bright_ichor",
+     "star_shard"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_strength",
+      "magnitude": 28.5,
+      "duration": 72.0
+     },
+     {
+      "effect": "fortify_constitution",
+      "magnitude": 24.0,
+      "duration": 61.5
+     },
+     {
+      "effect": "poison",
+      "magnitude": 6.0,
+      "duration": 72.0
+     }
+    ],
+    "value": 218,
+    "generated": "fantasy"
+   },
+   {
+    "id": "miller_s_sting",
+    "name": "Miller's Sting",
+    "ingredients": [
+     "wyrm_cap",
+     "ghost_dust"
+    ],
+    "effects": [
+     {
+      "effect": "drain_mana",
+      "magnitude": 9.0,
+      "duration": 0.0
+     }
+    ],
+    "value": 16,
+    "generated": "fantasy"
+   },
+   {
+    "id": "knight_s_tincture",
+    "name": "Knight's Tincture",
+    "ingredients": [
+     "wyrm_root",
+     "raven_salt"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_dexterity",
+      "magnitude": 19.5,
+      "duration": 49.5
+     }
+    ],
+    "value": 18,
+    "generated": "fantasy"
+   },
+   {
+    "id": "pale_philter",
+    "name": "Pale Philter",
+    "ingredients": [
+     "blight_pearl",
+     "marsh_dust",
+     "saint_berry"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_health",
+      "magnitude": 22.5,
+      "duration": 60.0
+     },
+     {
+      "effect": "fortify_detection",
+      "magnitude": 21.0,
+      "duration": 55.5
+     }
+    ],
+    "value": 56,
+    "generated": "fantasy"
+   },
+   {
+    "id": "midnight_tincture",
+    "name": "Midnight Tincture",
+    "ingredients": [
+     "bull_ore",
+     "sun_dust",
+     "hollow_berry"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_strength",
+      "magnitude": 28.5,
+      "duration": 72.0
+     },
+     {
+      "effect": "fortify_constitution",
+      "magnitude": 27.0,
+      "duration": 70.5
+     },
+     {
+      "effect": "knock_prone",
+      "magnitude": 12.0,
+      "duration": 66.0
+     }
+    ],
+    "value": 164,
+    "generated": "fantasy"
+   },
+   {
+    "id": "knight_s_elixir",
+    "name": "Knight's Elixir",
+    "ingredients": [
+     "hollow_salt",
+     "wyrm_root"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_wisdom",
+      "magnitude": 21.0,
+      "duration": 54.0
+     }
+    ],
+    "value": 18,
+    "generated": "fantasy"
+   },
+   {
+    "id": "ashen_tincture",
+    "name": "Ashen Tincture",
+    "ingredients": [
+     "marsh_wing",
+     "pale_cap",
+     "blight_pearl"
+    ],
+    "effects": [
+     {
+      "effect": "restore_mana",
+      "magnitude": 30.0,
+      "duration": 0.0
+     },
+     {
+      "effect": "fortify_detection",
+      "magnitude": 18.0,
+      "duration": 48.0
+     }
+    ],
+    "value": 78,
+    "generated": "fantasy"
+   },
+   {
+    "id": "old_elixir",
+    "name": "Old Elixir",
+    "ingredients": [
+     "saint_dust",
+     "silver_scale",
+     "saint_berry"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_health",
+      "magnitude": 24.0,
+      "duration": 63.0
+     },
+     {
+      "effect": "fortify_intelligence",
+      "magnitude": 16.5,
+      "duration": 43.5
+     }
+    ],
+    "value": 52,
+    "generated": "fantasy"
+   },
+   {
+    "id": "hunter_s_bane",
+    "name": "Hunter's Bane",
+    "ingredients": [
+     "wyrm_cap",
+     "cinder_ichor",
+     "stone_wing"
+    ],
+    "effects": [
+     {
+      "effect": "frighten",
+      "magnitude": 6.0,
+      "duration": 54.0
+     },
+     {
+      "effect": "shock_damage",
+      "magnitude": 6.0,
+      "duration": 0.0
+     }
+    ],
+    "value": 54,
+    "generated": "fantasy"
+   },
+   {
+    "id": "pale_cordial",
+    "name": "Pale Cordial",
+    "ingredients": [
+     "berries",
+     "aether_bulb"
+    ],
+    "effects": [
+     {
+      "effect": "fortify_speed",
+      "magnitude": 7.5,
+      "duration": 42.0
+     }
+    ],
+    "value": 18,
+    "generated": "berries"
+   },
+   {
+    "id": "old_tincture",
+    "name": "Old Tincture",
+    "ingredients": [
+     "berries",
+     "witch_fang"
+    ],
+    "effects": [
+     {
+      "effect": "restore_health",
+      "magnitude": 37.5,
+      "duration": 0.0
+     }
+    ],
+    "value": 24,
+    "generated": "berries"
+   }
+  ],
+  "recipe_generate": {
+   "size": [
+    2,
+    3
+   ],
+   "skill": 3,
+   "level": 5,
+   "magnitude": "magnitude*1.5",
+   "duration": "duration*1.5",
+   "value": "value*2",
+   "name_format": "{first} {word}",
+   "first": [
+    "Saint's",
+    "Hunter's",
+    "Witch's",
+    "Knight's",
+    "Pilgrim's",
+    "Sage's",
+    "Raven's",
+    "Wolf's",
+    "Miller's",
+    "Widow's",
+    "Hermit's",
+    "Golden",
+    "Midnight",
+    "Ashen",
+    "Bitter",
+    "Old",
+    "Silver",
+    "Crimson",
+    "Pale",
+    "Emberglow"
+   ],
+   "potion_words": [
+    "Draught",
+    "Elixir",
+    "Tonic",
+    "Philter",
+    "Tincture",
+    "Cordial",
+    "Balm"
+   ],
+   "poison_words": [
+    "Bane",
+    "Venom",
+    "Toxin",
+    "Blight",
+    "Ruin",
+    "Sting"
+   ]
+  },
+  "generate": {
+   "effects_per": [
+    3,
+    4
+   ],
+   "coverage": 3,
+   "potency": [
+    0.6,
+    1.4
+   ],
+   "exclude": [],
+   "exclude_applies": [
+    "special",
+    "event"
+   ],
+   "level": [
+    1,
+    8
+   ],
+   "rarity": [
+    30,
+    90
+   ],
+   "weight": 0.1,
+   "value": "floor(2 + potency*effects*2)",
+   "first": [
+    "Ash",
+    "Bitter",
+    "Bright",
+    "Dusk",
+    "Ghost",
+    "Gloom",
+    "Hollow",
+    "Iron",
+    "Moon",
+    "Pale",
+    "Raven",
+    "Silver",
+    "Sun",
+    "Thorn",
+    "Wolf",
+    "Wyrm",
+    "Grave",
+    "Marsh",
+    "Star",
+    "Mire",
+    "Saint",
+    "Witch"
+   ],
+   "themes": {
+    "fire_damage": [
+     "Cinder",
+     "Ember",
+     "Flame",
+     "Scorch"
+    ],
+    "frost_damage": [
+     "Frost",
+     "Rime",
+     "Winter",
+     "Snow"
+    ],
+    "shock_damage": [
+     "Storm",
+     "Thunder",
+     "Spark"
+    ],
+    "restore_health": [
+     "Heal",
+     "Mend",
+     "Life",
+     "Balm"
+    ],
+    "poison": [
+     "Venom",
+     "Blight",
+     "Rot",
+     "Adder"
+    ],
+    "restore_mana": [
+     "Mage",
+     "Sage",
+     "Aether"
+    ],
+    "invisibility": [
+     "Shade",
+     "Veil",
+     "Mist"
+    ],
+    "paralyze": [
+     "Still",
+     "Stone"
+    ],
+    "fortify_strength": [
+     "Giant",
+     "Bull",
+     "Ox"
+    ]
+   },
+   "sources": [
+    {
+     "id": "herb",
+     "name": "Herb",
+     "words": [
+      "Leaf",
+      "Root",
+      "Moss",
+      "Cap",
+      "Petal",
+      "Bulb",
+      "Thistle",
+      "Fern",
+      "Berry",
+      "Lichen"
+     ],
+     "biomes": [
+      "grassland",
+      "highlands"
+     ],
+     "weight": 5,
+     "art": "item.fantasy.herb"
+    },
+    {
+     "id": "creature",
+     "name": "Creature part",
+     "words": [
+      "Fang",
+      "Scale",
+      "Gland",
+      "Wing",
+      "Eye",
+      "Claw",
+      "Ichor",
+      "Feather"
+     ],
+     "biomes": [
+      "grassland",
+      "badlands",
+      "dungeon"
+     ],
+     "weight": 3,
+     "art": "item.fantasy.creature_part"
+    },
+    {
+     "id": "mineral",
+     "name": "Mineral",
+     "words": [
+      "Salt",
+      "Dust",
+      "Ore",
+      "Crystal",
+      "Shard",
+      "Pearl"
+     ],
+     "biomes": [
+      "highlands",
+      "badlands",
+      "dungeon"
+     ],
+     "weight": 2,
+     "art": "item.fantasy.mineral"
+    }
+   ]
+  }
+ },
+ "enchanting": {
+  "enabled": true,
+  "skill": "enchanting",
+  "station": "enchanting",
+  "max_per_item": 1,
+  "magic_items": false,
+  "kinds": {
+   "weapon": {
+    "on_hit": [
+     "damage"
+    ],
+    "equipped": [
+     "modifier",
+     "tick"
+    ]
+   },
+   "armor": {
+    "equipped": [
+     "modifier",
+     "tick"
+    ]
+   },
+   "jewelry": {
+    "equipped": [
+     "modifier",
+     "tick"
+    ]
+   },
+   "tool": {
+    "on_hit": [
+     "damage"
+    ],
+    "equipped": [
+     "modifier",
+     "tick"
+    ]
+   }
+  },
+  "magnitude": "max(1, floor((3 + enchanting*2 + item_level/2 + tool_enchant*2)/base_cost))",
+  "effects": {
+   "fortify_health": {
+    "magnitude": "max(1, floor(4 + enchanting*3 + item_level))"
+   },
+   "fortify_speed": {
+    "magnitude": "max(1, floor(3 + enchanting*2))"
+   },
+   "fortify_detection": {
+    "magnitude": "max(1, floor(10 + enchanting*8))"
+   }
+  },
+  "reagent": {
+   "base": "arcane_dust",
+   "count": "1 + floor(magnitude*base_cost/6)"
+  },
+  "value": "value + magnitude*base_cost*12",
+  "name_format": "{item} of {enchantment}",
+  "names": {
+   "fire_damage": "Embers",
+   "frost_damage": "Frost",
+   "shock_damage": "Sparks",
+   "poison": "Venom",
+   "fortify_strength": "the Ox",
+   "fortify_dexterity": "the Cat",
+   "fortify_constitution": "the Bear",
+   "fortify_intelligence": "the Owl",
+   "fortify_wisdom": "the Sage",
+   "fortify_charisma": "the Muse",
+   "fortify_attack": "Might",
+   "fortify_health": "Vigor",
+   "shield": "Warding",
+   "fortify_speed": "Haste",
+   "fortify_detection": "Vigilance",
+   "regenerate": "Renewal"
+  },
+  "known_from_spells": true,
+  "disenchant": {
+   "enabled": true,
+   "yield": "1 + affixes + floor(item_level/4)",
+   "learns": true
+  },
+  "generate": {
+   "type": "suffix",
+   "name_format": "of {rank} {enchantment}",
+   "value": "max(1, floor(scale*(3 + level)/base_cost))",
+   "spread": 0.3,
+   "exclude": [],
+   "ranks": [
+    {
+     "id": "minor",
+     "name": "Minor",
+     "level": 1,
+     "scale": 0.6,
+     "rarity": 90
+    },
+    {
+     "id": "true",
+     "name": "",
+     "level": 6,
+     "scale": 1.0,
+     "rarity": 60
+    },
+    {
+     "id": "greater",
+     "name": "Greater",
+     "level": 12,
+     "scale": 1.6,
+     "rarity": 30
+    }
+   ]
+  }
+ },
+ "stacking": {
+  "enabled": true,
+  "value": "current + added/2",
+  "max_layers": 3,
+  "fuse": {
+   "enabled": true,
+   "station": "enchanting",
+   "loot": false,
+   "value": "value + source_value/2"
+  }
+ }
+}

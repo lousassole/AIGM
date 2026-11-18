@@ -1,0 +1,312 @@
+{
+  "actions": [
+    "close_screen",
+    "enchant_apply",
+    "enchant_disenchant",
+    "enchant_effect",
+    "enchant_fuse",
+    "enchant_infuse",
+    "enchant_item",
+    "enchant_mark",
+    "enchant_potion"
+  ],
+  "assets": [],
+  "bindings": [
+    "enchant.items",
+    "enchant.known",
+    "enchant.message",
+    "enchant.potions",
+    "enchant.preview"
+  ],
+  "format": 1,
+  "initial_focus": "enchanting/column/row/items",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "enchanting/column/title",
+            "props": {
+              "text_key": "ui.enchanting.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "bind": {
+                  "items": "enchant.items"
+                },
+                "layout": {
+                  "min_size": [
+                    300,
+                    190
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "enchant_item"
+                  }
+                },
+                "path": "enchanting/column/row/items",
+                "type": "item_list"
+              },
+              {
+                "bind": {
+                  "items": "enchant.known"
+                },
+                "layout": {
+                  "min_size": [
+                    190,
+                    190
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "enchant_effect"
+                  }
+                },
+                "path": "enchanting/column/row/known",
+                "type": "item_list"
+              },
+              {
+                "bind": {
+                  "items": "enchant.potions"
+                },
+                "layout": {
+                  "min_size": [
+                    220,
+                    190
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "enchant_potion"
+                  }
+                },
+                "path": "enchanting/column/row/potions",
+                "type": "item_list"
+              }
+            ],
+            "path": "enchanting/column/row",
+            "props": {
+              "separation": 10
+            },
+            "type": "hbox"
+          },
+          {
+            "bind": {
+              "preview": "enchant.preview"
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            },
+            "path": "enchanting/column/preview",
+            "props": {
+              "text_key": "ui.enchanting.preview",
+              "wrap": true
+            },
+            "style": {
+              "color": "#e8e6df",
+              "font_size": 18
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "message": "enchant.message"
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            },
+            "path": "enchanting/column/message",
+            "props": {
+              "text_key": "ui.enchanting.message",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "enchant_apply"
+                  }
+                },
+                "path": "enchanting/column/buttons/enchant",
+                "props": {
+                  "text_key": "ui.enchanting.enchant"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "enchant_infuse"
+                  }
+                },
+                "path": "enchanting/column/buttons/infuse",
+                "props": {
+                  "text_key": "ui.enchanting.infuse"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "enchant_disenchant"
+                  }
+                },
+                "path": "enchanting/column/buttons/disenchant",
+                "props": {
+                  "text_key": "ui.enchanting.disenchant"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "enchant_mark"
+                  }
+                },
+                "path": "enchanting/column/buttons/mark",
+                "props": {
+                  "text_key": "ui.enchanting.mark"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "enchant_fuse"
+                  }
+                },
+                "path": "enchanting/column/buttons/fuse",
+                "props": {
+                  "text_key": "ui.enchanting.fuse"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "enchanting/column/buttons/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "enchanting/column/buttons",
+            "props": {
+              "separation": 10
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "enchanting/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "enchanting",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "enchanting",
+  "source_hash": "df45a7c9a2a92862d1b9a15abc395341982ec92c7cf857e998b87b6f9fe13030",
+  "text_keys": [
+    "ui.close",
+    "ui.enchanting.disenchant",
+    "ui.enchanting.enchant",
+    "ui.enchanting.fuse",
+    "ui.enchanting.infuse",
+    "ui.enchanting.mark",
+    "ui.enchanting.message",
+    "ui.enchanting.preview",
+    "ui.enchanting.title"
+  ],
+  "theme_id": "default"
+}

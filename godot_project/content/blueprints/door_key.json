@@ -1,0 +1,11 @@
+{
+  "blueprint_id": "door_key",
+  "blueprint_kind": "prefab",
+  "version": 1,
+  "dimension": "2d",
+  "parameters": {},
+  "components": [],
+  "children": [],
+  "references": [],
+  "metadata": {"runtime_scene": "res://scenes/pickup.tscn", "role": "key", "item": {"id": "key", "kind": "key", "name": "Iron key"}}
+}

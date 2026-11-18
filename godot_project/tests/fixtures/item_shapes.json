@@ -1,0 +1,2677 @@
+{
+ "format": 1,
+ "shapes": [
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.dagger",
+   "cell_px": 8,
+   "width": 2,
+   "height": 7,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.longsword",
+   "cell_px": 8,
+   "width": 3,
+   "height": 13,
+   "rows": [
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    "###",
+    "###",
+    ".#.",
+    ".#."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.war_axe",
+   "cell_px": 8,
+   "width": 5,
+   "height": 12,
+   "rows": [
+    "####.",
+    "#####",
+    "#####",
+    "#####",
+    "####.",
+    "####.",
+    "..##.",
+    "..##.",
+    "..##.",
+    "..##.",
+    "..##.",
+    "..##."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mace",
+   "cell_px": 8,
+   "width": 4,
+   "height": 11,
+   "rows": [
+    "####",
+    "####",
+    "####",
+    "####",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.greatsword",
+   "cell_px": 8,
+   "width": 4,
+   "height": 17,
+   "rows": [
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    "####",
+    "####",
+    ".##.",
+    ".##.",
+    ".##."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.shortbow",
+   "cell_px": 8,
+   "width": 2,
+   "height": 12,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.round_shield",
+   "cell_px": 8,
+   "width": 8,
+   "height": 8,
+   "rows": [
+    ".######.",
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.leather_cap",
+   "cell_px": 8,
+   "width": 5,
+   "height": 4,
+   "rows": [
+    ".###.",
+    "#####",
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.iron_helm",
+   "cell_px": 8,
+   "width": 5,
+   "height": 5,
+   "rows": [
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.leather_armor",
+   "cell_px": 8,
+   "width": 8,
+   "height": 10,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.chain_mail",
+   "cell_px": 8,
+   "width": 8,
+   "height": 11,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.plate_armor",
+   "cell_px": 8,
+   "width": 9,
+   "height": 12,
+   "rows": [
+    "#########",
+    "#########",
+    "#########",
+    "#########",
+    "#########",
+    "#########",
+    ".#######.",
+    ".#######.",
+    ".#######.",
+    ".#######.",
+    ".#######.",
+    ".#######."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.loincloth",
+   "cell_px": 8,
+   "width": 4,
+   "height": 4,
+   "rows": [
+    "####",
+    "####",
+    ".###",
+    ".##."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.linen_shirt",
+   "cell_px": 8,
+   "width": 8,
+   "height": 9,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    "..####..",
+    "..####..",
+    "..####..",
+    "..####.."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.trousers",
+   "cell_px": 8,
+   "width": 5,
+   "height": 10,
+   "rows": [
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.glove",
+   "cell_px": 8,
+   "width": 4,
+   "height": 4,
+   "rows": [
+    "###.",
+    "####",
+    "####",
+    "###."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.boot",
+   "cell_px": 8,
+   "width": 4,
+   "height": 5,
+   "rows": [
+    "###.",
+    "###.",
+    "###.",
+    "####",
+    "####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.gambeson",
+   "cell_px": 8,
+   "width": 8,
+   "height": 10,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.vambrace",
+   "cell_px": 8,
+   "width": 3,
+   "height": 5,
+   "rows": [
+    "###",
+    "###",
+    "###",
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.gauntlet",
+   "cell_px": 8,
+   "width": 4,
+   "height": 4,
+   "rows": [
+    "###.",
+    "####",
+    "####",
+    "###."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.pauldron",
+   "cell_px": 8,
+   "width": 5,
+   "height": 4,
+   "rows": [
+    "#####",
+    "#####",
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.greave",
+   "cell_px": 8,
+   "width": 3,
+   "height": 6,
+   "rows": [
+    "###",
+    "###",
+    "###",
+    "###",
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.sabaton",
+   "cell_px": 8,
+   "width": 4,
+   "height": 5,
+   "rows": [
+    "###.",
+    "###.",
+    "###.",
+    "####",
+    "####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.cloak",
+   "cell_px": 8,
+   "width": 7,
+   "height": 11,
+   "rows": [
+    ".#####.",
+    ".#####.",
+    ".#####.",
+    ".#####.",
+    ".#####.",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.ring",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.amulet",
+   "cell_px": 8,
+   "width": 3,
+   "height": 5,
+   "rows": [
+    "#.#",
+    "###",
+    "###",
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.healing_potion",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.identify_scroll",
+   "cell_px": 8,
+   "width": 2,
+   "height": 4,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mending_scroll",
+   "cell_px": 8,
+   "width": 2,
+   "height": 4,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.repair_kit",
+   "cell_px": 8,
+   "width": 4,
+   "height": 3,
+   "rows": [
+    ".##.",
+    "####",
+    "####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.satchel",
+   "cell_px": 8,
+   "width": 6,
+   "height": 5,
+   "rows": [
+    ".####.",
+    "######",
+    "######",
+    "######",
+    "######"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.potion",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.arcane_dust",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.hatchet",
+   "cell_px": 8,
+   "width": 2,
+   "height": 6,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.pickaxe",
+   "cell_px": 8,
+   "width": 2,
+   "height": 7,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.skinning_knife",
+   "cell_px": 8,
+   "width": 2,
+   "height": 5,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.sickle",
+   "cell_px": 8,
+   "width": 2,
+   "height": 4,
+   "rows": [
+    "##",
+    "##",
+    ".#",
+    ".#"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.shovel",
+   "cell_px": 8,
+   "width": 2,
+   "height": 8,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.smiths_hammer",
+   "cell_px": 8,
+   "width": 2,
+   "height": 5,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.mortar_and_pestle",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    ".##",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.enchanters_stylus",
+   "cell_px": 8,
+   "width": 1,
+   "height": 4,
+   "rows": [
+    "#",
+    "#",
+    "#",
+    "#"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.lockpicks",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.tinderbox",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.bedroll",
+   "cell_px": 8,
+   "width": 5,
+   "height": 2,
+   "rows": [
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.rope",
+   "cell_px": 8,
+   "width": 3,
+   "height": 3,
+   "rows": [
+    "###",
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.whetstone",
+   "cell_px": 8,
+   "width": 3,
+   "height": 1,
+   "rows": [
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.log",
+   "cell_px": 8,
+   "width": 5,
+   "height": 2,
+   "rows": [
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.branch",
+   "cell_px": 8,
+   "width": 4,
+   "height": 1,
+   "rows": [
+    "####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.plank",
+   "cell_px": 8,
+   "width": 6,
+   "height": 1,
+   "rows": [
+    "######"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.stone",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.iron_ore",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.nails",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.saw",
+   "cell_px": 8,
+   "width": 6,
+   "height": 2,
+   "rows": [
+    "######",
+    "######"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.torch",
+   "cell_px": 8,
+   "width": 2,
+   "height": 4,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.raw_meat",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.cooked_meat",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.raw_fish",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.cooked_fish",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.jerky",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.berries",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.dirty_water",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.clean_water",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.herbal_tea",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.waterskin",
+   "cell_px": 8,
+   "width": 3,
+   "height": 4,
+   "rows": [
+    "###",
+    "###",
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.fantasy.fishing_rod",
+   "cell_px": 8,
+   "width": 2,
+   "height": 6,
+   "rows": [
+    ".#",
+    ".#",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.street.pistol",
+   "cell_px": 8,
+   "width": 6,
+   "height": 4,
+   "rows": [
+    "######",
+    "######",
+    "...###",
+    "...###"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.street.smg",
+   "cell_px": 8,
+   "width": 9,
+   "height": 5,
+   "rows": [
+    "#######..",
+    "#########",
+    "..####...",
+    "..####...",
+    "..##....."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.street.mono_blade",
+   "cell_px": 8,
+   "width": 2,
+   "height": 10,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.street.armor_jacket",
+   "cell_px": 8,
+   "width": 8,
+   "height": 9,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.street.tactical_vest",
+   "cell_px": 8,
+   "width": 8,
+   "height": 10,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.street.helmet",
+   "cell_px": 8,
+   "width": 5,
+   "height": 5,
+   "rows": [
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.street.neural_chip",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.street.stim_pack",
+   "cell_px": 8,
+   "width": 2,
+   "height": 4,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    ".#"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.street.scanner_chip",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.street.tool_kit",
+   "cell_px": 8,
+   "width": 4,
+   "height": 3,
+   "rows": [
+    ".##.",
+    "####",
+    "####"
+   ]
+  },
+  {
+   "inventory": "grid_inventory",
+   "art": "item.street.duffel_bag",
+   "cell_px": 8,
+   "width": 8,
+   "height": 5,
+   "rows": [
+    "..####..",
+    "########",
+    "########",
+    "########",
+    "########"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.dagger",
+   "cell_px": 8,
+   "width": 2,
+   "height": 7,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.longsword",
+   "cell_px": 8,
+   "width": 3,
+   "height": 13,
+   "rows": [
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    ".#.",
+    "###",
+    "###",
+    ".#.",
+    ".#."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.war_axe",
+   "cell_px": 8,
+   "width": 5,
+   "height": 12,
+   "rows": [
+    "####.",
+    "#####",
+    "#####",
+    "#####",
+    "####.",
+    "####.",
+    "..##.",
+    "..##.",
+    "..##.",
+    "..##.",
+    "..##.",
+    "..##."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mace",
+   "cell_px": 8,
+   "width": 4,
+   "height": 11,
+   "rows": [
+    "####",
+    "####",
+    "####",
+    "####",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.greatsword",
+   "cell_px": 8,
+   "width": 4,
+   "height": 17,
+   "rows": [
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    ".##.",
+    "####",
+    "####",
+    ".##.",
+    ".##.",
+    ".##."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.shortbow",
+   "cell_px": 8,
+   "width": 2,
+   "height": 12,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.round_shield",
+   "cell_px": 8,
+   "width": 8,
+   "height": 8,
+   "rows": [
+    ".######.",
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.leather_cap",
+   "cell_px": 8,
+   "width": 5,
+   "height": 4,
+   "rows": [
+    ".###.",
+    "#####",
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.iron_helm",
+   "cell_px": 8,
+   "width": 5,
+   "height": 5,
+   "rows": [
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.leather_armor",
+   "cell_px": 8,
+   "width": 8,
+   "height": 10,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.chain_mail",
+   "cell_px": 8,
+   "width": 8,
+   "height": 11,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.plate_armor",
+   "cell_px": 8,
+   "width": 9,
+   "height": 12,
+   "rows": [
+    "#########",
+    "#########",
+    "#########",
+    "#########",
+    "#########",
+    "#########",
+    ".#######.",
+    ".#######.",
+    ".#######.",
+    ".#######.",
+    ".#######.",
+    ".#######."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.loincloth",
+   "cell_px": 8,
+   "width": 4,
+   "height": 4,
+   "rows": [
+    "####",
+    "####",
+    ".###",
+    ".##."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.linen_shirt",
+   "cell_px": 8,
+   "width": 8,
+   "height": 9,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    "..####..",
+    "..####..",
+    "..####..",
+    "..####.."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.trousers",
+   "cell_px": 8,
+   "width": 5,
+   "height": 10,
+   "rows": [
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.glove",
+   "cell_px": 8,
+   "width": 4,
+   "height": 4,
+   "rows": [
+    "###.",
+    "####",
+    "####",
+    "###."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.boot",
+   "cell_px": 8,
+   "width": 4,
+   "height": 5,
+   "rows": [
+    "###.",
+    "###.",
+    "###.",
+    "####",
+    "####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.gambeson",
+   "cell_px": 8,
+   "width": 8,
+   "height": 10,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.vambrace",
+   "cell_px": 8,
+   "width": 3,
+   "height": 5,
+   "rows": [
+    "###",
+    "###",
+    "###",
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.gauntlet",
+   "cell_px": 8,
+   "width": 4,
+   "height": 4,
+   "rows": [
+    "###.",
+    "####",
+    "####",
+    "###."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.pauldron",
+   "cell_px": 8,
+   "width": 5,
+   "height": 4,
+   "rows": [
+    "#####",
+    "#####",
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.greave",
+   "cell_px": 8,
+   "width": 3,
+   "height": 6,
+   "rows": [
+    "###",
+    "###",
+    "###",
+    "###",
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.sabaton",
+   "cell_px": 8,
+   "width": 4,
+   "height": 5,
+   "rows": [
+    "###.",
+    "###.",
+    "###.",
+    "####",
+    "####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.cloak",
+   "cell_px": 8,
+   "width": 7,
+   "height": 11,
+   "rows": [
+    ".#####.",
+    ".#####.",
+    ".#####.",
+    ".#####.",
+    ".#####.",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######",
+    "#######"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.ring",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.amulet",
+   "cell_px": 8,
+   "width": 3,
+   "height": 5,
+   "rows": [
+    "#.#",
+    "###",
+    "###",
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.healing_potion",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.identify_scroll",
+   "cell_px": 8,
+   "width": 2,
+   "height": 4,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mending_scroll",
+   "cell_px": 8,
+   "width": 2,
+   "height": 4,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.repair_kit",
+   "cell_px": 8,
+   "width": 4,
+   "height": 3,
+   "rows": [
+    ".##.",
+    "####",
+    "####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.satchel",
+   "cell_px": 8,
+   "width": 6,
+   "height": 5,
+   "rows": [
+    ".####.",
+    "######",
+    "######",
+    "######",
+    "######"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.potion",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.arcane_dust",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.creature_part",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.herb",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mineral",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.hatchet",
+   "cell_px": 8,
+   "width": 2,
+   "height": 6,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.pickaxe",
+   "cell_px": 8,
+   "width": 2,
+   "height": 7,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.skinning_knife",
+   "cell_px": 8,
+   "width": 2,
+   "height": 5,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.sickle",
+   "cell_px": 8,
+   "width": 2,
+   "height": 4,
+   "rows": [
+    "##",
+    "##",
+    ".#",
+    ".#"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.shovel",
+   "cell_px": 8,
+   "width": 2,
+   "height": 8,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.smiths_hammer",
+   "cell_px": 8,
+   "width": 2,
+   "height": 5,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.mortar_and_pestle",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    ".##",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.enchanters_stylus",
+   "cell_px": 8,
+   "width": 1,
+   "height": 4,
+   "rows": [
+    "#",
+    "#",
+    "#",
+    "#"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.lockpicks",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.tinderbox",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.bedroll",
+   "cell_px": 8,
+   "width": 5,
+   "height": 2,
+   "rows": [
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.rope",
+   "cell_px": 8,
+   "width": 3,
+   "height": 3,
+   "rows": [
+    "###",
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.whetstone",
+   "cell_px": 8,
+   "width": 3,
+   "height": 1,
+   "rows": [
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.log",
+   "cell_px": 8,
+   "width": 5,
+   "height": 2,
+   "rows": [
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.branch",
+   "cell_px": 8,
+   "width": 4,
+   "height": 1,
+   "rows": [
+    "####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.plank",
+   "cell_px": 8,
+   "width": 6,
+   "height": 1,
+   "rows": [
+    "######"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.stone",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.iron_ore",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.nails",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.saw",
+   "cell_px": 8,
+   "width": 6,
+   "height": 2,
+   "rows": [
+    "######",
+    "######"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.torch",
+   "cell_px": 8,
+   "width": 2,
+   "height": 4,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.raw_meat",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.cooked_meat",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.raw_fish",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.cooked_fish",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.jerky",
+   "cell_px": 8,
+   "width": 3,
+   "height": 2,
+   "rows": [
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.berries",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.dirty_water",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.clean_water",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.herbal_tea",
+   "cell_px": 8,
+   "width": 2,
+   "height": 3,
+   "rows": [
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.waterskin",
+   "cell_px": 8,
+   "width": 3,
+   "height": 4,
+   "rows": [
+    "###",
+    "###",
+    "###",
+    "###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.fantasy.fishing_rod",
+   "cell_px": 8,
+   "width": 2,
+   "height": 6,
+   "rows": [
+    ".#",
+    ".#",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.street.pistol",
+   "cell_px": 8,
+   "width": 6,
+   "height": 4,
+   "rows": [
+    "######",
+    "######",
+    "...###",
+    "...###"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.street.smg",
+   "cell_px": 8,
+   "width": 9,
+   "height": 5,
+   "rows": [
+    "#######..",
+    "#########",
+    "..####...",
+    "..####...",
+    "..##....."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.street.mono_blade",
+   "cell_px": 8,
+   "width": 2,
+   "height": 10,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.street.armor_jacket",
+   "cell_px": 8,
+   "width": 8,
+   "height": 9,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.street.tactical_vest",
+   "cell_px": 8,
+   "width": 8,
+   "height": 10,
+   "rows": [
+    "########",
+    "########",
+    "########",
+    "########",
+    "########",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######.",
+    ".######."
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.street.helmet",
+   "cell_px": 8,
+   "width": 5,
+   "height": 5,
+   "rows": [
+    "#####",
+    "#####",
+    "#####",
+    "#####",
+    "#####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.street.neural_chip",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.street.stim_pack",
+   "cell_px": 8,
+   "width": 2,
+   "height": 4,
+   "rows": [
+    "##",
+    "##",
+    "##",
+    ".#"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.street.scanner_chip",
+   "cell_px": 8,
+   "width": 2,
+   "height": 2,
+   "rows": [
+    "##",
+    "##"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.street.tool_kit",
+   "cell_px": 8,
+   "width": 4,
+   "height": 3,
+   "rows": [
+    ".##.",
+    "####",
+    "####"
+   ]
+  },
+  {
+   "inventory": "street_inventory",
+   "art": "item.street.duffel_bag",
+   "cell_px": 8,
+   "width": 8,
+   "height": 5,
+   "rows": [
+    "..####..",
+    "########",
+    "########",
+    "########",
+    "########"
+   ]
+  }
+ ]
+}

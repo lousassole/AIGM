@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-17T02:16:41+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.street.neural_chip",
+  "bytes": 270,
+  "file": "assets/ui/item.street.neural_chip.png",
+  "format": "png",
+  "height": 16,
+  "history": [
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-17T02:16:41+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "2ae8cccccccce82a",
+    "mirror": "abc8cccccccce8aa",
+    "probes": [
+      "2be8cccccccce82a",
+      "6aea8e8e8eceb26a"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-17T02:16:41+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "3cbdfda4665e873e8f69d2383d245a636c2fb5b5e668adb44e8c6332a13fd625",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "street"
+  ],
+  "width": 16
+}

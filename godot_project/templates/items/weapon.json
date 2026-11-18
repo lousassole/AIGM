@@ -1,0 +1,34 @@
+{
+  "template_id": "weapon",
+  "category": "items",
+  "extends": "item",
+  "version": 1,
+  "description": "Weapon with configurable combat properties.",
+  "fields": {
+    "damage": {
+      "type": "number",
+      "default": 1
+    },
+    "damage_type": {
+      "type": "string",
+      "default": "physical"
+    },
+    "attack_speed": {
+      "type": "number",
+      "default": 1.0
+    },
+    "range": {
+      "type": "number",
+      "default": 1
+    },
+    "durability": {
+      "type": "number",
+      "default": 100
+    },
+    "special_effects": {
+      "type": "array",
+      "items": "string",
+      "default": []
+    }
+  }
+}

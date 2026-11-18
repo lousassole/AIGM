@@ -1,0 +1,147 @@
+{
+  "kind": "screen",
+  "id": "rest",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "Resting: health and the magic resource, the time, and how long to rest (docs/PROGRESSION.md).",
+  "initial_focus": "rest/column/buttons/rest_long",
+  "root": {
+    "id": "rest",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.rest.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "status",
+            "type": "label",
+            "props": {
+              "text_key": "ui.rest.status",
+              "wrap": true
+            },
+            "bind": {
+              "status": "rest.status"
+            },
+            "layout": {
+              "min_size": [
+                360,
+                60
+              ]
+            }
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.rest.message",
+              "wrap": true
+            },
+            "bind": {
+              "message": "rest.message"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "layout": {
+              "min_size": [
+                360,
+                0
+              ]
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "rest_hour",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.rest.1"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "rest_hour"
+                  }
+                }
+              },
+              {
+                "id": "rest_short",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.rest.4"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "rest_short"
+                  }
+                }
+              },
+              {
+                "id": "rest_long",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.rest.8"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "rest_long"
+                  }
+                }
+              },
+              {
+                "id": "rest_full",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.rest.full"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "rest_full"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

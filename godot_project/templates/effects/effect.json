@@ -1,0 +1,33 @@
+{
+  "template_id": "effect",
+  "category": "effects",
+  "extends": "base_entity",
+  "version": 1,
+  "description": "Status effect, spell effect, buff, debuff, or visual effect definition.",
+  "fields": {
+    "effect_kind": {
+      "type": "string",
+      "default": "status"
+    },
+    "duration": {
+      "type": "number",
+      "default": 0
+    },
+    "magnitude": {
+      "type": "number",
+      "default": 0
+    },
+    "stacking": {
+      "type": "boolean",
+      "default": false
+    },
+    "modifiers": {
+      "type": "object",
+      "default": {}
+    },
+    "visual_asset": {
+      "type": "asset",
+      "default": ""
+    }
+  }
+}

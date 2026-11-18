@@ -1,0 +1,20 @@
+{
+  "component_type": "dialogue",
+  "version": 1,
+  "description": "Dialogue graph or conversation resource binding.",
+  "fields": {
+    "dialogue_resource_id": {
+      "type": "string",
+      "required": true
+    },
+    "start_node": {
+      "type": "string",
+      "default": "start"
+    },
+    "repeatable": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "allow_extra_fields": false
+}

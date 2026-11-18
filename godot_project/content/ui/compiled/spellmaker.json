@@ -1,0 +1,320 @@
+{
+  "actions": [
+    "close_screen",
+    "maker_add",
+    "maker_choose",
+    "maker_delivery",
+    "maker_make",
+    "maker_name",
+    "maker_params",
+    "maker_part",
+    "maker_remove",
+    "maker_shape"
+  ],
+  "assets": [],
+  "bindings": [
+    "maker.known",
+    "maker.parts",
+    "maker.summary",
+    "spells.message"
+  ],
+  "format": 1,
+  "initial_focus": "spellmaker/column/row/known",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "spellmaker/column/title",
+            "props": {
+              "text_key": "ui.spellmaker.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "bind": {
+                  "items": "maker.known"
+                },
+                "layout": {
+                  "min_size": [
+                    200,
+                    150
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "maker_choose"
+                  }
+                },
+                "path": "spellmaker/column/row/known",
+                "type": "item_list"
+              },
+              {
+                "bind": {
+                  "items": "maker.parts"
+                },
+                "layout": {
+                  "min_size": [
+                    460,
+                    150
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "maker_part"
+                  }
+                },
+                "path": "spellmaker/column/row/parts",
+                "type": "item_list"
+              }
+            ],
+            "path": "spellmaker/column/row",
+            "props": {
+              "separation": 12
+            },
+            "type": "hbox"
+          },
+          {
+            "on": {
+              "submitted": {
+                "action": "maker_params"
+              }
+            },
+            "path": "spellmaker/column/params",
+            "props": {
+              "max_length": 120,
+              "placeholder_key": "ui.spellmaker.params"
+            },
+            "type": "text_input"
+          },
+          {
+            "on": {
+              "submitted": {
+                "action": "maker_name"
+              }
+            },
+            "path": "spellmaker/column/name",
+            "props": {
+              "max_length": 40,
+              "placeholder_key": "ui.spellmaker.name"
+            },
+            "type": "text_input"
+          },
+          {
+            "bind": {
+              "summary": "maker.summary"
+            },
+            "layout": {
+              "min_size": [
+                672,
+                60
+              ]
+            },
+            "path": "spellmaker/column/summary",
+            "props": {
+              "text_key": "ui.spellmaker.summary",
+              "wrap": true
+            },
+            "style": {
+              "color": "#e8e6df",
+              "font_size": 18
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "message": "spells.message"
+            },
+            "layout": {
+              "min_size": [
+                672,
+                0
+              ]
+            },
+            "path": "spellmaker/column/message",
+            "props": {
+              "text_key": "ui.spellmaker.message",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "maker_add"
+                  }
+                },
+                "path": "spellmaker/column/buttons/add",
+                "props": {
+                  "text_key": "ui.spellmaker.add"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "maker_remove"
+                  }
+                },
+                "path": "spellmaker/column/buttons/remove",
+                "props": {
+                  "text_key": "ui.spellmaker.remove"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "maker_delivery"
+                  }
+                },
+                "path": "spellmaker/column/buttons/delivery",
+                "props": {
+                  "text_key": "ui.spellmaker.delivery"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "maker_shape"
+                  }
+                },
+                "path": "spellmaker/column/buttons/shape",
+                "props": {
+                  "text_key": "ui.spellmaker.shape"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "maker_make"
+                  }
+                },
+                "path": "spellmaker/column/buttons/make",
+                "props": {
+                  "text_key": "ui.spellmaker.make"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "spellmaker/column/buttons/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "spellmaker/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "spellmaker/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "spellmaker",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "spellmaker",
+  "source_hash": "fc4de58ef0bceb4db99325becd9e552bb21bfb1be326064a858e97a3e542071d",
+  "text_keys": [
+    "ui.close",
+    "ui.spellmaker.add",
+    "ui.spellmaker.delivery",
+    "ui.spellmaker.make",
+    "ui.spellmaker.message",
+    "ui.spellmaker.remove",
+    "ui.spellmaker.shape",
+    "ui.spellmaker.summary",
+    "ui.spellmaker.title"
+  ],
+  "theme_id": "default"
+}

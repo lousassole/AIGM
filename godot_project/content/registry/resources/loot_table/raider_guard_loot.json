@@ -1,0 +1,12 @@
+{
+  "resource_id": "raider_guard_loot",
+  "resource_type": "loot_table",
+  "source_kind": "json",
+  "path": "res://content/loot_tables/raider_guard_loot.json",
+  "version": 1,
+  "description": "Seeded weighted drops for the raider camp guard encounter",
+  "metadata": {"selection_mode": "weighted", "seed_policy": "instance_seed"},
+  "tags": ["loot", "raider", "vertical_slice"],
+  "references": [],
+  "schema_version": 1
+}

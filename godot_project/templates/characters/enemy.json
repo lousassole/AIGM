@@ -1,0 +1,25 @@
+{
+  "template_id": "enemy",
+  "category": "characters",
+  "extends": "character",
+  "version": 1,
+  "description": "Hostile creature or opponent.",
+  "fields": {
+    "threat_rating": {
+      "type": "number",
+      "default": 1
+    },
+    "ai_profile": {
+      "type": "string",
+      "default": "basic_hostile"
+    },
+    "loot_table_id": {
+      "type": "string",
+      "default": ""
+    },
+    "resistances": {
+      "type": "object",
+      "default": {}
+    }
+  }
+}

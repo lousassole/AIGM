@@ -1,0 +1,236 @@
+{
+  "kind": "screen",
+  "id": "inventory",
+  "version": 2,
+  "theme": "default",
+  "layer": 64,
+  "modal": true,
+  "description": "The player's gear: worn items, the pack grid and a worn bag's grid with items drawn from their art, the selected item's properties, and what to do with it.",
+  "initial_focus": "inventory/column/row/grids/pack",
+  "root": {
+    "id": "inventory",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.inventory.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "weight",
+            "type": "label",
+            "props": {
+              "text_key": "ui.inventory.weight"
+            },
+            "bind": {
+              "weight": "gear.weight"
+            },
+            "style": {
+              "variant": "muted"
+            }
+          },
+          {
+            "id": "row",
+            "type": "hbox",
+            "props": {
+              "separation": 12
+            },
+            "children": [
+              {
+                "id": "worn",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    150,
+                    200
+                  ]
+                },
+                "bind": {
+                  "items": "gear.worn"
+                },
+                "on": {
+                  "selected": {
+                    "action": "gear_select"
+                  }
+                }
+              },
+              {
+                "id": "grids",
+                "type": "vbox",
+                "props": {
+                  "separation": 6
+                },
+                "children": [
+                  {
+                    "id": "pack",
+                    "type": "item_grid",
+                    "props": {
+                      "cell_size": 8
+                    },
+                    "bind": {
+                      "grid": "gear.pack"
+                    },
+                    "on": {
+                      "selected": {
+                        "action": "gear_select"
+                      },
+                      "moved": {
+                        "action": "gear_move"
+                      }
+                    }
+                  },
+                  {
+                    "id": "bag",
+                    "type": "item_grid",
+                    "props": {
+                      "cell_size": 8
+                    },
+                    "bind": {
+                      "grid": "gear.bag"
+                    },
+                    "on": {
+                      "selected": {
+                        "action": "gear_select"
+                      },
+                      "moved": {
+                        "action": "gear_move"
+                      }
+                    },
+                    "visible_when": {
+                      "path": "gear.has_bag",
+                      "op": "truthy"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "detail",
+                "type": "label",
+                "props": {
+                  "text_key": "ui.inventory.detail",
+                  "wrap": true
+                },
+                "bind": {
+                  "detail": "gear.detail"
+                },
+                "layout": {
+                  "min_size": [
+                    220,
+                    200
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.inventory.message",
+              "wrap": true
+            },
+            "bind": {
+              "message": "gear.message"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "layout": {
+              "min_size": [
+                700,
+                0
+              ]
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "equip",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.inventory.equip"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "gear_equip"
+                  }
+                }
+              },
+              {
+                "id": "identify",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.inventory.identify"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "gear_identify"
+                  }
+                }
+              },
+              {
+                "id": "repair",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.inventory.repair"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "gear_repair"
+                  }
+                }
+              },
+              {
+                "id": "use",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.inventory.use"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "gear_use"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

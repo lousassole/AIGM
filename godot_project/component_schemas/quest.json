@@ -1,0 +1,12 @@
+{
+  "component_type": "quest",
+  "version": 1,
+  "description": "Event-driven quest objectives.",
+  "fields": {
+    "objectives": {
+      "type": "array",
+      "default": []
+    }
+  },
+  "allow_extra_fields": false
+}

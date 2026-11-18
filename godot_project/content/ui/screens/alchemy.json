@@ -1,0 +1,219 @@
+{
+  "kind": "screen",
+  "id": "alchemy",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "Alchemy: pick ingredients, see what the player knows they share, brew; eat an ingredient to learn it; coat a weapon with a poison (docs/CRAFTING.md).",
+  "initial_focus": "alchemy/column/row/stock",
+  "root": {
+    "id": "alchemy",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.alchemy.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "row",
+            "type": "hbox",
+            "props": {
+              "separation": 10
+            },
+            "children": [
+              {
+                "id": "stock",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    330,
+                    190
+                  ]
+                },
+                "bind": {
+                  "items": "alchemy.stock"
+                },
+                "on": {
+                  "selected": {
+                    "action": "alchemy_pick"
+                  }
+                }
+              },
+              {
+                "id": "chosen",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    230,
+                    190
+                  ]
+                },
+                "bind": {
+                  "items": "alchemy.chosen"
+                },
+                "on": {
+                  "selected": {
+                    "action": "alchemy_drop"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "preview",
+            "type": "label",
+            "props": {
+              "text_key": "ui.alchemy.preview",
+              "wrap": true
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            },
+            "bind": {
+              "preview": "alchemy.preview"
+            }
+          },
+          {
+            "id": "poisons_row",
+            "type": "hbox",
+            "props": {
+              "separation": 10
+            },
+            "children": [
+              {
+                "id": "poisons",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    330,
+                    80
+                  ]
+                },
+                "bind": {
+                  "items": "alchemy.poisons"
+                },
+                "on": {
+                  "selected": {
+                    "action": "alchemy_poison"
+                  }
+                }
+              },
+              {
+                "id": "coat",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.alchemy.coat"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "alchemy_coat"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.alchemy.message",
+              "wrap": true
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            },
+            "bind": {
+              "message": "alchemy.message"
+            },
+            "style": {
+              "variant": "muted"
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 10
+            },
+            "children": [
+              {
+                "id": "brew",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.alchemy.brew"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "alchemy_brew"
+                  }
+                }
+              },
+              {
+                "id": "eat",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.alchemy.eat"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "alchemy_eat"
+                  }
+                }
+              },
+              {
+                "id": "clear",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.alchemy.clear"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "alchemy_clear"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

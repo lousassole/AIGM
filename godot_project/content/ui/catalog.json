@@ -1,0 +1,894 @@
+{
+  "format": 1,
+  "providers": {
+    "player.health.current": {
+      "type": "number",
+      "source": "game",
+      "description": "Player current health."
+    },
+    "player.health.max": {
+      "type": "number",
+      "source": "game",
+      "description": "Player maximum health."
+    },
+    "quest.title": {
+      "type": "string",
+      "source": "game",
+      "description": "Active quest title."
+    },
+    "quest.progress": {
+      "type": "string",
+      "source": "game",
+      "description": "Active quest progress text."
+    },
+    "director.announcement": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Latest World Director announcement."
+    },
+    "director.announcement.visible": {
+      "type": "bool",
+      "source": "builtin",
+      "description": "True while an announcement is fresh."
+    },
+    "profiles.list": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Character profiles as {id, text} items."
+    },
+    "checkpoints.list": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Checkpoints of the active profile as {id, text} items."
+    },
+    "lore.book.title": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Title of the open book."
+    },
+    "lore.book.page": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Text of the current page."
+    },
+    "lore.book.page_number": {
+      "type": "number",
+      "source": "builtin",
+      "description": "Current page, starting at 1."
+    },
+    "lore.book.page_count": {
+      "type": "number",
+      "source": "builtin",
+      "description": "Pages in the open book."
+    },
+    "lore.books.list": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Books of the active world as {id, text} items."
+    },
+    "canon.journal.list": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Journal entries, newest first, as {id, text} items."
+    },
+    "creator.categories": {
+      "type": "list",
+      "source": "builtin",
+      "description": "What the character creator can change: presets, slots, colors, proportions, as {id, text} items."
+    },
+    "creator.options": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Choices for the selected creator category as {id, text} items; the current one is marked."
+    },
+    "creator.category.name": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Name of the selected creator category."
+    },
+    "creator.summary": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The parts of the look being edited."
+    },
+    "creator.name": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The name of the character being edited."
+    },
+    "creator.message": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Result of the last creator action."
+    },
+    "world.map.legend": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Where the player is on the world map and how many regions are explored."
+    },
+    "quests.offer.title": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Title of the quest being offered."
+    },
+    "quests.offer.text": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The giver's pitch, the objectives, the reward, and the time limit of the offer."
+    },
+    "quests.list": {
+      "type": "list",
+      "source": "builtin",
+      "description": "The player's quests as {id, text} items, active first."
+    },
+    "quests.detail": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Objectives and reward of the quest selected in the quest log."
+    },
+    "quests.message": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Result of the last quest change."
+    },
+    "clock.text": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Game day and time, such as Day 3, 14:20."
+    },
+    "sheet.title": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The player character's name, archetype, and level."
+    },
+    "sheet.progress": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Experience, the next level, and points to spend."
+    },
+    "sheet.attributes": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Attributes as {id, text} items with the price of the next raise."
+    },
+    "sheet.skills": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Skills as {id, text} items with the price of the next raise."
+    },
+    "sheet.message": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Result of the last raise."
+    },
+    "creator.title": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Character, or Restyle <name> while the GM restyles an NPC."
+    },
+    "creator.restyling": {
+      "type": "bool",
+      "source": "builtin",
+      "description": "Whether the GM is restyling an NPC."
+    },
+    "creator.color_free": {
+      "type": "bool",
+      "source": "builtin",
+      "description": "Whether the selected category is a color channel that takes free colors."
+    },
+    "creator.color": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The selected free channel's color as #rrggbb."
+    },
+    "gear.detail": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Properties of the selected item, or what an item in use waits for."
+    },
+    "gear.message": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Result of the last inventory action."
+    },
+    "gear.weight": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Carried weight against capacity."
+    },
+    "gear.pack": {
+      "type": "grid",
+      "source": "builtin",
+      "description": "The player's pack grid: size, inventory module, and placed items."
+    },
+    "gear.bag": {
+      "type": "grid",
+      "source": "builtin",
+      "description": "The grid of the player's worn bag, or empty."
+    },
+    "gear.has_bag": {
+      "type": "bool",
+      "source": "builtin",
+      "description": "Whether the player wears a bag."
+    },
+    "gear.worn": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Worn items as {id, text, color}: slot and name."
+    },
+    "gear.container": {
+      "type": "grid",
+      "source": "builtin",
+      "description": "The open chest's or corpse's grid."
+    },
+    "gear.container.title": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Name of the open container."
+    },
+    "tuning.list": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Tunable values under the filter as {id, text}."
+    },
+    "tuning.detail": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The selected value: meaning, current, default, type, and limits."
+    },
+    "tuning.message": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Result of the last change."
+    },
+    "tuning.campaign": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The campaign whose values the screen changes."
+    },
+    "spells.list": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Known spells as {id, text, color}: name, cost, chance."
+    },
+    "spells.detail": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The selected spell: delivery, school, effects, saves."
+    },
+    "spells.resource": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The casting resource: current and maximum."
+    },
+    "spells.ready": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The spell the cast key casts."
+    },
+    "spells.message": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Result of the last spellbook or spellmaker action."
+    },
+    "maker.known": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Effects the player may use in spellmaking, as {id, text}."
+    },
+    "maker.parts": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Effects of the spell being made, as {id, text}."
+    },
+    "maker.summary": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The spell being made: name, delivery, shape, cost, chance, price, problems."
+    },
+    "rest.status": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The player's health, magic resource, the time, and hours to a full recovery."
+    },
+    "rest.message": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Result of the last rest."
+    },
+    "alchemy.stock": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Carried ingredients as {id, text}: name, count, and the effects the player knows (? for unknown)."
+    },
+    "alchemy.chosen": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Ingredients picked for the brew, as {id, text}."
+    },
+    "alchemy.preview": {
+      "type": "string",
+      "source": "builtin",
+      "description": "What the picked ingredients are known to share, and the chance to brew."
+    },
+    "alchemy.poisons": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Carried poisons, as {id, text}."
+    },
+    "alchemy.message": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Result of the last alchemy action."
+    },
+    "enchant.items": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Carried items that can take an enchantment or be disenchanted, as {id, text}."
+    },
+    "enchant.known": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Effects the player can enchant with, as {id, text}."
+    },
+    "enchant.preview": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The chosen item and what enchanting or infusing it would make: name, magnitudes and layers, value, reagents, and the item marked for fusing."
+    },
+    "enchant.message": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Result of the last enchanting action."
+    },
+    "enchant.potions": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Carried potions and poisons that can infuse the chosen item, as {id, text}."
+    },
+    "work.options": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Actions within reach and recipes, as {id: action|target, text, color}; greyed rows say what is missing."
+    },
+    "work.status": {
+      "type": "string",
+      "source": "builtin",
+      "description": "Progress of the current action, or the result of the last one."
+    },
+    "needs.status": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The player's needs and their levels (Hunger 42 (Peckish) ...); empty without a needs module."
+    },
+    "build.pieces": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Pieces the player can build, as {id, text, color}: cost, greyed with what is missing."
+    },
+    "build.detail": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The chosen piece: hit points, whether it blocks, what it does; or the build mode message."
+    },
+    "menu.title": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The game's title (content/ui/menu.json)."
+    },
+    "menu.subtitle": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The title screen's subtitle."
+    },
+    "menu.games": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Games the title screen starts, as {id, text}."
+    },
+    "menu.message": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The last menu result."
+    },
+    "menu.saves": {
+      "type": "list",
+      "source": "builtin",
+      "description": "The active profile's saves, newest first, as {id, text}."
+    },
+    "settings.rows": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Settings with their values, as {id, text}."
+    },
+    "controls.rows": {
+      "type": "list",
+      "source": "builtin",
+      "description": "Every rebindable action with its keys and pad bindings, as {id, text, color}; changed ones marked."
+    },
+    "controls.detail": {
+      "type": "string",
+      "source": "builtin",
+      "description": "The chosen action's bindings, or what the screen waits for while capturing."
+    }
+  },
+  "actions": {
+    "open_screen": {
+      "permission": "ui",
+      "args": {
+        "screen": "screen"
+      }
+    },
+    "close_screen": {
+      "permission": "ui",
+      "args": {}
+    },
+    "emit_event": {
+      "permission": "events",
+      "args": {
+        "event": "string"
+      }
+    },
+    "request_checkpoint": {
+      "permission": "checkpoint",
+      "args": {
+        "label": "string"
+      }
+    },
+    "restore_checkpoint": {
+      "permission": "checkpoint",
+      "args": {},
+      "takes_selection": true
+    },
+    "activate_profile": {
+      "permission": "profiles",
+      "args": {},
+      "takes_selection": true
+    },
+    "lore_next_page": {
+      "permission": "ui",
+      "args": {}
+    },
+    "lore_prev_page": {
+      "permission": "ui",
+      "args": {}
+    },
+    "open_book": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "player_say": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "creator_category": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "creator_pick": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "creator_randomize": {
+      "permission": "ui",
+      "args": {}
+    },
+    "creator_name": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "creator_confirm": {
+      "permission": "ui",
+      "args": {}
+    },
+    "creator_offer": {
+      "permission": "ui",
+      "args": {}
+    },
+    "quest_accept": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "quest_decline": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "quest_select": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "quest_abandon": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "sheet_select": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "sheet_raise": {
+      "permission": "ui",
+      "args": {}
+    },
+    "creator_color": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "gear_select": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "gear_equip": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "gear_identify": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "gear_repair": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "gear_use": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "gear_move": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "gear_take_all": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "tuning_filter": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "tuning_select": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "tuning_value": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "tuning_reset": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "spells_select": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "spells_ready": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "maker_choose": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "maker_part": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "maker_add": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "maker_remove": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "maker_params": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "maker_name": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "maker_delivery": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "maker_shape": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "maker_make": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "rest_hour": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "rest_short": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "rest_long": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "rest_full": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "alchemy_pick": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "alchemy_drop": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "alchemy_clear": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "alchemy_brew": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "alchemy_eat": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "alchemy_poison": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "alchemy_coat": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "enchant_item": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "enchant_effect": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "enchant_apply": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "enchant_disenchant": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "enchant_potion": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "enchant_infuse": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "enchant_mark": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "enchant_fuse": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "work_choose": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "work_do": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "work_stop": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "build_choose": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "build_place": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_game": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "menu_start": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_continue": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_load": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_settings": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_controls": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_profiles": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_quit": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_resume": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_save": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_title": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_back": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "menu_save_pick": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "menu_load_go": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "settings_pick": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "settings_lower": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "settings_raise": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "settings_reset": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "controls_pick": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "controls_key_one": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "controls_key_two": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "controls_pad": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "controls_clear": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "controls_reset_one": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "controls_reset_all": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    },
+    "controls_steam": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": false
+    }
+  },
+  "permissions": [
+    "ui",
+    "events",
+    "checkpoint",
+    "profiles"
+  ]
+}

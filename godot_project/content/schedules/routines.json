@@ -1,0 +1,296 @@
+{
+  "format": 1,
+  "description": "Suggested daily routines by resident role, and town events. A routine is advice: an agent may change its NPC's day as needed. A mandatory event is not advice: the NPC goes there on its own and an agent should make a best effort to attend, or give an excuse. Places: home, work, street, square, patrol, tavern, watch_house, shop.",
+  "routines": {
+    "resident": [
+      {
+        "from": "22:00",
+        "to": "06:00",
+        "at": "home",
+        "doing": "sleeping"
+      },
+      {
+        "from": "06:00",
+        "to": "08:00",
+        "at": "home",
+        "doing": "breakfast and chores"
+      },
+      {
+        "from": "08:00",
+        "to": "12:00",
+        "at": "street",
+        "doing": "errands"
+      },
+      {
+        "from": "12:00",
+        "to": "13:00",
+        "at": "home",
+        "doing": "lunch"
+      },
+      {
+        "from": "13:00",
+        "to": "18:00",
+        "at": "shop",
+        "doing": "trading and gossip"
+      },
+      {
+        "from": "18:00",
+        "to": "21:00",
+        "at": "tavern",
+        "doing": "supper and company"
+      },
+      {
+        "from": "21:00",
+        "to": "22:00",
+        "at": "home",
+        "doing": "winding down"
+      }
+    ],
+    "shopkeeper": [
+      {
+        "from": "22:00",
+        "to": "06:00",
+        "at": "home",
+        "doing": "sleeping"
+      },
+      {
+        "from": "06:00",
+        "to": "07:30",
+        "at": "home",
+        "doing": "breakfast"
+      },
+      {
+        "from": "07:30",
+        "to": "19:00",
+        "at": "work",
+        "doing": "minding the shop"
+      },
+      {
+        "from": "19:00",
+        "to": "21:00",
+        "at": "tavern",
+        "doing": "supper"
+      },
+      {
+        "from": "21:00",
+        "to": "22:00",
+        "at": "home",
+        "doing": "counting the takings"
+      }
+    ],
+    "innkeeper": [
+      {
+        "from": "02:00",
+        "to": "09:00",
+        "at": "home",
+        "doing": "sleeping"
+      },
+      {
+        "from": "09:00",
+        "to": "11:00",
+        "at": "work",
+        "doing": "cleaning and stocking"
+      },
+      {
+        "from": "11:00",
+        "to": "02:00",
+        "at": "work",
+        "doing": "serving"
+      }
+    ],
+    "patron": [
+      {
+        "from": "23:00",
+        "to": "07:00",
+        "at": "home",
+        "doing": "sleeping it off"
+      },
+      {
+        "from": "07:00",
+        "to": "16:00",
+        "at": "street",
+        "doing": "odd jobs"
+      },
+      {
+        "from": "16:00",
+        "to": "23:00",
+        "at": "tavern",
+        "doing": "drinking"
+      }
+    ],
+    "guard": [
+      {
+        "from": "22:00",
+        "to": "06:00",
+        "at": "home",
+        "doing": "sleeping"
+      },
+      {
+        "from": "06:00",
+        "to": "14:00",
+        "at": "patrol",
+        "doing": "walking the beat"
+      },
+      {
+        "from": "14:00",
+        "to": "15:00",
+        "at": "watch_house",
+        "doing": "a meal at the watch house"
+      },
+      {
+        "from": "15:00",
+        "to": "20:00",
+        "at": "patrol",
+        "doing": "walking the beat"
+      },
+      {
+        "from": "20:00",
+        "to": "22:00",
+        "at": "tavern",
+        "doing": "a drink after duty"
+      }
+    ],
+    "raider": [
+      {
+        "from": "21:00",
+        "to": "05:00",
+        "at": "home",
+        "doing": "sleeping by the fire"
+      },
+      {
+        "from": "05:00",
+        "to": "07:00",
+        "at": "home",
+        "doing": "breaking camp and mending gear"
+      },
+      {
+        "from": "07:00",
+        "to": "12:00",
+        "at": "patrol",
+        "doing": "watching the road"
+      },
+      {
+        "from": "12:00",
+        "to": "14:00",
+        "at": "home",
+        "doing": "eating and dicing"
+      },
+      {
+        "from": "14:00",
+        "to": "19:00",
+        "at": "patrol",
+        "doing": "scouting for marks"
+      },
+      {
+        "from": "19:00",
+        "to": "21:00",
+        "at": "home",
+        "doing": "drinking around the fire"
+      }
+    ],
+    "courtier": [
+      {
+        "from": "06:00",
+        "to": "18:00",
+        "at": "home",
+        "doing": "resting out of the sun"
+      },
+      {
+        "from": "18:00",
+        "to": "21:00",
+        "at": "tavern",
+        "doing": "holding court"
+      },
+      {
+        "from": "21:00",
+        "to": "02:00",
+        "at": "street",
+        "doing": "hunting the night"
+      },
+      {
+        "from": "02:00",
+        "to": "06:00",
+        "at": "square",
+        "doing": "plotting with allies"
+      }
+    ],
+    "fixer": [
+      {
+        "from": "02:00",
+        "to": "10:00",
+        "at": "home",
+        "doing": "sleeping"
+      },
+      {
+        "from": "10:00",
+        "to": "12:00",
+        "at": "home",
+        "doing": "waking up slow"
+      },
+      {
+        "from": "12:00",
+        "to": "18:00",
+        "at": "street",
+        "doing": "working the corners"
+      },
+      {
+        "from": "18:00",
+        "to": "02:00",
+        "at": "tavern",
+        "doing": "making deals"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "muster",
+      "name": "Morning muster",
+      "every_days": 1,
+      "from": "06:00",
+      "to": "06:30",
+      "at": "square",
+      "roles": [
+        "guard"
+      ],
+      "mandatory": true
+    },
+    {
+      "id": "market_day",
+      "name": "Market day",
+      "every_days": 7,
+      "day_offset": 3,
+      "from": "09:00",
+      "to": "13:00",
+      "at": "square",
+      "roles": [
+        "shopkeeper"
+      ],
+      "mandatory": true
+    },
+    {
+      "id": "market_crowd",
+      "name": "Market day crowd",
+      "every_days": 7,
+      "day_offset": 3,
+      "from": "09:00",
+      "to": "13:00",
+      "at": "square",
+      "roles": [
+        "resident",
+        "patron"
+      ],
+      "mandatory": false
+    },
+    {
+      "id": "town_meeting",
+      "name": "Town meeting",
+      "every_days": 10,
+      "day_offset": 5,
+      "from": "18:00",
+      "to": "19:00",
+      "at": "tavern",
+      "roles": [],
+      "mandatory": true
+    }
+  ]
+}

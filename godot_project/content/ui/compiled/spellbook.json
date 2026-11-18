@@ -1,0 +1,218 @@
+{
+  "actions": [
+    "close_screen",
+    "spells_ready",
+    "spells_select"
+  ],
+  "assets": [],
+  "bindings": [
+    "spells.detail",
+    "spells.list",
+    "spells.message",
+    "spells.ready",
+    "spells.resource"
+  ],
+  "format": 1,
+  "initial_focus": "spellbook/column/row/spells",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "spellbook/column/title",
+            "props": {
+              "text_key": "ui.spellbook.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "resource": "spells.resource"
+            },
+            "path": "spellbook/column/resource",
+            "props": {
+              "text_key": "ui.spellbook.resource",
+              "wrap": false
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "bind": {
+                  "items": "spells.list"
+                },
+                "layout": {
+                  "min_size": [
+                    340,
+                    220
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "spells_select"
+                  }
+                },
+                "path": "spellbook/column/row/spells",
+                "type": "item_list"
+              },
+              {
+                "bind": {
+                  "detail": "spells.detail"
+                },
+                "layout": {
+                  "min_size": [
+                    320,
+                    220
+                  ]
+                },
+                "path": "spellbook/column/row/detail",
+                "props": {
+                  "text_key": "ui.spellbook.detail",
+                  "wrap": true
+                },
+                "style": {
+                  "color": "#e8e6df",
+                  "font_size": 18
+                },
+                "type": "label"
+              }
+            ],
+            "path": "spellbook/column/row",
+            "props": {
+              "separation": 12
+            },
+            "type": "hbox"
+          },
+          {
+            "bind": {
+              "ready": "spells.ready"
+            },
+            "path": "spellbook/column/ready",
+            "props": {
+              "text_key": "ui.spellbook.ready",
+              "wrap": false
+            },
+            "style": {
+              "color": "#e8e6df",
+              "font_size": 18
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "message": "spells.message"
+            },
+            "layout": {
+              "min_size": [
+                672,
+                0
+              ]
+            },
+            "path": "spellbook/column/message",
+            "props": {
+              "text_key": "ui.spellbook.message",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "spells_ready"
+                  }
+                },
+                "path": "spellbook/column/buttons/make_ready",
+                "props": {
+                  "text_key": "ui.spellbook.make_ready"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "spellbook/column/buttons/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "spellbook/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "spellbook/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "spellbook",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "spellbook",
+  "source_hash": "4c4326196ba06a5861f8314a6561a0cf60f4feb99d660fbac205fca7d3cbbf2d",
+  "text_keys": [
+    "ui.close",
+    "ui.spellbook.detail",
+    "ui.spellbook.make_ready",
+    "ui.spellbook.message",
+    "ui.spellbook.ready",
+    "ui.spellbook.resource",
+    "ui.spellbook.title"
+  ],
+  "theme_id": "default"
+}

@@ -1,0 +1,57 @@
+{
+  "approval": {
+    "at": "2026-11-18T12:39:54+00:00",
+    "near_match_override": null,
+    "notes": "Bundled item art, drawn by make_item_art.py.",
+    "rights_confirmed": false
+  },
+  "asset_id": "item.fantasy.mineral",
+  "bytes": 262,
+  "file": "assets/ui/item.fantasy.mineral.png",
+  "format": "png",
+  "height": 16,
+  "history": [
+    {
+      "at": "2026-11-18T12:39:54+00:00",
+      "by": "coding",
+      "event": "registered"
+    },
+    {
+      "at": "2026-11-18T12:39:54+00:00",
+      "by": "gm",
+      "event": "approve",
+      "notes": "Bundled item art, drawn by make_item_art.py."
+    }
+  ],
+  "kind": "item_art",
+  "license": {
+    "holder": "Godot Game Master Starter",
+    "source": "procedural script",
+    "type": "generated"
+  },
+  "near_match": null,
+  "perceptual": {
+    "detailed": true,
+    "hash": "4d8e172b0b979696",
+    "mirror": "4d8e172b23169696",
+    "probes": [
+      "4c972b232b231796",
+      "86036141052b2b17"
+    ]
+  },
+  "provenance": {
+    "creator": "make_item_art.py",
+    "origin": "generated",
+    "tool": "pillow"
+  },
+  "registered_at": "2026-11-18T12:39:54+00:00",
+  "registered_by": "coding",
+  "schema_version": 1,
+  "sha256": "44f529c93a7a89a95433b52b89af74e83591407aeee7aede9a9398857c33d1f9",
+  "status": "approved",
+  "style_tags": [
+    "item",
+    "fantasy"
+  ],
+  "width": 16
+}

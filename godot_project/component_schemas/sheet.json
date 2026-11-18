@@ -1,0 +1,59 @@
+{
+  "component_type": "sheet",
+  "version": 1,
+  "description": "A character sheet: attributes, skills, trackers, and the sheet system's check rule. Effects modify attributes; checks roll against effective values.",
+  "fields": {
+    "system_id": {
+      "type": "string",
+      "required": true
+    },
+    "attributes": {
+      "type": "object",
+      "required": true
+    },
+    "skills": {
+      "type": "object"
+    },
+    "trackers": {
+      "type": "object"
+    },
+    "checks": {
+      "type": "object",
+      "required": true
+    },
+    "skill_attributes": {
+      "type": "object"
+    },
+    "level": {
+      "type": "integer",
+      "default": 1,
+      "min": 1,
+      "description": "Character level."
+    },
+    "spells": {
+      "type": "array",
+      "description": "Spell ids the character knows (docs/MAGIC.md)."
+    },
+    "spellbook": {
+      "type": "object",
+      "description": "Spells the character made: id -> definition."
+    },
+    "proficiencies": {
+      "type": "object",
+      "description": "{saves, weapons, armor}: what the character is trained in (docs/COMBAT.md)."
+    },
+    "exercise": {
+      "type": "object",
+      "description": "Skill -> practice toward its next rank (docs/PROGRESSION.md)."
+    },
+    "crafting": {
+      "type": "object",
+      "description": "{ingredients: {base: [effects known]}, enchantments: [effects]} (docs/CRAFTING.md)."
+    },
+    "needs": {
+      "type": "object",
+      "description": "Need id -> value, plus _at (game minutes) and _level_<id> (docs/NEEDS.md)."
+    }
+  },
+  "allow_extra_fields": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "patrol_guard",
+  "name": "Patrol Guard",
+  "category": "character",
+  "components": [
+    {"component_id": "health", "type": "health", "values": {"max_health": 60, "current_health": 60, "armor": 3}},
+    {"component_id": "movement", "type": "movement", "values": {"mode": "ground", "speed": 3.5, "acceleration": 16}},
+    {"component_id": "navigation", "type": "navigation", "values": {"speed": 3.5, "stop_distance": 0.7, "agent_path": "NavigationAgent3D"}},
+    {"component_id": "perception", "type": "perception", "values": {"detection_range": 14, "detection_interval": 0.2, "target_group": "players", "require_line_of_sight": true}},
+    {"component_id": "combat", "type": "combat", "values": {"attack_power": 9, "attack_range": 1.8, "attack_cooldown": 1.2, "faction": "guard"}},
+    {"component_id": "ai_behavior", "type": "ai_behavior", "values": {"behavior": "patrol", "perception_range": 14}}
+  ]
+}

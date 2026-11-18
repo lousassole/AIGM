@@ -1,0 +1,230 @@
+{
+  "kind": "screen",
+  "id": "spellmaker",
+  "version": 1,
+  "theme": "default",
+  "layer": 60,
+  "modal": true,
+  "description": "Spellmaking at a spellmaker: combine effects the player knows, set their parameters, name the spell, and make it (docs/MAGIC.md).",
+  "initial_focus": "spellmaker/column/row/known",
+  "root": {
+    "id": "spellmaker",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 6
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.spellmaker.title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "row",
+            "type": "hbox",
+            "props": {
+              "separation": 12
+            },
+            "children": [
+              {
+                "id": "known",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    200,
+                    150
+                  ]
+                },
+                "bind": {
+                  "items": "maker.known"
+                },
+                "on": {
+                  "selected": {
+                    "action": "maker_choose"
+                  }
+                }
+              },
+              {
+                "id": "parts",
+                "type": "item_list",
+                "layout": {
+                  "min_size": [
+                    460,
+                    150
+                  ]
+                },
+                "bind": {
+                  "items": "maker.parts"
+                },
+                "on": {
+                  "selected": {
+                    "action": "maker_part"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "params",
+            "type": "text_input",
+            "props": {
+              "placeholder_key": "ui.spellmaker.params",
+              "max_length": 120
+            },
+            "on": {
+              "submitted": {
+                "action": "maker_params"
+              }
+            }
+          },
+          {
+            "id": "name",
+            "type": "text_input",
+            "props": {
+              "placeholder_key": "ui.spellmaker.name",
+              "max_length": 40
+            },
+            "on": {
+              "submitted": {
+                "action": "maker_name"
+              }
+            }
+          },
+          {
+            "id": "summary",
+            "type": "label",
+            "props": {
+              "text_key": "ui.spellmaker.summary",
+              "wrap": true
+            },
+            "bind": {
+              "summary": "maker.summary"
+            },
+            "layout": {
+              "min_size": [
+                672,
+                60
+              ]
+            }
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.spellmaker.message",
+              "wrap": true
+            },
+            "bind": {
+              "message": "spells.message"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "layout": {
+              "min_size": [
+                672,
+                0
+              ]
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "add",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.spellmaker.add"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "maker_add"
+                  }
+                }
+              },
+              {
+                "id": "remove",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.spellmaker.remove"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "maker_remove"
+                  }
+                }
+              },
+              {
+                "id": "delivery",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.spellmaker.delivery"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "maker_delivery"
+                  }
+                }
+              },
+              {
+                "id": "shape",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.spellmaker.shape"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "maker_shape"
+                  }
+                }
+              },
+              {
+                "id": "make",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.spellmaker.make"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "maker_make"
+                  }
+                }
+              },
+              {
+                "id": "close",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

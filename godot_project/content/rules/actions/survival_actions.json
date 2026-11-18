@@ -1,0 +1,989 @@
+{
+ "module_id": "survival_actions",
+ "kind": "actions",
+ "format": 1,
+ "name": "Survival actions",
+ "description": "World objects (trees, deadfall, herbs, rocks, ore, campfires) placed by biome, and timed actions on them and on items, doors, and corpses: chop, gather, forage, mine, skin, saw, build and tend fires, pick locks, barricade, make tools and supplies, fish, fetch water, and cook. Tools by function, materials consumed, yields, wear, practice, and regrowth on the game clock (docs/TOOLS.md).",
+ "enabled": true,
+ "objects": {
+  "tree": {
+   "name": "Tree",
+   "color": "#2e5a24",
+   "size": 22,
+   "uses": 3,
+   "becomes": "stump",
+   "biomes": {
+    "grassland": [
+     6,
+     12
+    ],
+    "highlands": [
+     3,
+     6
+    ]
+   }
+  },
+  "stump": {
+   "name": "Stump",
+   "color": "#6b5136",
+   "size": 12,
+   "uses": 1,
+   "regrow_hours": 72,
+   "regrows_as": "tree"
+  },
+  "deadfall": {
+   "name": "Deadfall",
+   "color": "#7a6a4a",
+   "size": 14,
+   "uses": 3,
+   "regrow_hours": 24,
+   "biomes": {
+    "grassland": [
+     3,
+     6
+    ],
+    "highlands": [
+     2,
+     4
+    ],
+    "badlands": [
+     1,
+     3
+    ]
+   }
+  },
+  "herb_patch": {
+   "name": "Herb patch",
+   "color": "#5f9e4a",
+   "size": 12,
+   "uses": 2,
+   "regrow_hours": 24,
+   "biomes": {
+    "grassland": [
+     3,
+     6
+    ],
+    "highlands": [
+     2,
+     4
+    ],
+    "badlands": [
+     1,
+     2
+    ]
+   }
+  },
+  "rock": {
+   "name": "Rock",
+   "color": "#8a8a84",
+   "size": 16,
+   "uses": 5,
+   "regrow_hours": 168,
+   "biomes": {
+    "highlands": [
+     4,
+     8
+    ],
+    "badlands": [
+     4,
+     8
+    ],
+    "grassland": [
+     1,
+     3
+    ],
+    "dungeon": [
+     2,
+     4
+    ]
+   }
+  },
+  "ore_vein": {
+   "name": "Ore vein",
+   "color": "#8a5a3a",
+   "size": 14,
+   "uses": 3,
+   "regrow_hours": 336,
+   "biomes": {
+    "highlands": [
+     1,
+     3
+    ],
+    "badlands": [
+     1,
+     2
+    ],
+    "dungeon": [
+     2,
+     4
+    ]
+   }
+  },
+  "campfire": {
+   "name": "Campfire",
+   "color": "#5a3a2a",
+   "lit_color": "#e8742c",
+   "size": 14,
+   "uses": 1,
+   "tags_lit": [
+    "fire"
+   ]
+  },
+  "berry_bush": {
+   "name": "Berry bush",
+   "color": "#7a3a5a",
+   "size": 14,
+   "uses": 2,
+   "regrow_hours": 48,
+   "biomes": {
+    "grassland": [
+     2,
+     5
+    ],
+    "highlands": [
+     1,
+     3
+    ]
+   }
+  }
+ },
+ "actions": [
+  {
+   "id": "chop_tree",
+   "name": "Chop down",
+   "target": "object:tree",
+   "tools": {
+    "any": [
+     "chop"
+    ]
+   },
+   "skill": "athletics",
+   "seconds": "max(2, 9 - athletics)",
+   "yields": [
+    {
+     "base": "log",
+     "count": "1 + floor(athletics/3)"
+    },
+    {
+     "base": "branch",
+     "count": "1 + floor(survival/2)"
+    }
+   ],
+   "wear": 1,
+   "object": "deplete"
+  },
+  {
+   "id": "split_stump",
+   "name": "Uproot",
+   "target": "object:stump",
+   "tools": {
+    "any": [
+     "dig",
+     "chop"
+    ]
+   },
+   "skill": "athletics",
+   "seconds": "6",
+   "yields": [
+    {
+     "base": "branch",
+     "count": "2"
+    },
+    {
+     "base": "log",
+     "count": "1",
+     "chance": 30
+    }
+   ],
+   "wear": 1,
+   "object": "remove"
+  },
+  {
+   "id": "gather_branches",
+   "name": "Gather branches",
+   "target": "object:deadfall",
+   "skill": "survival",
+   "seconds": "3",
+   "yields": [
+    {
+     "base": "branch",
+     "count": "1 + floor(survival/2)"
+    }
+   ],
+   "object": "deplete"
+  },
+  {
+   "id": "forage",
+   "name": "Forage",
+   "target": "object:herb_patch",
+   "skill": "survival",
+   "seconds": "max(2, 6 - tool_forage*2)",
+   "yields": [
+    {
+     "ingredient": {
+      "biome": true,
+      "sources": [
+       "herb"
+      ]
+     },
+     "count": "1 + tool_forage + floor(survival/3)"
+    }
+   ],
+   "object": "deplete"
+  },
+  {
+   "id": "mine_rock",
+   "name": "Break rocks",
+   "target": "object:rock",
+   "tools": {
+    "any": [
+     "mine"
+    ]
+   },
+   "skill": "athletics",
+   "seconds": "max(2, 7 - athletics/2)",
+   "yields": [
+    {
+     "base": "stone",
+     "count": "1 + floor(athletics/2)"
+    },
+    {
+     "ingredient": {
+      "biome": false,
+      "sources": [
+       "mineral"
+      ]
+     },
+     "count": "1",
+     "chance": 15
+    }
+   ],
+   "wear": 1,
+   "object": "deplete"
+  },
+  {
+   "id": "mine_ore",
+   "name": "Mine ore",
+   "target": "object:ore_vein",
+   "tools": {
+    "any": [
+     "mine"
+    ]
+   },
+   "skill": "athletics",
+   "seconds": "max(3, 10 - athletics)",
+   "yields": [
+    {
+     "base": "iron_ore",
+     "count": "1 + floor(athletics/4)"
+    },
+    {
+     "base": "arcane_dust",
+     "count": "1",
+     "chance": 10
+    }
+   ],
+   "wear": 2,
+   "object": "deplete"
+  },
+  {
+   "id": "skin",
+   "name": "Skin and butcher",
+   "target": "corpse",
+   "tools": {
+    "any": [
+     "skin",
+     "cut"
+    ]
+   },
+   "skill": "survival",
+   "seconds": "max(2, 8 - survival)",
+   "yields": [
+    {
+     "ingredient": {
+      "biome": false,
+      "sources": [
+       "creature"
+      ]
+     },
+     "count": "1 + floor(survival/3)"
+    },
+    {
+     "base": "raw_meat",
+     "count": "1 + floor(survival/2)"
+    }
+   ],
+   "wear": 1
+  },
+  {
+   "id": "build_campfire",
+   "name": "Build a campfire",
+   "target": "ground",
+   "consume": [
+    {
+     "base": "stone",
+     "count": 3
+    },
+    {
+     "base": "branch",
+     "count": 2
+    }
+   ],
+   "skill": "survival",
+   "seconds": "5",
+   "object": "create:campfire"
+  },
+  {
+   "id": "light_fire",
+   "name": "Light the fire",
+   "target": "object:campfire,fire_pit",
+   "unless": "lit",
+   "tools": {
+    "any": [
+     "light"
+    ]
+   },
+   "consume": [
+    {
+     "base": "branch",
+     "count": 1
+    }
+   ],
+   "skill": "survival",
+   "seconds": "max(1, 4 - survival/2)",
+   "check": {
+    "skill": "survival",
+    "dc": "8"
+   },
+   "object": "light:2"
+  },
+  {
+   "id": "add_fuel",
+   "name": "Add a log",
+   "target": "object:campfire,fire_pit",
+   "consume": [
+    {
+     "base": "log",
+     "count": 1
+    }
+   ],
+   "seconds": "1",
+   "object": "light:6"
+  },
+  {
+   "id": "pick_lock",
+   "name": "Pick the lock",
+   "target": "door",
+   "when": "locked",
+   "tools": {
+    "all": [
+     "pick_lock"
+    ]
+   },
+   "skill": "sleight_of_hand",
+   "seconds": "max(2, 8 - sleight_of_hand)",
+   "check": {
+    "skill": "sleight_of_hand",
+    "dc": "14"
+   },
+   "wear": 1,
+   "door": "unlock"
+  },
+  {
+   "id": "barricade",
+   "name": "Barricade",
+   "target": "door",
+   "when": "closed",
+   "tools": {
+    "any": [
+     "smith"
+    ]
+   },
+   "consume": [
+    {
+     "base": "plank",
+     "count": 2
+    },
+    {
+     "base": "nails",
+     "count": 2
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "max(3, 9 - crafting)",
+   "wear": 1,
+   "door": "barricade"
+  },
+  {
+   "id": "pry_barricade",
+   "name": "Pry off the barricade",
+   "target": "door",
+   "when": "barricaded",
+   "tools": {
+    "any": [
+     "smith",
+     "chop"
+    ]
+   },
+   "skill": "athletics",
+   "seconds": "6",
+   "yields": [
+    {
+     "base": "plank",
+     "count": "1"
+    },
+    {
+     "base": "nails",
+     "count": "1",
+     "chance": 50
+    }
+   ],
+   "wear": 1,
+   "door": "unbarricade"
+  },
+  {
+   "id": "saw_planks",
+   "name": "Saw planks",
+   "target": "",
+   "tools": {
+    "all": [
+     "saw"
+    ]
+   },
+   "consume": [
+    {
+     "base": "log",
+     "count": 1
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "max(2, 6 - crafting)",
+   "yields": [
+    {
+     "base": "plank",
+     "count": "2 + floor(crafting/3)"
+    }
+   ],
+   "wear": 1
+  },
+  {
+   "id": "make_nails",
+   "name": "Forge nails",
+   "target": "",
+   "near": [
+    "fire"
+   ],
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "consume": [
+    {
+     "base": "iron_ore",
+     "count": 1
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "6",
+   "yields": [
+    {
+     "base": "nails",
+     "count": "4 + crafting"
+    }
+   ],
+   "wear": 1
+  },
+  {
+   "id": "make_repair_kit",
+   "name": "Assemble a repair kit",
+   "target": "",
+   "tools": {
+    "any": [
+     "smith",
+     "cut"
+    ]
+   },
+   "consume": [
+    {
+     "base": "plank",
+     "count": 1
+    },
+    {
+     "base": "nails",
+     "count": 2
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "4",
+   "yields": [
+    {
+     "base": "repair_kit",
+     "count": "1"
+    }
+   ]
+  },
+  {
+   "id": "make_whetstone",
+   "name": "Shape a whetstone",
+   "target": "",
+   "tools": {
+    "any": [
+     "mine",
+     "smith"
+    ]
+   },
+   "consume": [
+    {
+     "base": "stone",
+     "count": 2
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "5",
+   "yields": [
+    {
+     "base": "whetstone",
+     "count": "1"
+    }
+   ]
+  },
+  {
+   "id": "make_lockpicks",
+   "name": "Forge lockpicks",
+   "target": "",
+   "near": [
+    "fire"
+   ],
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "consume": [
+    {
+     "base": "iron_ore",
+     "count": 1
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "8",
+   "check": {
+    "skill": "crafting",
+    "dc": "11"
+   },
+   "yields": [
+    {
+     "base": "lockpicks",
+     "count": "1"
+    }
+   ],
+   "wear": 1
+  },
+  {
+   "id": "grind_mineral",
+   "name": "Grind to dust",
+   "target": "",
+   "tools": {
+    "all": [
+     "grind"
+    ]
+   },
+   "consume": [
+    {
+     "ingredient": {
+      "sources": [
+       "mineral"
+      ]
+     },
+     "count": 1
+    }
+   ],
+   "skill": "alchemy",
+   "seconds": "3",
+   "yields": [
+    {
+     "base": "arcane_dust",
+     "count": "1 + floor(alchemy/4)"
+    }
+   ]
+  },
+  {
+   "id": "make_torch",
+   "name": "Make a torch",
+   "target": "",
+   "near": [
+    "fire"
+   ],
+   "consume": [
+    {
+     "base": "branch",
+     "count": 1
+    }
+   ],
+   "seconds": "2",
+   "yields": [
+    {
+     "base": "torch",
+     "count": "1"
+    }
+   ]
+  },
+  {
+   "id": "pick_berries",
+   "name": "Pick berries",
+   "target": "object:berry_bush",
+   "skill": "survival",
+   "seconds": "3",
+   "yields": [
+    {
+     "base": "berries",
+     "count": "2 + floor(survival/2)"
+    }
+   ],
+   "object": "deplete"
+  },
+  {
+   "id": "fill_water",
+   "name": "Fill with water",
+   "target": "water",
+   "tools": {
+    "all": [
+     "carry_water"
+    ]
+   },
+   "seconds": "2",
+   "yields": [
+    {
+     "base": "dirty_water",
+     "count": "2"
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "name": "Fish",
+   "target": "water",
+   "tools": {
+    "all": [
+     "fish"
+    ]
+   },
+   "skill": "survival",
+   "seconds": "max(4, 14 - survival*2)",
+   "check": {
+    "skill": "survival",
+    "dc": "10"
+   },
+   "yields": [
+    {
+     "base": "raw_fish",
+     "count": "1 + floor(survival/4)"
+    }
+   ],
+   "wear": 1
+  },
+  {
+   "id": "cook_meat",
+   "name": "Cook meat",
+   "target": "",
+   "near": [
+    "fire"
+   ],
+   "consume": [
+    {
+     "base": "raw_meat",
+     "count": 1
+    }
+   ],
+   "skill": "survival",
+   "seconds": "4",
+   "yields": [
+    {
+     "base": "cooked_meat",
+     "count": "1"
+    }
+   ]
+  },
+  {
+   "id": "cook_fish",
+   "name": "Cook fish",
+   "target": "",
+   "near": [
+    "fire"
+   ],
+   "consume": [
+    {
+     "base": "raw_fish",
+     "count": 1
+    }
+   ],
+   "skill": "survival",
+   "seconds": "3",
+   "yields": [
+    {
+     "base": "cooked_fish",
+     "count": "1"
+    }
+   ]
+  },
+  {
+   "id": "smoke_meat",
+   "name": "Smoke jerky",
+   "target": "",
+   "near": [
+    "fire"
+   ],
+   "consume": [
+    {
+     "base": "raw_meat",
+     "count": 2
+    },
+    {
+     "base": "log",
+     "count": 1
+    }
+   ],
+   "skill": "survival",
+   "seconds": "10",
+   "yields": [
+    {
+     "base": "jerky",
+     "count": "2"
+    }
+   ]
+  },
+  {
+   "id": "smoke_fish",
+   "name": "Smoke fish",
+   "target": "",
+   "near": [
+    "fire"
+   ],
+   "consume": [
+    {
+     "base": "raw_fish",
+     "count": 2
+    },
+    {
+     "base": "log",
+     "count": 1
+    }
+   ],
+   "skill": "survival",
+   "seconds": "10",
+   "yields": [
+    {
+     "base": "jerky",
+     "count": "2"
+    }
+   ]
+  },
+  {
+   "id": "boil_water",
+   "name": "Boil water",
+   "target": "",
+   "near": [
+    "fire"
+   ],
+   "consume": [
+    {
+     "base": "dirty_water",
+     "count": 1
+    }
+   ],
+   "seconds": "4",
+   "yields": [
+    {
+     "base": "clean_water",
+     "count": "1"
+    }
+   ]
+  },
+  {
+   "id": "brew_tea",
+   "name": "Brew herbal tea",
+   "target": "",
+   "near": [
+    "fire"
+   ],
+   "consume": [
+    {
+     "base": "dirty_water",
+     "count": 1
+    },
+    {
+     "ingredient": {
+      "sources": [
+       "herb"
+      ]
+     },
+     "count": 1
+    }
+   ],
+   "skill": "alchemy",
+   "seconds": "4",
+   "yields": [
+    {
+     "base": "herbal_tea",
+     "count": "1"
+    }
+   ]
+  },
+  {
+   "id": "dismantle",
+   "name": "Dismantle",
+   "target": "piece",
+   "tools": {
+    "any": [
+     "smith",
+     "saw",
+     "chop"
+    ]
+   },
+   "skill": "crafting",
+   "seconds": "max(2, 6 - crafting/2)",
+   "piece": "dismantle"
+  },
+  {
+   "id": "repair_piece",
+   "name": "Repair",
+   "target": "piece",
+   "when": "damaged",
+   "tools": {
+    "any": [
+     "smith",
+     "chop",
+     "mine"
+    ]
+   },
+   "consume": [
+    {
+     "piece_material": true,
+     "count": 1
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "4",
+   "piece": "repair:40"
+  },
+  {
+   "id": "bash",
+   "name": "Bash",
+   "target": "piece",
+   "seconds": "1",
+   "piece": "bash"
+  },
+  {
+   "id": "forge_hatchet",
+   "name": "Forge a hatchet",
+   "target": "",
+   "near": [
+    "fire",
+    "workbench"
+   ],
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "consume": [
+    {
+     "base": "iron_ore",
+     "count": 2
+    },
+    {
+     "base": "log",
+     "count": 1
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "12",
+   "check": {
+    "skill": "crafting",
+    "dc": "10"
+   },
+   "yields": [
+    {
+     "base": "hatchet",
+     "count": "1"
+    }
+   ],
+   "wear": 1
+  },
+  {
+   "id": "forge_pickaxe",
+   "name": "Forge a pickaxe",
+   "target": "",
+   "near": [
+    "fire",
+    "workbench"
+   ],
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "consume": [
+    {
+     "base": "iron_ore",
+     "count": 3
+    },
+    {
+     "base": "log",
+     "count": 1
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "14",
+   "check": {
+    "skill": "crafting",
+    "dc": "11"
+   },
+   "yields": [
+    {
+     "base": "pickaxe",
+     "count": "1"
+    }
+   ],
+   "wear": 1
+  },
+  {
+   "id": "forge_saw",
+   "name": "Forge a saw",
+   "target": "",
+   "near": [
+    "fire",
+    "workbench"
+   ],
+   "tools": {
+    "all": [
+     "smith"
+    ]
+   },
+   "consume": [
+    {
+     "base": "iron_ore",
+     "count": 2
+    },
+    {
+     "base": "plank",
+     "count": 1
+    }
+   ],
+   "skill": "crafting",
+   "seconds": "12",
+   "check": {
+    "skill": "crafting",
+    "dc": "12"
+   },
+   "yields": [
+    {
+     "base": "saw",
+     "count": "1"
+    }
+   ],
+   "wear": 1
+  }
+ ]
+}

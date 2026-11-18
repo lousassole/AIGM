@@ -1,0 +1,16 @@
+{
+  "component_type": "hurtbox",
+  "version": 1,
+  "description": "Damage receiver backed by the entity health component and a configured Area2D/Area3D.",
+  "fields": {
+    "area_path": {
+      "type": "string",
+      "default": "HurtboxArea"
+    },
+    "invulnerable": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "allow_extra_fields": false
+}

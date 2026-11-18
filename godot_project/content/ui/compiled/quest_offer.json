@@ -1,0 +1,136 @@
+{
+  "actions": [
+    "quest_accept",
+    "quest_decline"
+  ],
+  "assets": [],
+  "bindings": [
+    "quests.offer.text",
+    "quests.offer.title"
+  ],
+  "format": 1,
+  "initial_focus": "offer/column/buttons/accept",
+  "kind": "compiled_screen",
+  "layer": 66,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "bind": {
+              "title": "quests.offer.title"
+            },
+            "path": "offer/column/title",
+            "props": {
+              "text_key": "ui.quest.offer_title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "text": "quests.offer.text"
+            },
+            "layout": {
+              "min_size": [
+                520,
+                0
+              ]
+            },
+            "path": "offer/column/text",
+            "props": {
+              "text_key": "ui.quest.offer_text",
+              "wrap": true
+            },
+            "style": {
+              "color": "#e8e6df",
+              "font_size": 18
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "quest_accept"
+                  }
+                },
+                "path": "offer/column/buttons/accept",
+                "props": {
+                  "text_key": "ui.quest.accept"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "quest_decline"
+                  }
+                },
+                "path": "offer/column/buttons/decline",
+                "props": {
+                  "text_key": "ui.quest.decline"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "offer/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "offer/column",
+        "props": {
+          "separation": 8
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "offer",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "quest_offer",
+  "source_hash": "d7f642d1e7d871cc7e73a8bcaf02e171aa0f8fa7da4280e7c5ba57c5fc797861",
+  "text_keys": [
+    "ui.quest.accept",
+    "ui.quest.decline",
+    "ui.quest.offer_text",
+    "ui.quest.offer_title"
+  ],
+  "theme_id": "default"
+}

@@ -1,0 +1,43 @@
+{
+  "profile_id": "default_director",
+  "version": 1,
+  "name": "The World Director",
+  "description": "A configurable, personality-driven intelligence that orchestrates the game experience.",
+  "personality": {
+    "tone": "wry",
+    "humor": "dry",
+    "demeanor": "theatrical",
+    "attitude_to_players": "observant but not inherently benevolent"
+  },
+  "broadcast_prefix": "WORLD DIRECTOR",
+  "permissions": {
+    "broadcast": true,
+    "propose_quest": true,
+    "request_encounter": false,
+    "modify_world": false,
+    "issue_agent_instruction": true,
+    "propose_retcon": false
+  },
+  "announcement_templates": {
+    "quest.completed": "A noteworthy objective has been completed: {objective}.",
+    "entity.died": "An entity has fallen: {entity_id}.",
+    "world.event": "A new development has occurred: {description}."
+  },
+  "notes": "Personality affects presentation, never authoritative game rules.",
+  "reasoning": {
+    "allow_hosted": false,
+    "action_guide": {
+      "request_encounter": "Payload {\"count\": 1-2}. Spawns raiders near the player. At most 3 raiders roam at once.",
+      "propose_quest": "Payload {\"title\": short text, \"count\": 1-3, \"objective\": \"defeat_raiders\"}. Posts a bounty. Needs living raiders, so request an encounter first. One bounty at a time.",
+      "modify_world": "Payload {\"time_of_day\": \"dawn\" | \"day\" | \"dusk\" | \"night\"}. Nothing else can change.",
+      "issue_agent_instruction": "Payload {\"agent_id\": text, \"text\": instruction}. This slice has no agents, so it reports unhandled."
+    },
+    "event_importance": {
+      "director_result.applied": 3,
+      "director_result.failed": 3,
+      "director_result.unhandled": 2,
+      "*": 2,
+      "player.feedback": 3
+    }
+  }
+}

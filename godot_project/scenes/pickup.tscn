@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/pickup_actor.gd" id="1_pickup"]
+[ext_resource type="Script" path="res://addons/game_master/runtime/gm_entity_runtime.gd" id="2_runtime"]
+
+[node name="LootPickup" type="Node2D"]
+script = ExtResource("1_pickup")
+
+[node name="RuntimeComponents" type="Node" parent="."]
+script = ExtResource("2_runtime")

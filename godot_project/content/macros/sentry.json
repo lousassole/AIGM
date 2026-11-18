@@ -1,0 +1,17 @@
+{
+  "macro_id": "sentry",
+  "version": 1,
+  "description": "Hold a post: guard an area for a while, then walk a short loop, and repeat.",
+  "params": {
+    "x": {"type": "number", "default": "$origin_x"},
+    "y": {"type": "number", "default": "$origin_y"},
+    "radius": {"type": "number", "default": 60},
+    "hold_seconds": {"type": "number", "default": 8}
+  },
+  "loop": true,
+  "steps": [
+    {"do": "move", "args": {"x": "$x", "y": "$y"}},
+    {"do": "routine", "args": {"kind": "guard_area", "x": "$x", "y": "$y", "radius": "$radius"}, "for_seconds": "$hold_seconds", "timeout": 120},
+    {"do": "routine", "args": {"kind": "wander", "x": "$x", "y": "$y", "radius": "$radius"}, "for_seconds": 4}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "properties": {
+    "detection_range": {
+      "type": "number",
+      "minimum": 0,
+      "default": 10.0
+    },
+    "detection_interval": {
+      "type": "number",
+      "minimum": 0.05,
+      "default": 0.25
+    },
+    "target_group": {
+      "type": "string",
+      "default": "actors"
+    },
+    "require_line_of_sight": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "additionalProperties": true
+}

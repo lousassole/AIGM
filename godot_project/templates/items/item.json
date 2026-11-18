@@ -1,0 +1,25 @@
+{
+  "template_id": "item",
+  "category": "items",
+  "extends": "base_entity",
+  "version": 1,
+  "description": "Generic inventory or world item.",
+  "fields": {
+    "weight": {
+      "type": "number",
+      "default": 0
+    },
+    "value": {
+      "type": "number",
+      "default": 0
+    },
+    "stackable": {
+      "type": "boolean",
+      "default": false
+    },
+    "max_stack": {
+      "type": "integer",
+      "default": 1
+    }
+  }
+}

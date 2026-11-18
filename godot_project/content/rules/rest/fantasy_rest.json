@@ -1,0 +1,28 @@
+{
+ "module_id": "fantasy_rest",
+ "kind": "rest",
+ "format": 1,
+ "name": "Rest",
+ "description": "Resting passes game hours and restores health and Mana; a long rest clears lingering conditions (docs/PROGRESSION.md).",
+ "enabled": true,
+ "max_hours": 24,
+ "hostile_radius": 400,
+ "per_hour": {
+  "health.current_health": "max(1, health_max/8 + level)*(1 + tool_camp/2 + near_fire/2 + near_bed/2)",
+  "tracker.mana": "mana_max/4"
+ },
+ "interrupt": "0",
+ "long_rest": {
+  "hours": 8,
+  "clears": [
+   "frightened",
+   "poisoned",
+   "prone",
+   "blinded"
+  ],
+  "full": [
+   "health.current_health",
+   "tracker.mana"
+  ]
+ }
+}

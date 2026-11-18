@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "properties": {
+    "input_prefix": {
+      "type": "string",
+      "default": "move"
+    },
+    "jump_action": {
+      "type": "string",
+      "default": "jump"
+    },
+    "enabled": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "additionalProperties": true
+}

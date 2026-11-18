@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "properties": {
+    "speed": {
+      "type": "number",
+      "minimum": 0,
+      "default": 4.0
+    },
+    "stop_distance": {
+      "type": "number",
+      "minimum": 0,
+      "default": 0.5
+    },
+    "agent_path": {
+      "type": "string",
+      "default": "NavigationAgent3D"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,228 @@
+{
+  "actions": [
+    "close_screen",
+    "tuning_filter",
+    "tuning_reset",
+    "tuning_select",
+    "tuning_value"
+  ],
+  "assets": [],
+  "bindings": [
+    "tuning.campaign",
+    "tuning.detail",
+    "tuning.list",
+    "tuning.message"
+  ],
+  "format": 1,
+  "initial_focus": "tuning/column/filter",
+  "kind": "compiled_screen",
+  "layer": 70,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "tuning/column/title",
+            "props": {
+              "text_key": "ui.tuning.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "campaign": "tuning.campaign"
+            },
+            "path": "tuning/column/campaign",
+            "props": {
+              "text_key": "ui.tuning.campaign"
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "on": {
+              "submitted": {
+                "action": "tuning_filter"
+              }
+            },
+            "path": "tuning/column/filter",
+            "props": {
+              "max_length": 80,
+              "placeholder_key": "ui.tuning.filter"
+            },
+            "type": "text_input"
+          },
+          {
+            "children": [
+              {
+                "bind": {
+                  "items": "tuning.list"
+                },
+                "layout": {
+                  "min_size": [
+                    400,
+                    170
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "tuning_select"
+                  }
+                },
+                "path": "tuning/column/row/keys",
+                "type": "item_list"
+              },
+              {
+                "bind": {
+                  "detail": "tuning.detail"
+                },
+                "layout": {
+                  "min_size": [
+                    300,
+                    170
+                  ]
+                },
+                "path": "tuning/column/row/detail",
+                "props": {
+                  "text_key": "ui.tuning.detail",
+                  "wrap": true
+                },
+                "style": {
+                  "color": "#e8e6df",
+                  "font_size": 18
+                },
+                "type": "label"
+              }
+            ],
+            "path": "tuning/column/row",
+            "props": {
+              "separation": 12
+            },
+            "type": "hbox"
+          },
+          {
+            "on": {
+              "submitted": {
+                "action": "tuning_value"
+              }
+            },
+            "path": "tuning/column/value",
+            "props": {
+              "max_length": 200,
+              "placeholder_key": "ui.tuning.value"
+            },
+            "type": "text_input"
+          },
+          {
+            "bind": {
+              "message": "tuning.message"
+            },
+            "layout": {
+              "min_size": [
+                700,
+                0
+              ]
+            },
+            "path": "tuning/column/message",
+            "props": {
+              "text_key": "ui.tuning.message",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "tuning_reset"
+                  }
+                },
+                "path": "tuning/column/buttons/reset",
+                "props": {
+                  "text_key": "ui.tuning.reset"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "tuning/column/buttons/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "tuning/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "tuning/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "tuning",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "tuning",
+  "source_hash": "5a068e5b062d033cee71790924206b8a14fed5b94036f5dc272268b966c6e233",
+  "text_keys": [
+    "ui.close",
+    "ui.tuning.campaign",
+    "ui.tuning.detail",
+    "ui.tuning.message",
+    "ui.tuning.reset",
+    "ui.tuning.title"
+  ],
+  "theme_id": "default"
+}

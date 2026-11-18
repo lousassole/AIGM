@@ -1,0 +1,581 @@
+{
+ "module_id": "street_items",
+ "kind": "items",
+ "format": 1,
+ "name": "Street gear",
+ "effects": "street_effects",
+ "description": "Guns, jackets, and implants for the neon street system: stock to prototype, plus one-off black-market pieces.",
+ "item_level": "1 + floor(distance/2) + depth*2",
+ "slots": [
+  "main_hand",
+  "body",
+  "head",
+  "implant",
+  "bag"
+ ],
+ "tiers": [
+  {
+   "id": "stock",
+   "name": "Stock",
+   "color": "#b0b0b0",
+   "quality": 1.0,
+   "rarity": 400,
+   "min_level": 1,
+   "name_format": "{base}"
+  },
+  {
+   "id": "tuned",
+   "name": "Tuned",
+   "color": "#7fe0c0",
+   "quality": 1.2,
+   "rarity": 150,
+   "min_level": 1,
+   "name_format": "Tuned {base}",
+   "value": 1.5
+  },
+  {
+   "id": "custom",
+   "name": "Custom",
+   "color": "#4fa8ff",
+   "quality": 1.0,
+   "rarity": 120,
+   "min_level": 2,
+   "affixes": [
+    1,
+    2
+   ],
+   "prefixes": 1,
+   "suffixes": 1,
+   "name_format": "{prefix} {base} {suffix}",
+   "value": 2.0
+  },
+  {
+   "id": "military",
+   "name": "Military",
+   "color": "#c070ff",
+   "quality": 1.4,
+   "rarity": 30,
+   "min_level": 6,
+   "name_format": "Mil-spec {base}",
+   "value": 3.0
+  },
+  {
+   "id": "prototype",
+   "name": "Prototype",
+   "color": "#ff5fa0",
+   "quality": 1.1,
+   "rarity": 20,
+   "min_level": 6,
+   "affixes": [
+    3,
+    4
+   ],
+   "prefixes": 2,
+   "suffixes": 2,
+   "name_format": "{rare}",
+   "value": 5.0
+  },
+  {
+   "id": "black_market",
+   "name": "Black market",
+   "color": "#ffb030",
+   "quality": 1.0,
+   "rarity": 5,
+   "min_level": 5,
+   "unique": true,
+   "fallback": "prototype",
+   "name_format": "{unique}",
+   "value": 8.0
+  }
+ ],
+ "bases": [
+  {
+   "id": "pistol",
+   "name": "Pistol",
+   "kind": "weapon",
+   "slot": "main_hand",
+   "level": 1,
+   "weight": 1.2,
+   "value": 150,
+   "rarity": 100,
+   "durability": 40,
+   "modifiers": {
+    "combat.attack_power": {
+     "add": 5
+    }
+   },
+   "art": "item.street.pistol"
+  },
+  {
+   "id": "smg",
+   "name": "SMG",
+   "kind": "weapon",
+   "slot": "main_hand",
+   "level": 3,
+   "weight": 2.5,
+   "value": 400,
+   "rarity": 100,
+   "durability": 45,
+   "modifiers": {
+    "combat.attack_power": {
+     "add": 8
+    }
+   },
+   "art": "item.street.smg"
+  },
+  {
+   "id": "mono_blade",
+   "name": "Mono-blade",
+   "kind": "weapon",
+   "slot": "main_hand",
+   "level": 4,
+   "weight": 1.0,
+   "value": 600,
+   "rarity": 100,
+   "durability": 35,
+   "modifiers": {
+    "combat.attack_power": {
+     "add": 9
+    }
+   },
+   "art": "item.street.mono_blade"
+  },
+  {
+   "id": "armor_jacket",
+   "name": "Armor Jacket",
+   "kind": "armor",
+   "slot": "body",
+   "level": 1,
+   "weight": 3.0,
+   "value": 200,
+   "rarity": 100,
+   "durability": 40,
+   "modifiers": {
+    "health.armor": {
+     "add": 2
+    }
+   },
+   "art": "item.street.armor_jacket"
+  },
+  {
+   "id": "tactical_vest",
+   "name": "Tactical Vest",
+   "kind": "armor",
+   "slot": "body",
+   "level": 5,
+   "weight": 6.0,
+   "value": 700,
+   "rarity": 100,
+   "durability": 60,
+   "modifiers": {
+    "health.armor": {
+     "add": 4
+    }
+   },
+   "art": "item.street.tactical_vest"
+  },
+  {
+   "id": "helmet",
+   "name": "Helmet",
+   "kind": "armor",
+   "slot": "head",
+   "level": 2,
+   "weight": 2.0,
+   "value": 150,
+   "rarity": 100,
+   "durability": 40,
+   "modifiers": {
+    "health.armor": {
+     "add": 2
+    }
+   },
+   "art": "item.street.helmet"
+  },
+  {
+   "id": "neural_chip",
+   "name": "Neural Chip",
+   "kind": "implant",
+   "slot": "implant",
+   "level": 1,
+   "weight": 0.0,
+   "value": 500,
+   "rarity": 100,
+   "tiers": [
+    "custom",
+    "prototype",
+    "black_market"
+   ],
+   "art": "item.street.neural_chip"
+  },
+  {
+   "id": "stim_pack",
+   "name": "Stim Pack",
+   "kind": "consumable",
+   "slot": "",
+   "level": 1,
+   "weight": 0.2,
+   "value": 50,
+   "rarity": 100,
+   "tiers": [
+    "stock"
+   ],
+   "stack": true,
+   "use": {
+    "effect": "stim",
+    "value": 30
+   },
+   "art": "item.street.stim_pack"
+  },
+  {
+   "id": "scanner_chip",
+   "name": "Scanner Chip",
+   "kind": "consumable",
+   "slot": "",
+   "level": 1,
+   "weight": 0.1,
+   "value": 80,
+   "rarity": 40,
+   "tiers": [
+    "stock"
+   ],
+   "stack": true,
+   "use": {
+    "effect": "identify",
+    "value": 1,
+    "target": "item"
+   },
+   "art": "item.street.scanner_chip"
+  },
+  {
+   "id": "tool_kit",
+   "name": "Tool Kit",
+   "kind": "consumable",
+   "slot": "",
+   "level": 1,
+   "weight": 1.0,
+   "value": 60,
+   "rarity": 40,
+   "tiers": [
+    "stock"
+   ],
+   "stack": true,
+   "art": "item.street.tool_kit"
+  },
+  {
+   "id": "duffel_bag",
+   "name": "Duffel Bag",
+   "kind": "bag",
+   "slot": "bag",
+   "level": 1,
+   "weight": 1.0,
+   "value": 20,
+   "rarity": 40,
+   "tiers": [
+    "stock"
+   ],
+   "bag": [
+    20,
+    8
+   ],
+   "art": "item.street.duffel_bag"
+  }
+ ],
+ "affixes": [
+  {
+   "id": "hot",
+   "type": "prefix",
+   "name": "Hot",
+   "effect": "boost_damage",
+   "level": 1,
+   "value": [
+    1,
+    3
+   ],
+   "kinds": [
+    "weapon"
+   ],
+   "group": "damage",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "tuned_up",
+   "type": "prefix",
+   "name": "Overtuned",
+   "effect": "boost_damage",
+   "level": 6,
+   "value": [
+    4,
+    7
+   ],
+   "kinds": [
+    "weapon"
+   ],
+   "group": "damage",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "tasered",
+   "type": "prefix",
+   "name": "Tasered",
+   "effect": "shock_damage",
+   "level": 2,
+   "value": [
+    2,
+    5
+   ],
+   "kinds": [
+    "weapon"
+   ],
+   "group": "shock",
+   "rarity": 100,
+   "trigger": "on_hit"
+  },
+  {
+   "id": "burning",
+   "type": "prefix",
+   "name": "Burning",
+   "effect": "incendiary",
+   "level": 4,
+   "value": [
+    3,
+    6
+   ],
+   "kinds": [
+    "weapon"
+   ],
+   "group": "fire",
+   "rarity": 100,
+   "trigger": "on_hit"
+  },
+  {
+   "id": "plated",
+   "type": "prefix",
+   "name": "Plated",
+   "effect": "plating",
+   "level": 1,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "armor"
+   ],
+   "group": "armor",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "hardened",
+   "type": "prefix",
+   "name": "Hardened",
+   "effect": "plating",
+   "level": 6,
+   "value": [
+    3,
+    5
+   ],
+   "kinds": [
+    "armor"
+   ],
+   "group": "armor",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "self_fixing",
+   "type": "prefix",
+   "name": "Self-fixing",
+   "effect": "unbreakable",
+   "level": 8,
+   "value": [
+    1,
+    1
+   ],
+   "kinds": [
+    "weapon",
+    "armor"
+   ],
+   "group": "durability",
+   "rarity": 15,
+   "trigger": "equipped"
+  },
+  {
+   "id": "with_wired_reflexes",
+   "type": "suffix",
+   "name": "with Wired Reflexes",
+   "effect": "boost_reflexes",
+   "level": 1,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "weapon",
+    "implant"
+   ],
+   "group": "reflexes",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "with_muscle_weave",
+   "type": "suffix",
+   "name": "with Muscle Weave",
+   "effect": "boost_body",
+   "level": 1,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "armor",
+    "implant"
+   ],
+   "group": "body",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "with_tech_suite",
+   "type": "suffix",
+   "name": "with Tech Suite",
+   "effect": "boost_tech",
+   "level": 1,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "implant"
+   ],
+   "group": "tech",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "with_overclock",
+   "type": "suffix",
+   "name": "with Overclock",
+   "effect": "boost_speed",
+   "level": 3,
+   "value": [
+    5,
+    10
+   ],
+   "kinds": [
+    "armor",
+    "implant"
+   ],
+   "group": "speed",
+   "rarity": 100,
+   "trigger": "equipped"
+  },
+  {
+   "id": "with_nanites",
+   "type": "suffix",
+   "name": "with Nanites",
+   "effect": "nanorepair",
+   "level": 4,
+   "value": [
+    1,
+    2
+   ],
+   "kinds": [
+    "armor",
+    "implant"
+   ],
+   "group": "repair",
+   "rarity": 50,
+   "trigger": "equipped"
+  }
+ ],
+ "uniques": [
+  {
+   "id": "widowmaker",
+   "name": "Widowmaker",
+   "base": "smg",
+   "level": 5,
+   "rarity": 100,
+   "affixes": [
+    {
+     "effect": "shock_damage",
+     "trigger": "on_hit",
+     "value": [
+      4,
+      7
+     ]
+    },
+    {
+     "effect": "boost_damage",
+     "value": [
+      3,
+      5
+     ]
+    }
+   ]
+  }
+ ],
+ "rare_names": {
+  "first": [
+   "Ghost",
+   "Neon",
+   "Chrome",
+   "Static",
+   "Razor",
+   "Null",
+   "Vapor",
+   "Hex"
+  ],
+  "second": {
+   "weapon": [
+    "Kiss",
+    "Lullaby",
+    "Spitter",
+    "Debt"
+   ],
+   "armor": [
+    "Skin",
+    "Shell",
+    "Halo"
+   ],
+   "implant": [
+    "Dream",
+    "Echo",
+    "Daemon"
+   ]
+  }
+ },
+ "identification": {
+  "enabled": true,
+  "tiers": [
+   "custom",
+   "prototype",
+   "black_market"
+  ],
+  "knowledge": true,
+  "check": {
+   "skill": "tech",
+   "dc": "10 + floor(item_level/2)"
+  },
+  "name_format": "Unscanned {base}"
+ },
+ "durability": {
+  "enabled": true,
+  "kinds": [
+   "weapon",
+   "armor"
+  ],
+  "wear_chance": "max(0.02, 0.12 - tech*0.02)",
+  "loss": 1,
+  "repair": {
+   "kit": "tool_kit",
+   "check": {
+    "skill": "tech",
+    "dc": "8 + floor(item_level/2)"
+   },
+   "amount": "10 + tech*4"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "description": "The player's starting character sheet in the demo scenes. The GM edits it; progress is saved with the player. `kit` lists the items the player starts with ({base, count}).",
+ "system_id": "heroic_fantasy",
+ "archetype": "warrior",
+ "level": 1,
+ "attributes": {
+  "STR": 15,
+  "DEX": 13,
+  "CON": 14,
+  "INT": 10,
+  "WIS": 12,
+  "CHA": 8
+ },
+ "skills": {
+  "athletics": 1,
+  "perception": 1,
+  "destruction": 1,
+  "restoration": 1
+ },
+ "spells": [
+  "firebolt",
+  "mend_wounds"
+ ],
+ "kit": [
+  {
+   "base": "waterskin",
+   "count": 1
+  },
+  {
+   "base": "clean_water",
+   "count": 2
+  },
+  {
+   "base": "jerky",
+   "count": 3
+  },
+  {
+   "base": "tinderbox",
+   "count": 1
+  },
+  {
+   "base": "skinning_knife",
+   "count": 1
+  }
+ ]
+}

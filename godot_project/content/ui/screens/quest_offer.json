@@ -1,0 +1,94 @@
+{
+  "kind": "screen",
+  "id": "quest_offer",
+  "version": 1,
+  "theme": "default",
+  "layer": 66,
+  "modal": true,
+  "description": "A resident offers the player a quest: the pitch, the objectives, the reward, and any time limit.",
+  "initial_focus": "offer/column/buttons/accept",
+  "root": {
+    "id": "offer",
+    "type": "panel",
+    "props": {
+      "padding": 14
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 8
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.quest.offer_title"
+            },
+            "style": {
+              "variant": "title"
+            },
+            "bind": {
+              "title": "quests.offer.title"
+            }
+          },
+          {
+            "id": "text",
+            "type": "label",
+            "props": {
+              "text_key": "ui.quest.offer_text",
+              "wrap": true
+            },
+            "bind": {
+              "text": "quests.offer.text"
+            },
+            "layout": {
+              "min_size": [
+                520,
+                0
+              ]
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "accept",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.quest.accept"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "quest_accept"
+                  }
+                }
+              },
+              {
+                "id": "decline",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.quest.decline"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "quest_decline"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

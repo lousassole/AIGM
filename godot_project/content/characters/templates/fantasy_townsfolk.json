@@ -1,0 +1,82 @@
+{
+ "template_id": "fantasy_townsfolk",
+ "system_id": "heroic_fantasy",
+ "name": "Townsfolk",
+ "archetype": "commoner",
+ "description": "Someone who lives and works here: a trade, a family, opinions about the neighbors.",
+ "level": [
+  1,
+  2
+ ],
+ "skills": {
+  "pick": [
+   "crafting",
+   "persuasion",
+   "insight"
+  ],
+  "ranks": [
+   1,
+   2
+  ]
+ },
+ "appearance_tags": {
+  "allow": [
+   "fantasy"
+  ],
+  "block": []
+ },
+ "detail": {
+  "facets": {
+   "gregariousness": [
+    35,
+    85
+   ],
+   "bravery": [
+    10,
+    55
+   ]
+  },
+  "values": {
+   "family": [
+    10,
+    50
+   ],
+   "tradition": [
+    0,
+    45
+   ]
+  }
+ },
+ "names": {
+  "race": "human"
+ },
+ "blueprint_id": "townsperson",
+ "faction": "townsfolk",
+ "schedule": {
+  "routine": "resident"
+ },
+ "goals": [
+  "earn a living",
+  "keep the family safe",
+  "hear the news"
+ ],
+ "gear": [
+  "work clothes",
+  "belt knife",
+  "coin purse"
+ ],
+ "status": "submitted",
+ "author": "coding",
+ "approvals": {},
+ "global": null,
+ "history": [
+  {
+   "action": "drafted",
+   "by": "coding"
+  },
+  {
+   "action": "submitted",
+   "by": "coding"
+  }
+ ]
+}

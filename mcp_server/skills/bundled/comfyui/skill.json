@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "skill_id": "comfyui",
+  "name": "ComfyUI Creative Studio",
+  "version": "1.0.0-gm.1",
+  "description": "Operate local ComfyUI workflows for image, video, audio and related diffusion generation.",
+  "entrypoint": "SKILL.md",
+  "category": "creative",
+  "capabilities": ["image.generate", "image.edit", "image.texture", "image.sprite", "image.concept", "audio.music", "audio.sfx", "audio.voice", "model.3d"],
+  "tools": ["comfyui_status", "comfyui_get_node_info", "comfyui_submit_workflow", "comfyui_get_history"],
+  "dependencies": [{"id": "comfyui", "kind": "external_service", "optional": true}],
+  "upstream": {
+    "project": "Hermes Agent",
+    "repository": "https://github.com/NousResearch/hermes-agent",
+    "path": "optional-skills/creative/comfyui",
+    "version": "5.1.0",
+    "license": "MIT",
+    "authors": ["kshitijk4poor", "alt-glitch", "purzbeats"],
+    "adaptation": "Workflow concepts and operational guidance adapted for Godot Game Master; no upstream scripts bundled."
+  },
+  "trust": "first_party_adaptation",
+  "scripts_execute_automatically": false
+}

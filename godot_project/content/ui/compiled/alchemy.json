@@ -1,0 +1,299 @@
+{
+  "actions": [
+    "alchemy_brew",
+    "alchemy_clear",
+    "alchemy_coat",
+    "alchemy_drop",
+    "alchemy_eat",
+    "alchemy_pick",
+    "alchemy_poison",
+    "close_screen"
+  ],
+  "assets": [],
+  "bindings": [
+    "alchemy.chosen",
+    "alchemy.message",
+    "alchemy.poisons",
+    "alchemy.preview",
+    "alchemy.stock"
+  ],
+  "format": 1,
+  "initial_focus": "alchemy/column/row/stock",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "alchemy/column/title",
+            "props": {
+              "text_key": "ui.alchemy.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "bind": {
+                  "items": "alchemy.stock"
+                },
+                "layout": {
+                  "min_size": [
+                    330,
+                    190
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "alchemy_pick"
+                  }
+                },
+                "path": "alchemy/column/row/stock",
+                "type": "item_list"
+              },
+              {
+                "bind": {
+                  "items": "alchemy.chosen"
+                },
+                "layout": {
+                  "min_size": [
+                    230,
+                    190
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "alchemy_drop"
+                  }
+                },
+                "path": "alchemy/column/row/chosen",
+                "type": "item_list"
+              }
+            ],
+            "path": "alchemy/column/row",
+            "props": {
+              "separation": 10
+            },
+            "type": "hbox"
+          },
+          {
+            "bind": {
+              "preview": "alchemy.preview"
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            },
+            "path": "alchemy/column/preview",
+            "props": {
+              "text_key": "ui.alchemy.preview",
+              "wrap": true
+            },
+            "style": {
+              "color": "#e8e6df",
+              "font_size": 18
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "bind": {
+                  "items": "alchemy.poisons"
+                },
+                "layout": {
+                  "min_size": [
+                    330,
+                    80
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "alchemy_poison"
+                  }
+                },
+                "path": "alchemy/column/poisons_row/poisons",
+                "type": "item_list"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "alchemy_coat"
+                  }
+                },
+                "path": "alchemy/column/poisons_row/coat",
+                "props": {
+                  "text_key": "ui.alchemy.coat"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "alchemy/column/poisons_row",
+            "props": {
+              "separation": 10
+            },
+            "type": "hbox"
+          },
+          {
+            "bind": {
+              "message": "alchemy.message"
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            },
+            "path": "alchemy/column/message",
+            "props": {
+              "text_key": "ui.alchemy.message",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "alchemy_brew"
+                  }
+                },
+                "path": "alchemy/column/buttons/brew",
+                "props": {
+                  "text_key": "ui.alchemy.brew"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "alchemy_eat"
+                  }
+                },
+                "path": "alchemy/column/buttons/eat",
+                "props": {
+                  "text_key": "ui.alchemy.eat"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "alchemy_clear"
+                  }
+                },
+                "path": "alchemy/column/buttons/clear",
+                "props": {
+                  "text_key": "ui.alchemy.clear"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "alchemy/column/buttons/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "alchemy/column/buttons",
+            "props": {
+              "separation": 10
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "alchemy/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "alchemy",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "alchemy",
+  "source_hash": "06512b2d6f1c055d0740c1f2b5efdf3fed4f775a5792002f0b04e63c104f5ac4",
+  "text_keys": [
+    "ui.alchemy.brew",
+    "ui.alchemy.clear",
+    "ui.alchemy.coat",
+    "ui.alchemy.eat",
+    "ui.alchemy.message",
+    "ui.alchemy.preview",
+    "ui.alchemy.title",
+    "ui.close"
+  ],
+  "theme_id": "default"
+}

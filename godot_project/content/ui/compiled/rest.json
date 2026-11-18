@@ -1,0 +1,221 @@
+{
+  "actions": [
+    "close_screen",
+    "rest_full",
+    "rest_hour",
+    "rest_long",
+    "rest_short"
+  ],
+  "assets": [],
+  "bindings": [
+    "rest.message",
+    "rest.status"
+  ],
+  "format": 1,
+  "initial_focus": "rest/column/buttons/rest_long",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "rest/column/title",
+            "props": {
+              "text_key": "ui.rest.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "status": "rest.status"
+            },
+            "layout": {
+              "min_size": [
+                360,
+                60
+              ]
+            },
+            "path": "rest/column/status",
+            "props": {
+              "text_key": "ui.rest.status",
+              "wrap": true
+            },
+            "style": {
+              "color": "#e8e6df",
+              "font_size": 18
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "message": "rest.message"
+            },
+            "layout": {
+              "min_size": [
+                360,
+                0
+              ]
+            },
+            "path": "rest/column/message",
+            "props": {
+              "text_key": "ui.rest.message",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "rest_hour"
+                  }
+                },
+                "path": "rest/column/buttons/rest_hour",
+                "props": {
+                  "text_key": "ui.rest.1"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "rest_short"
+                  }
+                },
+                "path": "rest/column/buttons/rest_short",
+                "props": {
+                  "text_key": "ui.rest.4"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "rest_long"
+                  }
+                },
+                "path": "rest/column/buttons/rest_long",
+                "props": {
+                  "text_key": "ui.rest.8"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "rest_full"
+                  }
+                },
+                "path": "rest/column/buttons/rest_full",
+                "props": {
+                  "text_key": "ui.rest.full"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "rest/column/buttons/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "rest/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "rest/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "rest",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "rest",
+  "source_hash": "faa946e53c9bed6432956c8a4e0555e40cd6f7c69d37c6d5dc06a85963b79f15",
+  "text_keys": [
+    "ui.close",
+    "ui.rest.1",
+    "ui.rest.4",
+    "ui.rest.8",
+    "ui.rest.full",
+    "ui.rest.message",
+    "ui.rest.status",
+    "ui.rest.title"
+  ],
+  "theme_id": "default"
+}

@@ -1,0 +1,174 @@
+{
+  "actions": [
+    "close_screen",
+    "work_choose",
+    "work_do",
+    "work_stop"
+  ],
+  "assets": [],
+  "bindings": [
+    "work.options",
+    "work.status"
+  ],
+  "format": 1,
+  "initial_focus": "work/column/options",
+  "kind": "compiled_screen",
+  "layer": 60,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "work/column/title",
+            "props": {
+              "text_key": "ui.work.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "items": "work.options"
+            },
+            "layout": {
+              "min_size": [
+                560,
+                260
+              ]
+            },
+            "on": {
+              "selected": {
+                "action": "work_choose"
+              }
+            },
+            "path": "work/column/options",
+            "type": "item_list"
+          },
+          {
+            "bind": {
+              "status": "work.status"
+            },
+            "layout": {
+              "min_size": [
+                560,
+                0
+              ]
+            },
+            "path": "work/column/status",
+            "props": {
+              "text_key": "ui.work.status",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "work_do"
+                  }
+                },
+                "path": "work/column/buttons/do",
+                "props": {
+                  "text_key": "ui.work.do"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "work_stop"
+                  }
+                },
+                "path": "work/column/buttons/stop",
+                "props": {
+                  "text_key": "ui.work.stop"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "work/column/buttons/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "work/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "work/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "work",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "work",
+  "source_hash": "394a6763aa6d3aeff0be471932820885d7f6c52dea78b5f95d7411e4c9f2ceec",
+  "text_keys": [
+    "ui.close",
+    "ui.work.do",
+    "ui.work.status",
+    "ui.work.stop",
+    "ui.work.title"
+  ],
+  "theme_id": "default"
+}

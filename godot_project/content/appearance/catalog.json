@@ -1,0 +1,2808 @@
+{
+ "format": 1,
+ "description": "Parts, colors, and proportions for character appearances. Parts are drawn from shapes (or approved image assets) in avatar space: x right, y down, origin at the character's middle, about 46 units tall.",
+ "slots": [
+  {
+   "id": "legs",
+   "name": "Legs",
+   "group": "body"
+  },
+  {
+   "id": "body",
+   "name": "Body",
+   "group": "body",
+   "required": true
+  },
+  {
+   "id": "torso",
+   "name": "Top",
+   "group": "body"
+  },
+  {
+   "id": "eyes",
+   "name": "Eyes",
+   "group": "head",
+   "required": true
+  },
+  {
+   "id": "brows",
+   "name": "Brows",
+   "group": "head"
+  },
+  {
+   "id": "nose",
+   "name": "Nose",
+   "group": "head"
+  },
+  {
+   "id": "mouth",
+   "name": "Mouth",
+   "group": "head",
+   "required": true
+  },
+  {
+   "id": "facial_hair",
+   "name": "Facial hair",
+   "group": "head"
+  },
+  {
+   "id": "hair",
+   "name": "Hair",
+   "group": "head"
+  },
+  {
+   "id": "headwear",
+   "name": "Headwear",
+   "group": "head"
+  },
+  {
+   "id": "accessory",
+   "name": "Accessory",
+   "group": "head"
+  }
+ ],
+ "channels": {
+  "skin": {
+   "name": "Skin",
+   "palette": [
+    {
+     "id": "very dark",
+     "color": "#3b2a20"
+    },
+    {
+     "id": "dark",
+     "color": "#5a3d2b"
+    },
+    {
+     "id": "brown",
+     "color": "#7a5236"
+    },
+    {
+     "id": "olive",
+     "color": "#a57e52"
+    },
+    {
+     "id": "tan",
+     "color": "#c49566"
+    },
+    {
+     "id": "light",
+     "color": "#e0b592"
+    },
+    {
+     "id": "pale",
+     "color": "#f0d5bd"
+    },
+    {
+     "id": "ruddy",
+     "color": "#d99a80"
+    },
+    {
+     "id": "freckled",
+     "color": "#e6b999"
+    }
+   ]
+  },
+  "hair": {
+   "name": "Hair color",
+   "palette": [
+    {
+     "id": "black",
+     "color": "#17130f"
+    },
+    {
+     "id": "dark brown",
+     "color": "#2e2019"
+    },
+    {
+     "id": "brown",
+     "color": "#4f3524"
+    },
+    {
+     "id": "auburn",
+     "color": "#7a3b1e"
+    },
+    {
+     "id": "red",
+     "color": "#a8401c"
+    },
+    {
+     "id": "blond",
+     "color": "#d1ad5c"
+    },
+    {
+     "id": "ash",
+     "color": "#9a9184"
+    },
+    {
+     "id": "grey",
+     "color": "#8a8a8a"
+    },
+    {
+     "id": "white",
+     "color": "#e9e6df"
+    },
+    {
+     "id": "teal",
+     "color": "#1f8a86"
+    },
+    {
+     "id": "violet",
+     "color": "#7b4bb0"
+    }
+   ]
+  },
+  "eyes": {
+   "name": "Eye color",
+   "palette": [
+    {
+     "id": "dark brown",
+     "color": "#2a1a10"
+    },
+    {
+     "id": "brown",
+     "color": "#5a3a1e"
+    },
+    {
+     "id": "hazel",
+     "color": "#7a6a2e"
+    },
+    {
+     "id": "green",
+     "color": "#3f7a3a"
+    },
+    {
+     "id": "grey",
+     "color": "#77808a"
+    },
+    {
+     "id": "blue",
+     "color": "#3a6ea8"
+    },
+    {
+     "id": "amber",
+     "color": "#b9822a"
+    },
+    {
+     "id": "pale",
+     "color": "#b8c4cc"
+    }
+   ]
+  },
+  "primary": {
+   "name": "Clothing color",
+   "palette": [
+    {
+     "id": "undyed",
+     "color": "#b9ab8f"
+    },
+    {
+     "id": "brown",
+     "color": "#6b4a2e"
+    },
+    {
+     "id": "russet",
+     "color": "#8c3f24"
+    },
+    {
+     "id": "crimson",
+     "color": "#9c2330"
+    },
+    {
+     "id": "ochre",
+     "color": "#b98a2a"
+    },
+    {
+     "id": "forest",
+     "color": "#2f5a33"
+    },
+    {
+     "id": "teal",
+     "color": "#1f6f72"
+    },
+    {
+     "id": "navy",
+     "color": "#22315a"
+    },
+    {
+     "id": "slate",
+     "color": "#4a525c"
+    },
+    {
+     "id": "black",
+     "color": "#1c1c20"
+    },
+    {
+     "id": "violet",
+     "color": "#5b3a86"
+    },
+    {
+     "id": "white",
+     "color": "#e8e4da"
+    }
+   ],
+   "free": true
+  },
+  "secondary": {
+   "name": "Trim color",
+   "palette": [
+    {
+     "id": "undyed",
+     "color": "#b9ab8f"
+    },
+    {
+     "id": "brown",
+     "color": "#6b4a2e"
+    },
+    {
+     "id": "russet",
+     "color": "#8c3f24"
+    },
+    {
+     "id": "crimson",
+     "color": "#9c2330"
+    },
+    {
+     "id": "ochre",
+     "color": "#b98a2a"
+    },
+    {
+     "id": "forest",
+     "color": "#2f5a33"
+    },
+    {
+     "id": "teal",
+     "color": "#1f6f72"
+    },
+    {
+     "id": "navy",
+     "color": "#22315a"
+    },
+    {
+     "id": "slate",
+     "color": "#4a525c"
+    },
+    {
+     "id": "black",
+     "color": "#1c1c20"
+    },
+    {
+     "id": "violet",
+     "color": "#5b3a86"
+    },
+    {
+     "id": "white",
+     "color": "#e8e4da"
+    }
+   ],
+   "free": true
+  }
+ },
+ "morphs": [
+  {
+   "id": "height",
+   "name": "Height",
+   "min": 0.88,
+   "max": 1.12,
+   "default": 1.0,
+   "steps": 5,
+   "affects": "scale_y",
+   "blend_shape": "body_height",
+   "words": [
+    "very short",
+    "short",
+    "average height",
+    "tall",
+    "very tall"
+   ]
+  },
+  {
+   "id": "build",
+   "name": "Build",
+   "min": 0.84,
+   "max": 1.2,
+   "default": 1.0,
+   "steps": 5,
+   "affects": "scale_x",
+   "blend_shape": "body_width",
+   "words": [
+    "gaunt",
+    "lean",
+    "average",
+    "stocky",
+    "heavy"
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Head size",
+   "min": 0.9,
+   "max": 1.14,
+   "default": 1.0,
+   "steps": 5,
+   "affects": "head_scale",
+   "blend_shape": "head_size",
+   "words": []
+  }
+ ],
+ "trait_morphs": {
+  "height": {
+   "very short": 0.88,
+   "short": 0.94,
+   "average height": 1.0,
+   "tall": 1.06,
+   "very tall": 1.12
+  },
+  "build": {
+   "gaunt": 0.84,
+   "wiry": 0.9,
+   "lean": 0.93,
+   "average": 1.0,
+   "stocky": 1.1,
+   "broad": 1.14,
+   "heavy": 1.2
+  }
+ },
+ "head_pivot": [
+  0,
+  -12
+ ],
+ "tags": {
+  "fantasy": "Swords, watch houses, and market towns.",
+  "gothic": "Night courts, old houses, and candlelight.",
+  "street": "Neon streets, fixers, and chrome."
+ },
+ "parts": {
+  "body_slim": {
+   "slot": "body",
+   "name": "Slim",
+   "draw": [
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -9,
+       -4
+      ],
+      [
+       -7,
+       12
+      ],
+      [
+       0,
+       17
+      ],
+      [
+       7,
+       12
+      ],
+      [
+       9,
+       -4
+      ],
+      [
+       0,
+       -11
+      ]
+     ],
+     "channel": "skin",
+     "shade": 0.92
+    },
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      -2
+     ],
+     "to": [
+      -13,
+      9
+     ],
+     "width": 3.5,
+     "channel": "skin"
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      -2
+     ],
+     "to": [
+      13,
+      9
+     ],
+     "width": 3.5,
+     "channel": "skin"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      0,
+      -12
+     ],
+     "r": 8.5,
+     "channel": "skin"
+    }
+   ],
+   "matches": {
+    "build": [
+     "gaunt",
+     "wiry",
+     "lean"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "body_average": {
+   "slot": "body",
+   "name": "Average",
+   "draw": [
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -11,
+       -4
+      ],
+      [
+       -9,
+       12
+      ],
+      [
+       0,
+       17
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       11,
+       -4
+      ],
+      [
+       0,
+       -11
+      ]
+     ],
+     "channel": "skin",
+     "shade": 0.92
+    },
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      -2
+     ],
+     "to": [
+      -13,
+      9
+     ],
+     "width": 3.5,
+     "channel": "skin"
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      -2
+     ],
+     "to": [
+      13,
+      9
+     ],
+     "width": 3.5,
+     "channel": "skin"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      0,
+      -12
+     ],
+     "r": 8.5,
+     "channel": "skin"
+    }
+   ],
+   "matches": {
+    "build": [
+     "average"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "body_broad": {
+   "slot": "body",
+   "name": "Broad",
+   "draw": [
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -13,
+       -4
+      ],
+      [
+       -11,
+       12
+      ],
+      [
+       0,
+       17
+      ],
+      [
+       11,
+       12
+      ],
+      [
+       13,
+       -4
+      ],
+      [
+       0,
+       -11
+      ]
+     ],
+     "channel": "skin",
+     "shade": 0.92
+    },
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      -2
+     ],
+     "to": [
+      -13,
+      9
+     ],
+     "width": 3.5,
+     "channel": "skin"
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      -2
+     ],
+     "to": [
+      13,
+      9
+     ],
+     "width": 3.5,
+     "channel": "skin"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      0,
+      -12
+     ],
+     "r": 8.5,
+     "channel": "skin"
+    }
+   ],
+   "matches": {
+    "build": [
+     "stocky",
+     "broad",
+     "heavy"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "legs_trousers": {
+   "slot": "legs",
+   "name": "Trousers",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -4,
+      9
+     ],
+     "to": [
+      -6,
+      19
+     ],
+     "width": 4.5,
+     "channel": "secondary"
+    },
+    {
+     "shape": "line",
+     "from": [
+      4,
+      9
+     ],
+     "to": [
+      6,
+      19
+     ],
+     "width": 4.5,
+     "channel": "secondary"
+    }
+   ],
+   "describe": "trousers",
+   "matches": {
+    "dress": [
+     "uniform",
+     "dark and severe",
+     "worn finery",
+     "neat and plain",
+     "patched and practical",
+     "stained work clothes"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "legs_skirt": {
+   "slot": "legs",
+   "name": "Long skirt",
+   "tags": [
+    "fantasy",
+    "gothic"
+   ],
+   "draw": [
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -9,
+       8
+      ],
+      [
+       -12,
+       20
+      ],
+      [
+       12,
+       20
+      ],
+      [
+       9,
+       8
+      ]
+     ],
+     "channel": "secondary"
+    }
+   ],
+   "describe": "a long skirt",
+   "status": "approved",
+   "author": "coding"
+  },
+  "legs_shorts": {
+   "slot": "legs",
+   "name": "Shorts",
+   "tags": [
+    "street"
+   ],
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -4,
+      9
+     ],
+     "to": [
+      -5,
+      14
+     ],
+     "width": 5,
+     "channel": "secondary"
+    },
+    {
+     "shape": "line",
+     "from": [
+      4,
+      9
+     ],
+     "to": [
+      5,
+      14
+     ],
+     "width": 5,
+     "channel": "secondary"
+    },
+    {
+     "shape": "line",
+     "from": [
+      -5,
+      14
+     ],
+     "to": [
+      -6,
+      19
+     ],
+     "width": 3,
+     "channel": "skin"
+    },
+    {
+     "shape": "line",
+     "from": [
+      5,
+      14
+     ],
+     "to": [
+      6,
+      19
+     ],
+     "width": 3,
+     "channel": "skin"
+    }
+   ],
+   "describe": "shorts",
+   "status": "approved",
+   "author": "coding"
+  },
+  "torso_tunic": {
+   "slot": "torso",
+   "name": "Plain tunic",
+   "tags": [
+    "fantasy"
+   ],
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      -2
+     ],
+     "to": [
+      -11.363636363636363,
+      3
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.9
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      -2
+     ],
+     "to": [
+      11.363636363636363,
+      3
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.9
+    },
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -11,
+       -4
+      ],
+      [
+       -9,
+       12
+      ],
+      [
+       0,
+       16
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       11,
+       -4
+      ],
+      [
+       0,
+       -10
+      ]
+     ],
+     "channel": "primary"
+    }
+   ],
+   "describe": "a plain tunic",
+   "matches": {
+    "dress": [
+     "neat and plain",
+     "patched and practical"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "torso_patched": {
+   "slot": "torso",
+   "name": "Patched work shirt",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      -2
+     ],
+     "to": [
+      -12.727272727272727,
+      8
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.75
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      -2
+     ],
+     "to": [
+      12.727272727272727,
+      8
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.75
+    },
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -11,
+       -4
+      ],
+      [
+       -9,
+       12
+      ],
+      [
+       0,
+       16
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       11,
+       -4
+      ],
+      [
+       0,
+       -10
+      ]
+     ],
+     "channel": "primary",
+     "shade": 0.85
+    },
+    {
+     "shape": "rect",
+     "rect": [
+      -6,
+      2,
+      5,
+      5
+     ],
+     "channel": "secondary"
+    },
+    {
+     "shape": "rect",
+     "rect": [
+      2,
+      -3,
+      4,
+      4
+     ],
+     "channel": "secondary",
+     "shade": 0.8
+    }
+   ],
+   "describe": "a patched work shirt",
+   "matches": {
+    "dress": [
+     "stained work clothes",
+     "mismatched",
+     "patched and practical"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "torso_jerkin": {
+   "slot": "torso",
+   "name": "Leather jerkin",
+   "tags": [
+    "fantasy"
+   ],
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      -2
+     ],
+     "to": [
+      -12.727272727272727,
+      8
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.9
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      -2
+     ],
+     "to": [
+      12.727272727272727,
+      8
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.9
+    },
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -11,
+       -4
+      ],
+      [
+       -9,
+       12
+      ],
+      [
+       0,
+       16
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       11,
+       -4
+      ],
+      [
+       0,
+       -10
+      ]
+     ],
+     "channel": "primary"
+    },
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -7,
+       -5
+      ],
+      [
+       -6,
+       11
+      ],
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       -5
+      ],
+      [
+       0,
+       -9
+      ]
+     ],
+     "color": "#5a3b22"
+    },
+    {
+     "shape": "line",
+     "from": [
+      0,
+      -8
+     ],
+     "to": [
+      0,
+      11
+     ],
+     "width": 1.2,
+     "color": "#2e1d10"
+    }
+   ],
+   "describe": "a leather jerkin",
+   "matches": {
+    "dress": [
+     "dark and severe",
+     "patched and practical"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "torso_tabard": {
+   "slot": "torso",
+   "name": "Watch tabard",
+   "tags": [
+    "fantasy"
+   ],
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      -2
+     ],
+     "to": [
+      -12.727272727272727,
+      8
+     ],
+     "width": 4.4,
+     "color": "#62686f"
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      -2
+     ],
+     "to": [
+      12.727272727272727,
+      8
+     ],
+     "width": 4.4,
+     "color": "#62686f"
+    },
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -11,
+       -4
+      ],
+      [
+       -9,
+       12
+      ],
+      [
+       0,
+       16
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       11,
+       -4
+      ],
+      [
+       0,
+       -10
+      ]
+     ],
+     "color": "#6f757c"
+    },
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -6,
+       -6
+      ],
+      [
+       -6,
+       13
+      ],
+      [
+       6,
+       13
+      ],
+      [
+       6,
+       -6
+      ]
+     ],
+     "channel": "primary"
+    },
+    {
+     "shape": "rect",
+     "rect": [
+      -2,
+      0,
+      4,
+      5
+     ],
+     "channel": "secondary"
+    }
+   ],
+   "describe": "a watch tabard over mail",
+   "matches": {
+    "dress": [
+     "uniform"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "torso_finery": {
+   "slot": "torso",
+   "name": "Embroidered coat",
+   "tags": [
+    "fantasy",
+    "gothic"
+   ],
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      -2
+     ],
+     "to": [
+      -13.0,
+      9
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.9
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      -2
+     ],
+     "to": [
+      13.0,
+      9
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.9
+    },
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -11,
+       -4
+      ],
+      [
+       -9,
+       12
+      ],
+      [
+       0,
+       16
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       11,
+       -4
+      ],
+      [
+       0,
+       -10
+      ]
+     ],
+     "channel": "primary"
+    },
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      -4
+     ],
+     "to": [
+      -8,
+      12
+     ],
+     "width": 1.6,
+     "channel": "secondary"
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      -4
+     ],
+     "to": [
+      8,
+      12
+     ],
+     "width": 1.6,
+     "channel": "secondary"
+    },
+    {
+     "shape": "line",
+     "from": [
+      0,
+      -9
+     ],
+     "to": [
+      0,
+      15
+     ],
+     "width": 1.6,
+     "channel": "secondary"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      0,
+      -2
+     ],
+     "r": 1.3,
+     "color": "#e3c35a"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      0,
+      4
+     ],
+     "r": 1.3,
+     "color": "#e3c35a"
+    }
+   ],
+   "describe": "an embroidered coat",
+   "matches": {
+    "dress": [
+     "worn finery",
+     "flashy and loud"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "torso_robe": {
+   "slot": "torso",
+   "name": "Robe",
+   "tags": [
+    "fantasy",
+    "gothic"
+   ],
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      -2
+     ],
+     "to": [
+      -13.0,
+      9
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.88
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      -2
+     ],
+     "to": [
+      13.0,
+      9
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.88
+    },
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -11,
+       -4
+      ],
+      [
+       -12,
+       19
+      ],
+      [
+       12,
+       19
+      ],
+      [
+       11,
+       -4
+      ],
+      [
+       0,
+       -10
+      ]
+     ],
+     "channel": "primary"
+    },
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      6
+     ],
+     "to": [
+      10,
+      6
+     ],
+     "width": 1.8,
+     "channel": "secondary"
+    }
+   ],
+   "describe": "a long robe",
+   "matches": {
+    "dress": [
+     "dark and severe",
+     "neat and plain"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "torso_jacket": {
+   "slot": "torso",
+   "name": "Street jacket",
+   "tags": [
+    "street"
+   ],
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -10,
+      -2
+     ],
+     "to": [
+      -13.0,
+      9
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.9
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      -2
+     ],
+     "to": [
+      13.0,
+      9
+     ],
+     "width": 4.4,
+     "channel": "primary",
+     "shade": 0.9
+    },
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -11,
+       -4
+      ],
+      [
+       -9,
+       12
+      ],
+      [
+       0,
+       16
+      ],
+      [
+       9,
+       12
+      ],
+      [
+       11,
+       -4
+      ],
+      [
+       0,
+       -10
+      ]
+     ],
+     "channel": "primary"
+    },
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -3,
+       -8
+      ],
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       -8
+      ]
+     ],
+     "channel": "secondary"
+    },
+    {
+     "shape": "line",
+     "from": [
+      -11,
+      -3
+     ],
+     "to": [
+      -9,
+      11
+     ],
+     "width": 1.5,
+     "color": "#d8d8d8"
+    }
+   ],
+   "describe": "a street jacket",
+   "matches": {
+    "dress": [
+     "flashy and loud",
+     "mismatched"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "eyes_round": {
+   "slot": "eyes",
+   "name": "Round",
+   "draw": [
+    {
+     "shape": "circle",
+     "at": [
+      -3,
+      -13
+     ],
+     "r": 1.5,
+     "color": "#f4f1ea"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      3,
+      -13
+     ],
+     "r": 1.5,
+     "color": "#f4f1ea"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      -3,
+      -13
+     ],
+     "r": 0.9,
+     "channel": "eyes"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      3,
+      -13
+     ],
+     "r": 0.9,
+     "channel": "eyes"
+    }
+   ],
+   "status": "approved",
+   "author": "coding"
+  },
+  "eyes_narrow": {
+   "slot": "eyes",
+   "name": "Narrow",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -4.5,
+      -13
+     ],
+     "to": [
+      -1.5,
+      -13
+     ],
+     "width": 1.3,
+     "channel": "eyes"
+    },
+    {
+     "shape": "line",
+     "from": [
+      1.5,
+      -13
+     ],
+     "to": [
+      4.5,
+      -13
+     ],
+     "width": 1.3,
+     "channel": "eyes"
+    }
+   ],
+   "describe": "narrow eyes",
+   "status": "approved",
+   "author": "coding"
+  },
+  "eyes_wide": {
+   "slot": "eyes",
+   "name": "Wide",
+   "draw": [
+    {
+     "shape": "circle",
+     "at": [
+      -3.2,
+      -13
+     ],
+     "r": 2.0,
+     "color": "#f4f1ea"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      3.2,
+      -13
+     ],
+     "r": 2.0,
+     "color": "#f4f1ea"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      -3.2,
+      -13
+     ],
+     "r": 1.1,
+     "channel": "eyes"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      3.2,
+      -13
+     ],
+     "r": 1.1,
+     "channel": "eyes"
+    }
+   ],
+   "describe": "wide eyes",
+   "status": "approved",
+   "author": "coding"
+  },
+  "eyes_tired": {
+   "slot": "eyes",
+   "name": "Tired",
+   "draw": [
+    {
+     "shape": "circle",
+     "at": [
+      -3,
+      -13
+     ],
+     "r": 1.4,
+     "color": "#f4f1ea"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      3,
+      -13
+     ],
+     "r": 1.4,
+     "color": "#f4f1ea"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      -3,
+      -12.7
+     ],
+     "r": 0.9,
+     "channel": "eyes"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      3,
+      -12.7
+     ],
+     "r": 0.9,
+     "channel": "eyes"
+    },
+    {
+     "shape": "line",
+     "from": [
+      -4.6,
+      -14.2
+     ],
+     "to": [
+      -1.4,
+      -14.2
+     ],
+     "width": 1.1,
+     "channel": "skin",
+     "shade": 0.75
+    },
+    {
+     "shape": "line",
+     "from": [
+      1.4,
+      -14.2
+     ],
+     "to": [
+      4.6,
+      -14.2
+     ],
+     "width": 1.1,
+     "channel": "skin",
+     "shade": 0.75
+    }
+   ],
+   "describe": "tired eyes",
+   "status": "approved",
+   "author": "coding"
+  },
+  "brows_straight": {
+   "slot": "brows",
+   "name": "Straight",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -4.8,
+      -15.6
+     ],
+     "to": [
+      -1.4,
+      -15.6
+     ],
+     "width": 1.0,
+     "channel": "hair"
+    },
+    {
+     "shape": "line",
+     "from": [
+      1.4,
+      -15.6
+     ],
+     "to": [
+      4.8,
+      -15.6
+     ],
+     "width": 1.0,
+     "channel": "hair"
+    }
+   ],
+   "status": "approved",
+   "author": "coding"
+  },
+  "brows_heavy": {
+   "slot": "brows",
+   "name": "Heavy",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -5,
+      -15.8
+     ],
+     "to": [
+      -1.2,
+      -15.2
+     ],
+     "width": 1.9,
+     "channel": "hair"
+    },
+    {
+     "shape": "line",
+     "from": [
+      1.2,
+      -15.2
+     ],
+     "to": [
+      5,
+      -15.8
+     ],
+     "width": 1.9,
+     "channel": "hair"
+    }
+   ],
+   "describe": "heavy brows",
+   "status": "approved",
+   "author": "coding"
+  },
+  "brows_arched": {
+   "slot": "brows",
+   "name": "Arched",
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      -3,
+      -14.6
+     ],
+     "r": 2.2,
+     "from": 200,
+     "to": 340,
+     "width": 0.9,
+     "channel": "hair"
+    },
+    {
+     "shape": "arc",
+     "at": [
+      3,
+      -14.6
+     ],
+     "r": 2.2,
+     "from": 200,
+     "to": 340,
+     "width": 0.9,
+     "channel": "hair"
+    }
+   ],
+   "describe": "arched brows",
+   "status": "approved",
+   "author": "coding"
+  },
+  "nose_small": {
+   "slot": "nose",
+   "name": "Small",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      0,
+      -12.2
+     ],
+     "to": [
+      0,
+      -10.8
+     ],
+     "width": 1.0,
+     "channel": "skin",
+     "shade": 0.78
+    }
+   ],
+   "status": "approved",
+   "author": "coding"
+  },
+  "nose_broad": {
+   "slot": "nose",
+   "name": "Broad",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -1.2,
+      -10.6
+     ],
+     "to": [
+      1.2,
+      -10.6
+     ],
+     "width": 1.4,
+     "channel": "skin",
+     "shade": 0.75
+    }
+   ],
+   "describe": "a broad nose",
+   "status": "approved",
+   "author": "coding"
+  },
+  "nose_crooked": {
+   "slot": "nose",
+   "name": "Crooked",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      0,
+      -12.6
+     ],
+     "to": [
+      0.9,
+      -11.4
+     ],
+     "width": 1.0,
+     "channel": "skin",
+     "shade": 0.72
+    },
+    {
+     "shape": "line",
+     "from": [
+      0.9,
+      -11.4
+     ],
+     "to": [
+      -0.2,
+      -10.4
+     ],
+     "width": 1.0,
+     "channel": "skin",
+     "shade": 0.72
+    }
+   ],
+   "describe": "a crooked nose",
+   "matches": {
+    "marks": [
+     "a crooked nose"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "mouth_neutral": {
+   "slot": "mouth",
+   "name": "Neutral",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -2,
+      -8.4
+     ],
+     "to": [
+      2,
+      -8.4
+     ],
+     "width": 1.0,
+     "color": "#7a3a34"
+    }
+   ],
+   "status": "approved",
+   "author": "coding"
+  },
+  "mouth_smile": {
+   "slot": "mouth",
+   "name": "Smile",
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      0,
+      -9.6
+     ],
+     "r": 2.4,
+     "from": 30,
+     "to": 150,
+     "width": 1.0,
+     "color": "#7a3a34"
+    }
+   ],
+   "describe": "an easy smile",
+   "status": "approved",
+   "author": "coding"
+  },
+  "mouth_frown": {
+   "slot": "mouth",
+   "name": "Frown",
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      0,
+      -6.6
+     ],
+     "r": 2.4,
+     "from": 210,
+     "to": 330,
+     "width": 1.0,
+     "color": "#7a3a34"
+    }
+   ],
+   "describe": "a set frown",
+   "status": "approved",
+   "author": "coding"
+  },
+  "mouth_gold_tooth": {
+   "slot": "mouth",
+   "name": "Grin with a gold tooth",
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      0,
+      -9.6
+     ],
+     "r": 2.6,
+     "from": 25,
+     "to": 155,
+     "width": 1.6,
+     "color": "#f1ece2"
+    },
+    {
+     "shape": "rect",
+     "rect": [
+      0.4,
+      -8.2,
+      1.0,
+      1.1
+     ],
+     "color": "#e3b93a"
+    }
+   ],
+   "describe": "a grin with a gold tooth",
+   "matches": {
+    "marks": [
+     "a gold tooth"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "beard_stubble": {
+   "slot": "facial_hair",
+   "name": "Stubble",
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      0,
+      -11
+     ],
+     "r": 7.4,
+     "from": 25,
+     "to": 155,
+     "width": 2.0,
+     "channel": "hair",
+     "alpha": 0.45
+    }
+   ],
+   "describe": "stubble",
+   "status": "approved",
+   "author": "coding"
+  },
+  "beard_full": {
+   "slot": "facial_hair",
+   "name": "Full beard",
+   "draw": [
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -7,
+       -10
+      ],
+      [
+       -5.5,
+       -4.5
+      ],
+      [
+       0,
+       -2.2
+      ],
+      [
+       5.5,
+       -4.5
+      ],
+      [
+       7,
+       -10
+      ],
+      [
+       3,
+       -7
+      ],
+      [
+       -3,
+       -7
+      ]
+     ],
+     "channel": "hair"
+    }
+   ],
+   "describe": "a full beard",
+   "status": "approved",
+   "author": "coding"
+  },
+  "beard_moustache": {
+   "slot": "facial_hair",
+   "name": "Moustache",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -3.2,
+      -9.6
+     ],
+     "to": [
+      3.2,
+      -9.6
+     ],
+     "width": 1.7,
+     "channel": "hair"
+    }
+   ],
+   "describe": "a moustache",
+   "status": "approved",
+   "author": "coding"
+  },
+  "hair_cropped": {
+   "slot": "hair",
+   "name": "Close-cropped",
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      0,
+      -13.5
+     ],
+     "r": 8.4,
+     "from": 180,
+     "to": 360,
+     "width": 3.2,
+     "channel": "hair"
+    }
+   ],
+   "describe": "close-cropped hair",
+   "matches": {
+    "hair": [
+     "close-cropped",
+     "thinning"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "hair_shoulder": {
+   "slot": "hair",
+   "name": "Shoulder-length",
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      0,
+      -13.5
+     ],
+     "r": 8.8,
+     "from": 170,
+     "to": 370,
+     "width": 4.2,
+     "channel": "hair"
+    },
+    {
+     "shape": "line",
+     "from": [
+      -8.6,
+      -12
+     ],
+     "to": [
+      -8.2,
+      -3
+     ],
+     "width": 3.2,
+     "channel": "hair"
+    },
+    {
+     "shape": "line",
+     "from": [
+      8.6,
+      -12
+     ],
+     "to": [
+      8.2,
+      -3
+     ],
+     "width": 3.2,
+     "channel": "hair"
+    }
+   ],
+   "describe": "shoulder-length hair",
+   "matches": {
+    "hair": [
+     "shoulder-length"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "hair_braid": {
+   "slot": "hair",
+   "name": "Long braid",
+   "tags": [
+    "fantasy",
+    "gothic"
+   ],
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      0,
+      -13.5
+     ],
+     "r": 8.8,
+     "from": 175,
+     "to": 365,
+     "width": 4.0,
+     "channel": "hair"
+    },
+    {
+     "shape": "line",
+     "from": [
+      7.6,
+      -9
+     ],
+     "to": [
+      10,
+      2
+     ],
+     "width": 3.0,
+     "channel": "hair"
+    },
+    {
+     "shape": "line",
+     "from": [
+      10,
+      2
+     ],
+     "to": [
+      9,
+      9
+     ],
+     "width": 2.4,
+     "channel": "hair",
+     "shade": 0.85
+    },
+    {
+     "shape": "circle",
+     "at": [
+      9,
+      9.6
+     ],
+     "r": 1.3,
+     "channel": "secondary"
+    }
+   ],
+   "describe": "a long braid",
+   "matches": {
+    "hair": [
+     "long and braided"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "hair_wild": {
+   "slot": "hair",
+   "name": "Wild",
+   "draw": [
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -10,
+       -12
+      ],
+      [
+       -11,
+       -19
+      ],
+      [
+       -7,
+       -17
+      ],
+      [
+       -5,
+       -23
+      ],
+      [
+       -1,
+       -19
+      ],
+      [
+       3,
+       -24
+      ],
+      [
+       5,
+       -18
+      ],
+      [
+       10,
+       -21
+      ],
+      [
+       9.5,
+       -12
+      ],
+      [
+       6,
+       -16
+      ],
+      [
+       0,
+       -17.5
+      ],
+      [
+       -6,
+       -16
+      ]
+     ],
+     "channel": "hair"
+    }
+   ],
+   "describe": "wild, tangled hair",
+   "matches": {
+    "hair": [
+     "wild and tangled",
+     "dyed bright"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "hair_tied": {
+   "slot": "hair",
+   "name": "Tied back",
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      0,
+      -13.5
+     ],
+     "r": 8.6,
+     "from": 180,
+     "to": 360,
+     "width": 3.6,
+     "channel": "hair"
+    },
+    {
+     "shape": "circle",
+     "at": [
+      0,
+      -22.5
+     ],
+     "r": 2.8,
+     "channel": "hair"
+    }
+   ],
+   "describe": "hair tied back",
+   "matches": {
+    "hair": [
+     "tied back"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "hair_crest": {
+   "slot": "hair",
+   "name": "Crest",
+   "tags": [
+    "street"
+   ],
+   "draw": [
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -2,
+       -19
+      ],
+      [
+       -1.5,
+       -25
+      ],
+      [
+       0,
+       -27
+      ],
+      [
+       1.5,
+       -25
+      ],
+      [
+       2,
+       -19
+      ]
+     ],
+     "channel": "hair"
+    }
+   ],
+   "describe": "a tall crest of hair",
+   "matches": {
+    "hair": [
+     "dyed bright"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "head_helm": {
+   "slot": "headwear",
+   "name": "Watch helm",
+   "tags": [
+    "fantasy"
+   ],
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      0,
+      -14
+     ],
+     "r": 9.2,
+     "from": 180,
+     "to": 360,
+     "width": 4.6,
+     "color": "#70767e"
+    },
+    {
+     "shape": "rect",
+     "rect": [
+      -10.5,
+      -15.2,
+      21,
+      2.6
+     ],
+     "color": "#565b62"
+    },
+    {
+     "shape": "rect",
+     "rect": [
+      -0.9,
+      -15,
+      1.8,
+      5.5
+     ],
+     "color": "#565b62"
+    }
+   ],
+   "describe": "a steel helm",
+   "matches": {
+    "dress": [
+     "uniform"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "head_hood": {
+   "slot": "headwear",
+   "name": "Hood",
+   "tags": [
+    "fantasy",
+    "gothic"
+   ],
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      0,
+      -12.5
+     ],
+     "r": 9.8,
+     "from": 150,
+     "to": 390,
+     "width": 4.2,
+     "channel": "primary",
+     "shade": 0.8
+    }
+   ],
+   "describe": "a deep hood",
+   "matches": {
+    "dress": [
+     "dark and severe"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "head_wide_hat": {
+   "slot": "headwear",
+   "name": "Wide hat",
+   "tags": [
+    "fantasy",
+    "gothic"
+   ],
+   "draw": [
+    {
+     "shape": "rect",
+     "rect": [
+      -13,
+      -19.6,
+      26,
+      2.4
+     ],
+     "channel": "secondary"
+    },
+    {
+     "shape": "polygon",
+     "points": [
+      [
+       -6.5,
+       -19.6
+      ],
+      [
+       -5.5,
+       -25.5
+      ],
+      [
+       5.5,
+       -25.5
+      ],
+      [
+       6.5,
+       -19.6
+      ]
+     ],
+     "channel": "secondary"
+    }
+   ],
+   "describe": "a wide-brimmed hat",
+   "status": "approved",
+   "author": "coding"
+  },
+  "head_bandana": {
+   "slot": "headwear",
+   "name": "Bandana",
+   "tags": [
+    "fantasy",
+    "street"
+   ],
+   "draw": [
+    {
+     "shape": "arc",
+     "at": [
+      0,
+      -13.5
+     ],
+     "r": 8.7,
+     "from": 195,
+     "to": 345,
+     "width": 3.2,
+     "channel": "secondary"
+    },
+    {
+     "shape": "line",
+     "from": [
+      8,
+      -14.5
+     ],
+     "to": [
+      11.5,
+      -11
+     ],
+     "width": 1.8,
+     "channel": "secondary"
+    }
+   ],
+   "describe": "a bandana",
+   "status": "approved",
+   "author": "coding"
+  },
+  "acc_scar": {
+   "slot": "accessory",
+   "name": "Cheek scar",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      3.6,
+      -12.2
+     ],
+     "to": [
+      6.2,
+      -8.6
+     ],
+     "width": 1.0,
+     "color": "#b56a6a"
+    }
+   ],
+   "describe": "a scar across one cheek",
+   "matches": {
+    "marks": [
+     "a scar across one cheek"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "acc_eyepatch": {
+   "slot": "accessory",
+   "name": "Eyepatch",
+   "draw": [
+    {
+     "shape": "circle",
+     "at": [
+      3,
+      -13
+     ],
+     "r": 2.3,
+     "color": "#17171a"
+    },
+    {
+     "shape": "line",
+     "from": [
+      -8,
+      -16.5
+     ],
+     "to": [
+      8,
+      -11.5
+     ],
+     "width": 0.9,
+     "color": "#17171a"
+    }
+   ],
+   "describe": "an eyepatch",
+   "status": "approved",
+   "author": "coding"
+  },
+  "acc_neck_tattoo": {
+   "slot": "accessory",
+   "name": "Neck tattoo",
+   "tags": [
+    "street"
+   ],
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -3,
+      -4.6
+     ],
+     "to": [
+      3,
+      -4.6
+     ],
+     "width": 1.2,
+     "color": "#243b55"
+    },
+    {
+     "shape": "line",
+     "from": [
+      0,
+      -5.4
+     ],
+     "to": [
+      0,
+      -3
+     ],
+     "width": 1.0,
+     "color": "#243b55"
+    }
+   ],
+   "describe": "a tattoo on the neck",
+   "matches": {
+    "marks": [
+     "a tattoo on the neck"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "acc_earring": {
+   "slot": "accessory",
+   "name": "Earring",
+   "draw": [
+    {
+     "shape": "circle",
+     "at": [
+      -8.4,
+      -10
+     ],
+     "r": 1.2,
+     "color": "#e3b93a"
+    }
+   ],
+   "describe": "an earring",
+   "matches": {
+    "marks": [
+     "a notched ear"
+    ]
+   },
+   "status": "approved",
+   "author": "coding"
+  },
+  "acc_visor": {
+   "slot": "accessory",
+   "name": "Mirror visor",
+   "tags": [
+    "street"
+   ],
+   "draw": [
+    {
+     "shape": "rect",
+     "rect": [
+      -6.2,
+      -14.6,
+      12.4,
+      3.0
+     ],
+     "color": "#58c9d8"
+    },
+    {
+     "shape": "line",
+     "from": [
+      -6.2,
+      -13.1
+     ],
+     "to": [
+      6.2,
+      -13.1
+     ],
+     "width": 0.6,
+     "color": "#e9fbff"
+    }
+   ],
+   "describe": "a mirrored visor",
+   "status": "approved",
+   "author": "coding"
+  },
+  "acc_scarf": {
+   "slot": "accessory",
+   "name": "Scarf",
+   "draw": [
+    {
+     "shape": "line",
+     "from": [
+      -6.5,
+      -5
+     ],
+     "to": [
+      6.5,
+      -5
+     ],
+     "width": 3.0,
+     "channel": "secondary"
+    },
+    {
+     "shape": "line",
+     "from": [
+      4.5,
+      -4
+     ],
+     "to": [
+      6,
+      5
+     ],
+     "width": 2.4,
+     "channel": "secondary"
+    }
+   ],
+   "describe": "a scarf",
+   "status": "approved",
+   "author": "coding"
+  }
+ },
+ "presets": {
+  "watch_guard": {
+   "name": "Watch guard",
+   "parts": {
+    "body": "body_broad",
+    "legs": "legs_trousers",
+    "torso": "torso_tabard",
+    "eyes": "eyes_narrow",
+    "brows": "brows_heavy",
+    "nose": "nose_broad",
+    "mouth": "mouth_frown",
+    "facial_hair": "beard_stubble",
+    "hair": "hair_cropped",
+    "headwear": "head_helm"
+   },
+   "colors": {
+    "skin": "tan",
+    "hair": "dark brown",
+    "eyes": "brown",
+    "primary": "navy",
+    "secondary": "ochre"
+   },
+   "morphs": {
+    "height": 1.06,
+    "build": 1.1,
+    "head": 1.0
+   }
+  },
+  "wanderer": {
+   "name": "Wanderer",
+   "parts": {
+    "body": "body_average",
+    "legs": "legs_trousers",
+    "torso": "torso_jerkin",
+    "eyes": "eyes_round",
+    "brows": "brows_straight",
+    "nose": "nose_small",
+    "mouth": "mouth_smile",
+    "hair": "hair_braid",
+    "accessory": "acc_scarf"
+   },
+   "colors": {
+    "skin": "olive",
+    "hair": "auburn",
+    "eyes": "green",
+    "primary": "forest",
+    "secondary": "russet"
+   },
+   "morphs": {
+    "height": 1.0,
+    "build": 0.93,
+    "head": 1.0
+   }
+  },
+  "street_fixer": {
+   "name": "Street fixer",
+   "parts": {
+    "body": "body_slim",
+    "legs": "legs_trousers",
+    "torso": "torso_jacket",
+    "eyes": "eyes_narrow",
+    "brows": "brows_arched",
+    "nose": "nose_small",
+    "mouth": "mouth_gold_tooth",
+    "hair": "hair_crest",
+    "accessory": "acc_visor"
+   },
+   "colors": {
+    "skin": "brown",
+    "hair": "teal",
+    "eyes": "amber",
+    "primary": "black",
+    "secondary": "violet"
+   },
+   "morphs": {
+    "height": 1.0,
+    "build": 0.9,
+    "head": 1.0
+   }
+  },
+  "night_courtier": {
+   "name": "Night courtier",
+   "parts": {
+    "body": "body_slim",
+    "legs": "legs_trousers",
+    "torso": "torso_finery",
+    "eyes": "eyes_tired",
+    "brows": "brows_arched",
+    "nose": "nose_small",
+    "mouth": "mouth_neutral",
+    "hair": "hair_shoulder"
+   },
+   "colors": {
+    "skin": "pale",
+    "hair": "black",
+    "eyes": "pale",
+    "primary": "crimson",
+    "secondary": "black"
+   },
+   "morphs": {
+    "height": 1.06,
+    "build": 0.9,
+    "head": 1.0
+   }
+  }
+ }
+}

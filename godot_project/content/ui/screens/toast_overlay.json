@@ -1,0 +1,8 @@
+{
+  "kind": "screen", "id": "toast_overlay", "version": 1, "theme": "default", "layer": 40,
+  "description": "Shows World Director announcements.",
+  "root": {"id": "toast_overlay", "type": "margin", "props": {"margin": 16}, "layout": {"anchors": "top_center"}, "children": [
+    {"id": "announcement", "widget": "toast", "params": {"message_path": "director.announcement"},
+     "visible_when": {"path": "director.announcement.visible", "op": "truthy"}}
+  ]}
+}

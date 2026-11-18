@@ -1,0 +1,4 @@
+mcp>=1.9.0,<2.0.0
+pillow>=10,<13
+
+websocket-client>=1.8,<2

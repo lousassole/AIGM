@@ -1,0 +1,65 @@
+{
+  "actions": [],
+  "assets": [],
+  "bindings": [
+    "director.announcement",
+    "director.announcement.visible"
+  ],
+  "format": 1,
+  "initial_focus": "",
+  "kind": "compiled_screen",
+  "layer": 40,
+  "modal": false,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "bind": {
+              "message": "director.announcement"
+            },
+            "path": "toast_overlay/announcement/line",
+            "props": {
+              "text_key": "ui.toast",
+              "wrap": true
+            },
+            "style": {
+              "color": "#e8e6df",
+              "font_size": 18
+            },
+            "type": "label"
+          }
+        ],
+        "path": "toast_overlay/announcement",
+        "props": {
+          "padding": 8
+        },
+        "style": {
+          "background": "#1b2a22",
+          "border_color": "#58705f",
+          "border_width": 1,
+          "radius": 6
+        },
+        "type": "panel",
+        "visible_when": {
+          "op": "truthy",
+          "path": "director.announcement.visible"
+        }
+      }
+    ],
+    "layout": {
+      "anchors": "top_center"
+    },
+    "path": "toast_overlay",
+    "props": {
+      "margin": 16
+    },
+    "type": "margin"
+  },
+  "screen_id": "toast_overlay",
+  "source_hash": "e008e97cad5dc590a04ea95ac77a2499198a7605b291bce0d73de17ef75bdf4b",
+  "text_keys": [
+    "ui.toast"
+  ],
+  "theme_id": "default"
+}

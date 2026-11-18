@@ -1,0 +1,193 @@
+{
+  "actions": [
+    "close_screen",
+    "sheet_raise",
+    "sheet_select"
+  ],
+  "assets": [],
+  "bindings": [
+    "sheet.attributes",
+    "sheet.message",
+    "sheet.progress",
+    "sheet.skills",
+    "sheet.title"
+  ],
+  "format": 1,
+  "initial_focus": "sheet/column/row/attributes",
+  "kind": "compiled_screen",
+  "layer": 64,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "bind": {
+              "title": "sheet.title"
+            },
+            "path": "sheet/column/title",
+            "props": {
+              "text_key": "ui.sheet.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "progress": "sheet.progress"
+            },
+            "path": "sheet/column/progress",
+            "props": {
+              "text_key": "ui.sheet.progress"
+            },
+            "style": {
+              "color": "#e8e6df",
+              "font_size": 18
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "bind": {
+                  "items": "sheet.attributes"
+                },
+                "layout": {
+                  "min_size": [
+                    270,
+                    230
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "sheet_select"
+                  }
+                },
+                "path": "sheet/column/row/attributes",
+                "type": "item_list"
+              },
+              {
+                "bind": {
+                  "items": "sheet.skills"
+                },
+                "layout": {
+                  "min_size": [
+                    270,
+                    230
+                  ]
+                },
+                "on": {
+                  "selected": {
+                    "action": "sheet_select"
+                  }
+                },
+                "path": "sheet/column/row/skills",
+                "type": "item_list"
+              }
+            ],
+            "path": "sheet/column/row",
+            "props": {
+              "separation": 12
+            },
+            "type": "hbox"
+          },
+          {
+            "bind": {
+              "message": "sheet.message"
+            },
+            "path": "sheet/column/message",
+            "props": {
+              "text_key": "ui.sheet.message"
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "sheet_raise"
+                  }
+                },
+                "path": "sheet/column/buttons/raise",
+                "props": {
+                  "text_key": "ui.sheet.raise"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "close_screen"
+                  }
+                },
+                "path": "sheet/column/buttons/close",
+                "props": {
+                  "text_key": "ui.close"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "sheet/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "sheet/column",
+        "props": {
+          "separation": 6
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "sheet",
+    "props": {
+      "padding": 14
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "character_sheet",
+  "source_hash": "6832e1587de342619715ec80d7e67d2fbeed2c3b0795ec9935403895f02aa9f0",
+  "text_keys": [
+    "ui.close",
+    "ui.sheet.message",
+    "ui.sheet.progress",
+    "ui.sheet.raise",
+    "ui.sheet.title"
+  ],
+  "theme_id": "default"
+}

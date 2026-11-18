@@ -1,0 +1,112 @@
+{
+  "kind": "screen",
+  "id": "load_menu",
+  "version": 1,
+  "theme": "default",
+  "layer": 90,
+  "modal": true,
+  "description": "Saves of the active profile, newest first; loading opens the scene each was taken in (docs/MENUS.md).",
+  "initial_focus": "load_menu/column/saves",
+  "root": {
+    "id": "load_menu",
+    "type": "panel",
+    "props": {
+      "padding": 12
+    },
+    "layout": {
+      "anchors": "center"
+    },
+    "children": [
+      {
+        "id": "column",
+        "type": "vbox",
+        "props": {
+          "separation": 8
+        },
+        "children": [
+          {
+            "id": "title",
+            "type": "label",
+            "props": {
+              "text_key": "ui.menu.load_title"
+            },
+            "style": {
+              "variant": "title"
+            }
+          },
+          {
+            "id": "saves",
+            "type": "item_list",
+            "layout": {
+              "min_size": [
+                520,
+                180
+              ]
+            },
+            "bind": {
+              "items": "menu.saves"
+            },
+            "on": {
+              "selected": {
+                "action": "menu_save_pick"
+              }
+            }
+          },
+          {
+            "id": "buttons",
+            "type": "hbox",
+            "props": {
+              "separation": 8
+            },
+            "children": [
+              {
+                "id": "go",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.load_go"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_load_go"
+                  }
+                }
+              },
+              {
+                "id": "back",
+                "type": "button",
+                "props": {
+                  "text_key": "ui.menu.back"
+                },
+                "on": {
+                  "pressed": {
+                    "action": "menu_back"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "message",
+            "type": "label",
+            "props": {
+              "text_key": "ui.menu.message",
+              "wrap": true
+            },
+            "bind": {
+              "message": "menu.message"
+            },
+            "style": {
+              "variant": "muted"
+            },
+            "layout": {
+              "min_size": [
+                520,
+                0
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

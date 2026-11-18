@@ -1,0 +1,293 @@
+{
+  "actions": [
+    "controls_clear",
+    "controls_key_one",
+    "controls_key_two",
+    "controls_pad",
+    "controls_pick",
+    "controls_reset_all",
+    "controls_reset_one",
+    "controls_steam",
+    "menu_back"
+  ],
+  "assets": [],
+  "bindings": [
+    "controls.detail",
+    "controls.rows"
+  ],
+  "format": 1,
+  "initial_focus": "controls/column/rows",
+  "kind": "compiled_screen",
+  "layer": 90,
+  "modal": true,
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "path": "controls/column/title",
+            "props": {
+              "text_key": "ui.controls.title"
+            },
+            "style": {
+              "color": "#d9a441",
+              "font_size": 26
+            },
+            "type": "label"
+          },
+          {
+            "bind": {
+              "items": "controls.rows"
+            },
+            "layout": {
+              "min_size": [
+                620,
+                170
+              ]
+            },
+            "on": {
+              "selected": {
+                "action": "controls_pick"
+              }
+            },
+            "path": "controls/column/rows",
+            "type": "item_list"
+          },
+          {
+            "bind": {
+              "detail": "controls.detail"
+            },
+            "layout": {
+              "min_size": [
+                620,
+                0
+              ]
+            },
+            "path": "controls/column/detail",
+            "props": {
+              "text_key": "ui.controls.detail",
+              "wrap": true
+            },
+            "style": {
+              "color": "#b4b9ae",
+              "font_size": 14
+            },
+            "type": "label"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "controls_key_one"
+                  }
+                },
+                "path": "controls/column/buttons/key_one",
+                "props": {
+                  "text_key": "ui.controls.key_one"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "controls_key_two"
+                  }
+                },
+                "path": "controls/column/buttons/key_two",
+                "props": {
+                  "text_key": "ui.controls.key_two"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "controls_pad"
+                  }
+                },
+                "path": "controls/column/buttons/pad",
+                "props": {
+                  "text_key": "ui.controls.pad"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "controls_clear"
+                  }
+                },
+                "path": "controls/column/buttons/clear",
+                "props": {
+                  "text_key": "ui.controls.clear"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "controls/column/buttons",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          },
+          {
+            "children": [
+              {
+                "on": {
+                  "pressed": {
+                    "action": "controls_reset_one"
+                  }
+                },
+                "path": "controls/column/resets/reset_one",
+                "props": {
+                  "text_key": "ui.controls.reset_one"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "controls_reset_all"
+                  }
+                },
+                "path": "controls/column/resets/reset_all",
+                "props": {
+                  "text_key": "ui.controls.reset_all"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "controls_steam"
+                  }
+                },
+                "path": "controls/column/resets/steam",
+                "props": {
+                  "text_key": "ui.controls.steam"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              },
+              {
+                "on": {
+                  "pressed": {
+                    "action": "menu_back"
+                  }
+                },
+                "path": "controls/column/resets/back",
+                "props": {
+                  "text_key": "ui.menu.back"
+                },
+                "style": {
+                  "background": "#2b4034",
+                  "border_color": "#58705f",
+                  "border_width": 1,
+                  "color": "#e8e6df",
+                  "font_size": 18,
+                  "radius": 3
+                },
+                "type": "button"
+              }
+            ],
+            "path": "controls/column/resets",
+            "props": {
+              "separation": 8
+            },
+            "type": "hbox"
+          }
+        ],
+        "path": "controls/column",
+        "props": {
+          "separation": 8
+        },
+        "type": "vbox"
+      }
+    ],
+    "layout": {
+      "anchors": "center"
+    },
+    "path": "controls",
+    "props": {
+      "padding": 12
+    },
+    "style": {
+      "background": "#1b2a22",
+      "border_color": "#58705f",
+      "border_width": 1,
+      "radius": 6
+    },
+    "type": "panel"
+  },
+  "screen_id": "controls",
+  "source_hash": "37f5a7345d8f173e11a21085dca8037a856572edb46fa5e64bcd184935a2b2d0",
+  "text_keys": [
+    "ui.controls.clear",
+    "ui.controls.detail",
+    "ui.controls.key_one",
+    "ui.controls.key_two",
+    "ui.controls.pad",
+    "ui.controls.reset_all",
+    "ui.controls.reset_one",
+    "ui.controls.steam",
+    "ui.controls.title",
+    "ui.menu.back"
+  ],
+  "theme_id": "default"
+}

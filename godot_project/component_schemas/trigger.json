@@ -1,0 +1,30 @@
+{
+  "component_type": "trigger",
+  "version": 1,
+  "description": "Event trigger volume and activation policy.",
+  "fields": {
+    "event_id": {
+      "type": "string",
+      "required": true
+    },
+    "activation": {
+      "type": "enum",
+      "options": [
+        "enter",
+        "exit",
+        "interact",
+        "signal"
+      ],
+      "default": "enter"
+    },
+    "once": {
+      "type": "boolean",
+      "default": false
+    },
+    "conditions": {
+      "type": "array",
+      "default": []
+    }
+  },
+  "allow_extra_fields": false
+}

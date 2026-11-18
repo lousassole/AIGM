@@ -1,0 +1,28 @@
+{
+  "component_type": "health",
+  "version": 1,
+  "description": "Hit points, healing, damage resistance, and death threshold.",
+  "fields": {
+    "max_health": {
+      "type": "number",
+      "required": true,
+      "min": 0.001,
+      "default": 1.0
+    },
+    "current_health": {
+      "type": "number",
+      "min": 0
+    },
+    "armor": {
+      "type": "number",
+      "default": 0,
+      "min": 0
+    },
+    "death_threshold": {
+      "type": "number",
+      "default": 0,
+      "min": 0
+    }
+  },
+  "allow_extra_fields": false
+}

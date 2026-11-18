@@ -1,0 +1,9 @@
+{
+  "component_type": "appearance",
+  "version": 1,
+  "description": "How the entity looks: a look from the appearance pool (parts per slot, channel colors, proportion morphs), drawn by a GMAvatar.",
+  "fields": {
+    "spec": {"type": "object", "required": true}
+  },
+  "allow_extra_fields": false
+}

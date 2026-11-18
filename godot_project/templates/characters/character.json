@@ -1,0 +1,35 @@
+{
+  "template_id": "character",
+  "category": "characters",
+  "extends": "base_entity",
+  "version": 1,
+  "description": "A controllable or simulated living character.",
+  "fields": {
+    "level": {
+      "type": "integer",
+      "default": 1
+    },
+    "health": {
+      "type": "number",
+      "default": 100
+    },
+    "attributes": {
+      "type": "object",
+      "default": {}
+    },
+    "abilities": {
+      "type": "array",
+      "items": "string",
+      "default": []
+    },
+    "inventory": {
+      "type": "array",
+      "items": "string",
+      "default": []
+    },
+    "faction_id": {
+      "type": "string",
+      "default": ""
+    }
+  }
+}
