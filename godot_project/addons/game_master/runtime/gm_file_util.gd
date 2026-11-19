@@ -49,11 +49,41 @@ static func read_json(path: String) -> Variant:
     return JSON.parse_string(FileAccess.get_file_as_string(path))
 
 static func remove_dir_recursive(path: String) -> Error:
-    var dir := DirAccess.open(path)
+    var dir = DirAccess.open(path)
     if dir == null:
-        return ERR_FILE_NOT_FOUND
-    for sub in dir.get_directories():
-        remove_dir_recursive(path.path_join(sub))
-    for file_name in dir.get_files():
-        DirAccess.remove_absolute(path.path_join(file_name))
+        return DirAccess.get_open_error()
+    dir.list_dir_begin()
+    var file_name = dir.get_next()
+    while file_name != "":
+        if file_name != "." and file_name != "..":
+            var full_path = path + "/" + file_name
+            if dir.current_is_dir():
+                remove_dir_recursive(full_path)
+            else:
+                DirAccess.remove_absolute(full_path)
+        file_name = dir.get_next()
     return DirAccess.remove_absolute(path)
+
+static func set_node_meta(node: Node, key: String, value: Variant) -> void:
+    node.set_meta(StringName(key), value)
+
+static func make_dir(path: String) -> Error:
+    return DirAccess.make_dir_recursive_absolute(path)
+
+static func remove(path: String) -> Error:
+    return DirAccess.remove_absolute(path)
+
+static func exists(path: String) -> bool:
+    return DirAccess.dir_exists_absolute(path)
+
+static func copy(from: String, to: String) -> Error:
+    return DirAccess.copy_absolute(from, to)
+
+static func rename(from: String, to: String) -> Error:
+    return DirAccess.rename_absolute(from, to)
+
+static func open(path: String) -> DirAccess:
+    return DirAccess.open(path)
+
+static func resource_exists(path: String) -> bool:
+    return ResourceLoader.exists(path)

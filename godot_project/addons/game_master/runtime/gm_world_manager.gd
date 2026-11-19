@@ -12,7 +12,7 @@ var _index: Dictionary = {}
 var _index_scene: Node = null
 
 func spawn_entity(scene_path: String, parent: Node = null, save_id: String = "", entity_definition: Dictionary = {}, blueprint_context: Dictionary = {}, references: Dictionary = {}) -> Node:
-    if scene_path.is_empty() or not ResourceLoader.exists(scene_path):
+    if scene_path.is_empty() or not GMFileUtil.resource_exists(scene_path):
         push_error("GMWorldManager: scene does not exist: %s" % scene_path)
         return null
     var packed := load(scene_path) as PackedScene

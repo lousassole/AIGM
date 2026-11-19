@@ -100,7 +100,7 @@ func _ready() -> void:
 
 func refresh_assignments() -> void:
     _assigned.clear()
-    var dir := DirAccess.open(agents_root.path_join("assignments"))
+    var dir := GMFileUtil.open(agents_root.path_join("assignments"))
     if dir == null:
         return
     for file_name in dir.get_files():
@@ -246,13 +246,13 @@ func player_speaks(text: String, volume := "normal", via := "text") -> int:
 ## The player spoke into the microphone. The WAV goes to the agents' inbox for transcription.
 func player_voice(wav: PackedByteArray, volume := "") -> int:
     var audio_dir := bridge_root.path_join("inbox/audio")
-    if not DirAccess.dir_exists_absolute(bridge_root.path_join("inbox")) or wav.size() < 44:
+    if not GMFileUtil.exists(bridge_root.path_join("inbox")) or wav.size() < 44:
         return -1
     var level := volume if VOLUMES.has(volume) else estimate_volume(wav)
     var heard := _listeners(level)
     if heard.is_empty():
         return 0
-    DirAccess.make_dir_recursive_absolute(audio_dir)
+    GMFileUtil.make_dir(audio_dir)
     var file_name := "voice_%d_%d.wav" % [Time.get_ticks_msec(), randi() % 100000]
     if GMFileUtil.write_atomic(audio_dir.path_join(file_name), wav) != OK:
         return -1
@@ -380,7 +380,7 @@ func _state(entity_id: String) -> Dictionary:
 
 func _list(dir_path: String, prefix: String) -> Array[String]:
     var out: Array[String] = []
-    var dir := DirAccess.open(dir_path)
+    var dir := GMFileUtil.open(dir_path)
     if dir == null:
         return out
     for file_name in dir.get_files():
@@ -394,11 +394,11 @@ func flush() -> String:
     if _pending.is_empty():
         return ""
     var inbox := bridge_root.path_join("inbox")
-    if not DirAccess.dir_exists_absolute(inbox):
+    if not GMFileUtil.exists(inbox):
         return ""  # no agent runtime has run here; observations stay capped in memory
     var existing := _list(inbox, "batch_")
     while existing.size() >= GMTuning.integer("agents.max_inbox_files"):
-        DirAccess.remove_absolute(inbox.path_join(existing.pop_front()))
+        GMFileUtil.remove(inbox.path_join(existing.pop_front()))
     var entities := {}
     for entity_id in _pending:
         entities[entity_id] = {"observations": _pending[entity_id], "state": _state(entity_id)}
@@ -419,7 +419,7 @@ func poll() -> int:
         var path := outbox.path_join(file_name)
         var parser := JSON.new()
         var ok := parser.parse(FileAccess.get_file_as_string(path)) == OK
-        DirAccess.remove_absolute(path)
+        GMFileUtil.remove(path)
         if not ok or not (parser.data is Dictionary) or int(parser.data.get("format", 0)) != FORMAT or not (parser.data.get("commands") is Array):
             push_warning("GMAgents: ignored invalid command file %s" % file_name)
             continue
@@ -474,7 +474,7 @@ func _dispatch(cmd: Dictionary) -> void:
                 if not str(cmd.get("name", "")).is_empty():
                     var context: Dictionary = (node.get_meta("gm_blueprint_context", {}) as Dictionary).duplicate(true)
                     context["name"] = str(cmd.name).left(GMTuning.integer("agents.name_max"))
-                    node.set_meta("gm_blueprint_context", context)
+                    GMFileUtil.set_node_meta(node, "gm_blueprint_context", context)
                 refresh_assignments()
         "gm_appearance":
             # GM or Director restyle: new clothes, a haircut, a scar.
