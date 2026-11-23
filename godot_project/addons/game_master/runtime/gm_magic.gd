@@ -13,7 +13,7 @@ const ROLES := ["value", "duration", "area"]
 # ------------------------------------------------------------------ rules
 
 static func _sheet(node: Node) -> GMSheetComponent:
-    return GMItems._comp(node, "sheet") as GMSheetComponent if is_instance_valid(node) else null
+    return GMItemDatabase._comp(node, "sheet") as GMSheetComponent if is_instance_valid(node) else null
 
 ## The magic module of a character's sheet system, or {}.
 static func module_for(node: Node) -> Dictionary:
@@ -249,7 +249,7 @@ static func cast(caster: Node, spell_id: String, aim: Dictionary = {}) -> Dictio
         return {"ok": false, "detail": "cannot act (a condition)"}
     if _now() < sheet.cast_ready_at:
         return {"ok": false, "detail": "still recovering from the last spell"}
-    var inv := GMItems._comp(caster, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(caster, "inventory")
     for req in spell.get("requires", []):
         if inv == null or _find_base(inv, str(req.get("item", ""))).is_empty():
             return {"ok": false, "detail": "%s needs %s" % [str(spell.get("name", spell_id)), str(req.get("item", ""))]}
@@ -325,7 +325,7 @@ static func _bodies(from: Node) -> Array:
         return out
     for group in ["gm_persistent", "actors"]:
         for n in from.get_tree().get_nodes_in_group(group):
-            if n is Node2D and not out.has(n) and not n.is_queued_for_deletion() and GMItems._comp(n, "health") != null:
+            if n is Node2D and not out.has(n) and not n.is_queued_for_deletion() and GMItemDatabase._comp(n, "health") != null:
                 out.append(n)
     return out
 
@@ -416,7 +416,7 @@ static func apply_effect(caster: Node, target: Node, spell: Dictionary, entry: D
             return
         if saved:
             value /= 2.0
-    var fx := GMItems._comp(target, "effects") as GMEffectsComponent
+    var fx := GMItemDatabase._comp(target, "effects") as GMEffectsComponent
     var id := "spell:%s:%s" % [str(spell.get("id", "")), str(e.get("id", ""))]
     var kind := "debuff" if bool(e.get("harmful", false)) else "buff"
     var held := bool(spell.get("concentration", false))
@@ -425,8 +425,8 @@ static func apply_effect(caster: Node, target: Node, spell: Dictionary, entry: D
             if duration > 0.0 and fx != null:
                 fx.add_effect({"id": id, "name": str(e.get("name", "")), "kind": "debuff", "duration": duration, "source": "spell", "tick": {"health": -absf(value)}})
             else:
-                var hurtbox := GMItems._comp(target, "hurtbox") as GMHurtboxComponent
-                var health := GMItems._comp(target, "health") as GMHealthComponent
+                var hurtbox := GMItemDatabase._comp(target, "hurtbox") as GMHurtboxComponent
+                var health := GMItemDatabase._comp(target, "health") as GMHealthComponent
                 if hurtbox != null:
                     hurtbox.receive_damage(absf(value), caster, StringName(str(e.get("damage_type", "magic"))))
                 elif health != null:
@@ -434,11 +434,11 @@ static func apply_effect(caster: Node, target: Node, spell: Dictionary, entry: D
         "heal":
             if duration > 0.0 and fx != null:
                 fx.add_effect({"id": id, "name": str(e.get("name", "")), "kind": "buff", "duration": duration, "source": "spell", "tick": {"health": absf(value)}})
-            elif GMItems._comp(target, "health") != null:
-                (GMItems._comp(target, "health") as GMHealthComponent).heal(absf(value))
+            elif GMItemDatabase._comp(target, "health") != null:
+                (GMItemDatabase._comp(target, "health") as GMHealthComponent).heal(absf(value))
         "tick", "modifier":
             if fx != null:
-                var parts := GMItems._effect_parts([{"effect": str(e.id), "value": value * float(e.get("sign", 1))}], effects_of(module))
+                var parts := GMItemDatabase._effect_parts([{"effect": str(e.id), "value": value * float(e.get("sign", 1))}], effects_of(module))
                 fx.add_effect({"id": id, "name": str(e.get("name", "")), "kind": kind, "duration": 0.0 if held else lasting, "source": "spell",
                     "modifiers": parts.modifiers, "tick": parts.tick})
                 if held and _sheet(caster) != null:
@@ -471,7 +471,7 @@ static func _change(target: Node, path: String, value: float) -> void:
         var top := float(res.max) if not res.is_empty() and str(res.id) == parts[1] else INF
         sheet.adjust_tracker(parts[1], clampf(float(sheet.trackers[parts[1]]) + value, 0.0, top) - float(sheet.trackers[parts[1]]))
         return
-    var comp := GMItems._comp(target, parts[0]) as GMRuntimeComponent
+    var comp := GMItemDatabase._comp(target, parts[0]) as GMRuntimeComponent
     if comp != null and parts[1] in comp:
         comp.set(parts[1], maxf(0.0, float(comp.get(parts[1])) + value))
         comp.mark_changed()
@@ -489,8 +489,8 @@ static func end_concentration(caster: Node, why := "") -> void:
         return
     for h in sheet.held_effects:
         var t: Variant = (h.target as WeakRef).get_ref()
-        if t != null and GMItems._comp(t, "effects") != null:
-            (GMItems._comp(t, "effects") as GMEffectsComponent).remove_effect(str(h.id))
+        if t != null and GMItemDatabase._comp(t, "effects") != null:
+            (GMItemDatabase._comp(t, "effects") as GMEffectsComponent).remove_effect(str(h.id))
     var was := sheet.concentrating
     sheet.held_effects.clear()
     sheet.concentrating = ""

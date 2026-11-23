@@ -352,7 +352,7 @@ func _state(entity_id: String) -> Dictionary:
     if look != null and looks != null and not (look.spec as Dictionary).is_empty():
         state["appearance"] = {"spec": (look.spec as Dictionary).duplicate(true), "text": looks.summary_text(look.spec)}
     if _component(node, "inventory") != null:
-        state["gear"] = GMItems.summary(node)
+        state["gear"] = GMItemDatabase.summary(node)
     var sheet := _component(node, "sheet")
     if sheet != null:
         state["sheet"] = {"attributes": sheet.effective_attributes(), "trackers": sheet.trackers.duplicate(), "skills": sheet.skills.duplicate(),
@@ -531,7 +531,7 @@ func _dispatch(cmd: Dictionary) -> void:
                 node.set_meta("gm_entity_definition", definition)
                 if comp is GMInventoryComponent:
                     (comp as GMInventoryComponent)._settle()
-                    GMItems.sync(node)
+                    GMItemDatabase.sync(node)
                 done = {"ok": true, "detail": "set %s on %s" % [", ".join(values.keys()), entity_id]}
             GMEvents.publish(&"gm_configure.result", {"entity_id": entity_id, "ok": done.ok, "detail": done.detail})
         "gm_item":
@@ -541,16 +541,16 @@ func _dispatch(cmd: Dictionary) -> void:
             if node != null and str(cmd.get("op", "give")) == "take":
                 var inv := _component(node, "inventory")
                 var gone: Dictionary = inv.remove_item(str(cmd.get("uid", ""))) if inv != null else {}
-                done = {"ok": not gone.is_empty(), "detail": "took %s" % GMItems.title_of(gone) if not gone.is_empty() else "no such item"}
+                done = {"ok": not gone.is_empty(), "detail": "took %s" % GMItemDatabase.title_of(gone) if not gone.is_empty() else "no such item"}
             elif node != null:
                 var item: Dictionary = cmd.get("item", {}) if cmd.get("item") is Dictionary else {}
                 if item.is_empty() and cmd.get("generate") is Dictionary:
                     var g: Dictionary = cmd.generate
                     var sheet := _component(node, "sheet")
                     var module := GMRules.module("items", str(g.module)) if g.has("module") else GMRules.for_system(str(sheet.system_id) if sheet != null else "", "items")
-                    item = GMItems.generate(module, int(g.get("item_level", 1)), str(g.get("seed", "%s:%d" % [entity_id, Time.get_ticks_usec()])),
+                    item = GMItemDatabase.generate(module, int(g.get("item_level", 1)), str(g.get("seed", "%s:%d" % [entity_id, Time.get_ticks_usec()])),
                         str(g.get("base", "")), g.get("kinds", []) if g.get("kinds") is Array else [], str(g.get("tier", "")))
-                done = GMItems.receive(node, item) if not item.is_empty() else {"ok": false, "detail": "nothing fits that request"}
+                done = GMItemDatabase.receive(node, item) if not item.is_empty() else {"ok": false, "detail": "nothing fits that request"}
             GMEvents.publish(&"gm_item.result", {"entity_id": entity_id, "ok": done.ok, "detail": done.detail})
         "gm_spell":
             # GM or Director: {op: grant | revoke, spell} (docs/MAGIC.md)
@@ -1404,11 +1404,11 @@ func _execute(node: Node, entity_id: String, action: String, args: Dictionary, s
             var inv := _component(node, "inventory")
             return inv.unequip(str(args.get("slot", ""))) if inv != null else {"ok": false, "detail": "this character carries nothing"}
         "identify":
-            return GMItems.identify(node, str(args.get("item", "")))
+            return GMItemDatabase.identify(node, str(args.get("item", "")))
         "repair":
-            return GMItems.repair(node, str(args.get("item", "")))
+            return GMItemDatabase.repair(node, str(args.get("item", "")))
         "use_item":
-            return GMItems.use(node, str(args.get("item", "")), str(args.get("target", "")))
+            return GMItemDatabase.use(node, str(args.get("item", "")), str(args.get("target", "")))
         "cast":
             # {spell, target} or {spell, x, y} (docs/MAGIC.md)
             var aim := {}
@@ -1457,19 +1457,19 @@ func _execute(node: Node, entity_id: String, action: String, args: Dictionary, s
         "take", "put":
             # take: {from (a container's id), item | "all"}; put: {into (a container's id), item}. Within reach (64 px).
             var other := _find(str(args.get("from" if action == "take" else "into", "")))
-            if other == null or not (node is Node2D) or not GMItems.containers_near(node as Node2D).has(other):
+            if other == null or not (node is Node2D) or not GMItemDatabase.containers_near(node as Node2D).has(other):
                 return {"ok": false, "detail": "no such container within reach"}
             var container_inv := _component(other, "inventory")
             if action == "put":
-                return GMItems.transfer(node, other, str(args.get("item", "")))
-            GMItems.fill_container(other, _item_level_at(other))
+                return GMItemDatabase.transfer(node, other, str(args.get("item", "")))
+            GMItemDatabase.fill_container(other, _item_level_at(other))
             var wanted := str(args.get("item", "all"))
             var moved: Array = []
             for it in container_inv.items.duplicate():
                 var uid := str(it.get("uid", it.get("id", "")))
                 if wanted == "all" or uid == wanted:
-                    if GMItems.transfer(other, node, uid).ok:
-                        moved.append(GMItems.title_of(it))
+                    if GMItemDatabase.transfer(other, node, uid).ok:
+                        moved.append(GMItemDatabase.title_of(it))
             return {"ok": not moved.is_empty(), "detail": "took %s" % ", ".join(moved) if not moved.is_empty() else "took nothing (empty, or no room)"}
         "offer_quest":
             var quests := get_node_or_null("/root/GMQuests")
@@ -1501,7 +1501,7 @@ func _item_level_at(node: Node) -> int:
     if regions == null or str(regions.get("world_id")).is_empty() or not (node is Node2D):
         return 1
     var module := GMRules.for_system(str(GMSheetComponent.player_values().get("system_id", "")), "items")
-    return GMItems.level_for_key(module, regions.key_at((node as Node2D).global_position))
+    return GMItemDatabase.level_for_key(module, regions.key_at((node as Node2D).global_position))
 
 func _interact(node: Node, target: String, verb: String) -> Dictionary:
     var regions := get_node_or_null("/root/GMRegions")

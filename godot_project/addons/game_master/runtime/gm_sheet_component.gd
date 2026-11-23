@@ -72,7 +72,7 @@ func initialize(owner_entity: Node, values: Dictionary) -> void:
 
 ## Damage while concentrating calls a check (GMMagic.on_damaged).
 func _hook_health() -> void:
-    var health := GMItems._comp(entity, "health") if is_instance_valid(entity) else null
+    var health := GMItemDatabase._comp(entity, "health") if is_instance_valid(entity) else null
     if health != null and not health.event_emitted.is_connected(_on_body_event):
         health.event_emitted.connect(_on_body_event)
 
@@ -225,6 +225,12 @@ func attribute(id: String) -> float:
     var value := float(attributes.get(id, 0))
     for source in _modifiers:
         value += float(_modifiers[source].get(id, 0))
+    
+    # Add additive gear bonuses from GMInventoryComponent
+    var inv: GMInventoryComponent = entity.get_node_or_null("RuntimeComponents").get_component_by_type("inventory") as GMInventoryComponent if is_instance_valid(entity) else null
+    if inv != null:
+        value += inv.get_total_modifier(id)
+        
     return value
 
 func effective_attributes() -> Dictionary:
@@ -259,7 +265,7 @@ func _rng() -> RandomNumberGenerator:
 ## Resolve a check for this character and publish check.made. Without a skill, the attribute alone.
 func check(spec: Dictionary) -> Dictionary:
     var adjust := GMCombatRules.check_adjust(self, spec)  # proficient saves and conditions (docs/COMBAT.md)
-    var by_tool := GMItems.tool_bonus(entity, str(spec.get("skill", ""))) if not str(spec.get("skill", "")).is_empty() and not bool(spec.get("save", false)) else 0.0
+    var by_tool := GMItemDatabase.tool_bonus(entity, str(spec.get("skill", ""))) if not str(spec.get("skill", "")).is_empty() and not bool(spec.get("save", false)) else 0.0
     spec = spec.merged({"bonus": float(spec.get("bonus", 0)) + float(adjust.bonus) + by_tool, "edge": int(adjust.edge)}, true)
     var result := GMDice.check(rule, effective_attributes(), skills, spec, _rng())
     if bool(adjust.fail) and not result.has("error"):

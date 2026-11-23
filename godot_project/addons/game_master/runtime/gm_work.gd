@@ -43,7 +43,7 @@ static func _id(node: Node) -> String:
 
 ## The actions module of a character's sheet system, or {} (absent or switched off).
 static func module_for(node: Node) -> Dictionary:
-    var sheet := GMItems._comp(node, "sheet") as GMSheetComponent if is_instance_valid(node) else null
+    var sheet := GMItemDatabase._comp(node, "sheet") as GMSheetComponent if is_instance_valid(node) else null
     var m := GMRules.for_system(sheet.system_id, "actions") if sheet != null else {}
     return m if not m.is_empty() and bool(m.get("enabled", true)) else {}
 
@@ -135,7 +135,7 @@ func _fits(a: Dictionary, t: Dictionary) -> bool:
     return false
 
 func _names(node: Node, t: Dictionary) -> Dictionary:
-    var names := GMItems._names(node, {})
+    var names := GMItemDatabase._names(node, {})
     names.erase("item_level")
     if str(t.get("kind", "")) == "object":
         names["uses"] = float(t.info.uses)
@@ -148,7 +148,7 @@ static func _ingredients_of(items_module: Dictionary, sources: Array, biome := "
 
 func _carried(node: Node, c: Dictionary, t: Dictionary = {}) -> Array:
     ## The carried base ids that meet a consume entry, most first. piece_material: the piece's first material.
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory")
     if bool(c.get("piece_material", false)):
         var mats: Array = (t.get("info", {}) as Dictionary).get("def", {}).get("materials", [])
         return [str(mats[0].base)] if not mats.is_empty() else []
@@ -159,7 +159,7 @@ func _carried(node: Node, c: Dictionary, t: Dictionary = {}) -> Array:
 
 ## Why a character cannot do an action on a target now ("" when it can).
 func why_not(node: Node, a: Dictionary, t: Dictionary) -> String:
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory")
     if inv == null:
         return "carries nothing"
     match str(t.kind):
@@ -194,10 +194,10 @@ func why_not(node: Node, a: Dictionary, t: Dictionary) -> String:
                 return problem
     var tools: Dictionary = a.get("tools", {}) if a.get("tools") is Dictionary else {}
     for f in tools.get("all", []):
-        if GMItems.tool_for(node, str(f)).is_empty():
+        if GMItemDatabase.tool_for(node, str(f)).is_empty():
             return "needs a tool to %s" % str(f).replace("_", " ")
     var any: Array = tools.get("any", [])
-    if not any.is_empty() and any.all(func(f: Variant) -> bool: return GMItems.tool_for(node, str(f)).is_empty()):
+    if not any.is_empty() and any.all(func(f: Variant) -> bool: return GMItemDatabase.tool_for(node, str(f)).is_empty()):
         return "needs a tool to %s" % " or ".join(any.map(func(f: Variant) -> String: return str(f).replace("_", " ")))
     for c in a.get("consume", []):
         var have := 0
@@ -205,7 +205,7 @@ func why_not(node: Node, a: Dictionary, t: Dictionary) -> String:
             have += GMCrafting.count_of(inv, str(id))
         if have < int(c.get("count", 1)):
             var want_base := str(c.get("base", "")) if c.has("base") else (str(_carried(node, c, t)[0]) if not _carried(node, c, t).is_empty() else "")
-            var label := str(GMItems._base(GMCrafting.items_module_for(node), want_base).get("name", want_base))
+            var label := str(GMItemDatabase._base(GMCrafting.items_module_for(node), want_base).get("name", want_base))
             if c.has("ingredient"):
                 label = "%s ingredient" % "/".join((c.ingredient.get("sources", []) as Array))
             return "needs %d %s" % [int(c.get("count", 1)), label]
@@ -256,14 +256,14 @@ func start(node: Node, action_id: String, target_id: String, instant := false) -
         return {"ok": false, "detail": "%s: %s." % [str(a.name), why]}
     var seconds := seconds_of(node, a, t)
     cancel(node, "replaced")
-    var health := GMItems._comp(node, "health") as GMHealthComponent
+    var health := GMItemDatabase._comp(node, "health") as GMHealthComponent
     var job := {"node": weakref(node), "action": action_id, "target": target_id, "seconds": seconds, "elapsed": 0.0,
         "from": (node as Node2D).global_position if node is Node2D else Vector2.ZERO, "health": health.current_health if health != null else 0.0}
     if instant or seconds <= 0.0:
         return finish(node, job)
     jobs[_id(node)] = job
     GMEvents.publish(&"work_started", {"actor": _id(node), "action": action_id, "target": target_id, "seconds": seconds})
-    return {"ok": true, "detail": "%s: %ss." % [str(a.name), GMItems._num(seconds)], "seconds": seconds}
+    return {"ok": true, "detail": "%s: %ss." % [str(a.name), GMItemDatabase._num(seconds)], "seconds": seconds}
 
 func cancel(node: Node, why := "") -> void:
     if not is_instance_valid(node) or not jobs.has(_id(node)):
@@ -281,7 +281,7 @@ func _process(delta: float) -> void:
         if not is_instance_valid(node):
             jobs.erase(id)
             continue
-        var health := GMItems._comp(node, "health") as GMHealthComponent
+        var health := GMItemDatabase._comp(node, "health") as GMHealthComponent
         if node is Node2D and (node as Node2D).global_position.distance_to(job.from) > GMTuning.number("work.cancel_distance"):
             cancel(node, "moved")
             continue
@@ -304,8 +304,8 @@ func finish(node: Node, job: Dictionary) -> Dictionary:
     var why := why_not(node, a, t)
     if not why.is_empty():
         return {"ok": false, "detail": "%s: %s." % [str(a.name), why]}
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
-    var sheet := GMItems._comp(node, "sheet") as GMSheetComponent
+    var inv := GMItemDatabase._comp(node, "inventory")
+    var sheet := GMItemDatabase._comp(node, "sheet") as GMSheetComponent
     var names := _names(node, t)
     var used := _wear(node, a)
     if sheet != null and not str(a.get("skill", "")).is_empty():
@@ -317,7 +317,7 @@ func finish(node: Node, job: Dictionary) -> Dictionary:
             GMCrafting._take(inv, str(id), take)
             left -= take
     if a.get("check") is Dictionary and sheet != null:
-        var r := sheet.check(GMItems._check_spec(sheet, a.check, {}))
+        var r := sheet.check(GMItemDatabase._check_spec(sheet, a.check, {}))
         if not bool(r.get("success", false)):
             GMEvents.publish(&"work_done", {"actor": _id(node), "action": str(a.id), "target": str(job.target), "ok": false})
             return {"ok": false, "detail": "%s failed (%s)." % [str(a.name), str(r.get("text", ""))]}
@@ -339,13 +339,13 @@ func finish(node: Node, job: Dictionary) -> Dictionary:
             if pool.is_empty():
                 continue
             base = str(pool[rng.randi() % pool.size()].id)
-        var item := GMItems.generate(items_module, GMTuning.integer("items.max_level"), "%s:%s:%d" % [str(a.id), base, Time.get_ticks_usec()], base, [], "common")
+        var item := GMItemDatabase.generate(items_module, GMTuning.integer("items.max_level"), "%s:%s:%d" % [str(a.id), base, Time.get_ticks_usec()], base, [], "common")
         if item.is_empty():
-            item = GMItems.generate(items_module, GMTuning.integer("items.max_level"), "%s:%s:%d" % [str(a.id), base, Time.get_ticks_usec()], base)
+            item = GMItemDatabase.generate(items_module, GMTuning.integer("items.max_level"), "%s:%s:%d" % [str(a.id), base, Time.get_ticks_usec()], base)
         if item.is_empty():
             continue
         item["count"] = count
-        GMItems.receive(node, item)
+        GMItemDatabase.receive(node, item)
         got.append("%d %s" % [count, str(item.get("name", base))])
     _change_target(node, a, t)
     GMEvents.publish(&"work_done", {"actor": _id(node), "action": str(a.id), "target": str(job.target), "ok": true, "yields": got, "tools": used})
@@ -356,11 +356,11 @@ func _wear(node: Node, a: Dictionary) -> Array:
     var tools: Dictionary = a.get("tools", {}) if a.get("tools") is Dictionary else {}
     var picked := {}
     for f in tools.get("all", []):
-        var it := GMItems.tool_for(node, str(f))
+        var it := GMItemDatabase.tool_for(node, str(f))
         if not it.is_empty():
             picked[str(it.uid)] = it
     for f in tools.get("any", []):
-        var it := GMItems.tool_for(node, str(f))
+        var it := GMItemDatabase.tool_for(node, str(f))
         if not it.is_empty():
             picked[str(it.uid)] = it
             break
@@ -372,8 +372,8 @@ func _wear(node: Node, a: Dictionary) -> Array:
             if int(it.durability.current) == 0:
                 GMEvents.publish(&"item_broken", {"actor": _id(node), "uid": str(uid), "name": str(it.get("name", ""))})
     if loss > 0 and not picked.is_empty():
-        (GMItems._comp(node, "inventory") as GMInventoryComponent).touch()
-        GMItems.sync(node)
+        (GMItemDatabase._comp(node, "inventory") as GMInventoryComponent).touch()
+        GMItemDatabase.sync(node)
     return picked.values().map(func(it: Dictionary) -> String: return str(it.get("name", "")))
 
 func _biome_at(node: Node) -> String:
@@ -433,7 +433,7 @@ func _change_target(node: Node, a: Dictionary, t: Dictionary) -> void:
             if eff == "dismantle":
                 GMBuild.dismantle(node, info)
             elif eff == "bash":
-                var combat := GMItems._comp(node, "combat") as GMCombatComponent
+                var combat := GMItemDatabase._comp(node, "combat") as GMCombatComponent
                 regions.damage_object(str(info.id), combat.attack_power if combat != null else GMTuning.number("build.bash_damage"), _id(node))
             elif eff.begins_with("repair:"):
                 regions.change_object(str(info.id), {"hp": minf(float(info.max_hp), float(info.hp) + float(info.max_hp) * float(eff.substr(7)) / 100.0)})
@@ -449,7 +449,7 @@ func option_rows() -> Array:
     if not is_instance_valid(who):
         return []
     return options(who).map(func(o: Dictionary) -> Dictionary:
-        return {"id": "%s|%s" % [o.action, o.target], "text": "%s   %ss%s" % [o.name, GMItems._num(float(o.seconds)), "" if bool(o.ok) else "   (%s)" % o.why],
+        return {"id": "%s|%s" % [o.action, o.target], "text": "%s   %ss%s" % [o.name, GMItemDatabase._num(float(o.seconds)), "" if bool(o.ok) else "   (%s)" % o.why],
             "color": "" if bool(o.ok) else "#8a8a8a"})
 
 func status_text() -> String:

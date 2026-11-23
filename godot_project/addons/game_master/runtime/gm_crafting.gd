@@ -10,7 +10,7 @@ class_name GMCrafting
 ## brew_result, enchant_result, infuse_result, and fuse_result match mcp_server/crafting.py: tests/fixtures/crafting_vectors.json checks both.
 
 static func _sheet(node: Node) -> GMSheetComponent:
-    return GMItems._comp(node, "sheet") as GMSheetComponent if is_instance_valid(node) else null
+    return GMItemDatabase._comp(node, "sheet") as GMSheetComponent if is_instance_valid(node) else null
 
 static func module_for(node: Node) -> Dictionary:
     var sheet := _sheet(node)
@@ -32,7 +32,7 @@ static func _eval(text: Variant, names: Dictionary) -> float:
     return GMAdvancement.evaluate(str(text), names)
 
 static func _names(node: Node) -> Dictionary:
-    var names := GMItems._names(node, {})
+    var names := GMItemDatabase._names(node, {})
     names.erase("item_level")
     return names
 
@@ -131,7 +131,7 @@ static func brew_result(module: Dictionary, effects: Dictionary, items_module: D
         vn["magnitude_total"] += float(x.magnitude)
         vn["duration_total"] += float(x.duration)
     var value := int(recipe.value) if recipe.has("value") else maxi(0, int(floor(_eval(al.get("value", "1"), vn))))
-    var name := ""
+    var names: Variant =
     if not str(recipe.get("name", "")).is_empty():
         name = str(recipe.name)
     else:
@@ -394,11 +394,11 @@ static func _take(inv: GMInventoryComponent, base: String, n: int) -> void:
 static func _give(node: Node, items_module: Dictionary, base: String, n: int) -> void:
     if n <= 0:
         return
-    var item := GMItems.generate(items_module, GMTuning.integer("items.max_level"), "%s:%d" % [base, Time.get_ticks_usec()], base)
+    var item := GMItemDatabase.generate(items_module, GMTuning.integer("items.max_level"), "%s:%d" % [base, Time.get_ticks_usec()], base)
     if item.is_empty():
         return
     item["count"] = n
-    GMItems.receive(node, item)
+    GMItemDatabase.receive(node, item)
 
 # ------------------------------------------------------------------ alchemy in play
 
@@ -406,7 +406,7 @@ static func _give(node: Node, items_module: Dictionary, base: String, n: int) ->
 static func brew(node: Node, base_ids: Array, at_station := true) -> Dictionary:
     var module := module_for(node)
     var al := section(module, "alchemy")
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory") as GMInventoryComponent
     var sheet := _sheet(node)
     if al.is_empty() or inv == null or sheet == null:
         return {"ok": false, "detail": "You cannot brew."}
@@ -440,7 +440,7 @@ static func brew(node: Node, base_ids: Array, at_station := true) -> Dictionary:
         return {"ok": false, "detail": "The mixture spoils.", "learned": learned}
     var item := potion_item(module, items_module, result)
     item["count"] = int(result.count)
-    GMItems.receive(node, item)
+    GMItemDatabase.receive(node, item)
     GMProgression.used(sheet, "craft", str(al.get("skill", "")), {"value": float(result.value)})
     sheet.emit_event(&"potion_brewed", {"name": str(result.name), "count": int(result.count), "effects": result.effects, "ingredients": base_ids})
     return {"ok": true, "detail": "You brew %s%s." % [str(result.name), " x%d" % int(result.count) if int(result.count) > 1 else ""], "item": item, "learned": learned}
@@ -448,15 +448,15 @@ static func brew(node: Node, base_ids: Array, at_station := true) -> Dictionary:
 ## A potion item from a brew result (or a GM's {name, effects, value}).
 static func potion_item(module: Dictionary, items_module: Dictionary, result: Dictionary) -> Dictionary:
     var al := section(module, "alchemy")
-    var base := GMItems._base(items_module, str(al.get("potion_base", "")))
+    var base := GMItemDatabase._base(items_module, str(al.get("potion_base", "")))
     var effects: Array = (result.get("effects", []) as Array).map(func(x: Dictionary) -> Dictionary:
         return {"effect": str(x.effect), "magnitude": snappedf(float(x.get("magnitude", 0)), 0.01), "duration": snappedf(float(x.get("duration", 0)), 0.01)})
     var key := "potion:" + JSON.stringify(effects) + str(result.get("name", ""))
-    var item := {"uid": "itm_%08x" % GMItems.fnv(key), "id": str(base.get("id", "potion")), "module": str(items_module.get("module_id", "")),
+    var item := {"uid": "itm_%08x" % GMItemDatabase.fnv(key), "id": str(base.get("id", "potion")), "module": str(items_module.get("module_id", "")),
         "base": str(base.get("id", "potion")), "name": str(result.get("name", "Potion")), "kind": str(base.get("kind", "consumable")), "slot": "",
         "tier": str(((items_module.get("tiers", [{}]) as Array)[0] as Dictionary).get("id", "")), "item_level": 1,
         "weight": float(base.get("weight", 0)), "value": int(result.get("value", 0)), "count": 1, "modifiers": {}, "affixes": [], "identified": true,
-        "stack": true, "stack_key": "%08x" % GMItems.fnv(key), "potion": {"effects": effects, "harmful": bool(result.get("harmful", false))}}
+        "stack": true, "stack_key": "%08x" % GMItemDatabase.fnv(key), "potion": {"effects": effects, "harmful": bool(result.get("harmful", false))}}
     if not str(base.get("art", "")).is_empty():
         item["art"] = str(base.art)
     return item
@@ -473,10 +473,10 @@ static func _apply(source: Node, target: Node, label: Dictionary, list: Array, m
         if not e.is_empty():
             GMMagic.apply_effect(source, target, label, {}, e, {"magnitude": float(x.get("magnitude", 0)), "duration": float(x.get("duration", 0))}, fake)
 
-## Drink a potion (GMItems.use calls this). Poisons hurt the drinker too.
+## Drink a potion (GMItemDatabase.use calls this). Poisons hurt the drinker too.
 static func drink(node: Node, item: Dictionary) -> Dictionary:
     var module := module_for(node)
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory") as GMInventoryComponent
     if module.is_empty() or inv == null:
         return {"ok": false, "detail": "You cannot drink that."}
     _apply(node, node, {"id": "potion:%s" % str(item.get("base", "")), "name": str(item.get("name", ""))}, item.potion.get("effects", []), module)
@@ -488,7 +488,7 @@ static func drink(node: Node, item: Dictionary) -> Dictionary:
 static func eat(node: Node, item: Dictionary) -> Dictionary:
     var module := module_for(node)
     var al := section(module, "alchemy")
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory") as GMInventoryComponent
     var sheet := _sheet(node)
     var eat_rule: Dictionary = al.get("eat", {}) if al.get("eat") is Dictionary else {}
     if al.is_empty() or inv == null or sheet == null or not bool(eat_rule.get("enabled", true)):
@@ -522,7 +522,7 @@ static func coat(node: Node, uid: String) -> Dictionary:
     var module := module_for(node)
     var al := section(module, "alchemy")
     var rule: Dictionary = al.get("poison", {}) if al.get("poison") is Dictionary else {}
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory") as GMInventoryComponent
     if al.is_empty() or inv == null or not bool(rule.get("enabled", false)):
         return {"ok": false, "detail": "You cannot coat a weapon."}
     var item := inv.find_item(uid)
@@ -536,7 +536,7 @@ static func coat(node: Node, uid: String) -> Dictionary:
     weapon["coating"] = {"name": str(item.get("name", "")), "effects": harmful, "hits": maxi(1, int(floor(_eval(rule.get("hits", "1"), _names(node)))))}
     inv.consume(str(item.get("uid", uid)))
     inv.touch()
-    (GMItems._comp(node, "sheet") as GMSheetComponent).emit_event(&"weapon_coated", {"weapon": str(weapon.get("uid", "")), "poison": str(item.get("name", ""))})
+    (GMItemDatabase._comp(node, "sheet") as GMSheetComponent).emit_event(&"weapon_coated", {"weapon": str(weapon.get("uid", "")), "poison": str(item.get("name", ""))})
     return {"ok": true, "detail": "You coat %s with %s." % [str(weapon.get("name", "")), str(item.get("name", ""))]}
 
 ## A coated weapon struck: the coating's effects land, and one hit is used.
@@ -548,7 +548,7 @@ static func on_hit(attacker: Node, target: Node, weapon: Dictionary) -> void:
     coating["hits"] = int(coating.get("hits", 1)) - 1
     if int(coating.hits) <= 0:
         weapon.erase("coating")
-    var inv := GMItems._comp(attacker, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(attacker, "inventory") as GMInventoryComponent
     if inv != null:
         inv.touch()
 
@@ -563,7 +563,7 @@ static func _needs_station(node: Node, en: Dictionary, at_station: bool) -> Dict
 static func enchant(node: Node, uid: String, effect_id: String, at_station := true) -> Dictionary:
     var module := module_for(node)
     var en := section(module, "enchanting")
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory") as GMInventoryComponent
     var sheet := _sheet(node)
     if en.is_empty() or inv == null or sheet == null:
         return {"ok": false, "detail": "You cannot enchant."}
@@ -580,7 +580,7 @@ static func enchant(node: Node, uid: String, effect_id: String, at_station := tr
         return result
     var reagent: Dictionary = result.reagent
     if int(reagent.count) > 0 and count_of(inv, str(reagent.base)) < int(reagent.count):
-        var rb := GMItems._base(items_module_for(node), str(reagent.base))
+        var rb := GMItemDatabase._base(items_module_for(node), str(reagent.base))
         return {"ok": false, "detail": "You need %d %s." % [int(reagent.count), str(rb.get("name", reagent.base))]}
     _take(inv, str(reagent.base), int(reagent.count))
     _apply_bind(node, inv.find_item(uid), result)
@@ -593,8 +593,8 @@ static func _apply_bind(node: Node, item: Dictionary, result: Dictionary) -> voi
     item["name"] = str(result.name)
     item["value"] = int(result.value)
     item["identified"] = true
-    (GMItems._comp(node, "inventory") as GMInventoryComponent).touch()
-    GMItems.sync(node)
+    (GMItemDatabase._comp(node, "inventory") as GMInventoryComponent).touch()
+    GMItemDatabase.sync(node)
 
 static func _bound_text(result: Dictionary) -> String:
     var bits: Array = []
@@ -611,7 +611,7 @@ static func infuse(node: Node, uid: String, potion_uid: String, at_station := tr
     var module := module_for(node)
     var al := section(module, "alchemy")
     var inf: Dictionary = al.get("infuse", {}) if al.get("infuse") is Dictionary else {}
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory") as GMInventoryComponent
     var sheet := _sheet(node)
     if al.is_empty() or inf.is_empty() or not bool(inf.get("enabled", true)) or inv == null or sheet == null:
         return {"ok": false, "detail": "You cannot infuse."}
@@ -635,7 +635,7 @@ static func fuse(node: Node, uid: String, source_uid: String, at_station := true
     var module := module_for(node)
     var st: Dictionary = module.get("stacking", {}) if module.get("stacking") is Dictionary else {}
     var fu: Dictionary = st.get("fuse", {}) if st.get("fuse") is Dictionary else {}
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory") as GMInventoryComponent
     var sheet := _sheet(node)
     if fu.is_empty() or inv == null or sheet == null:
         return {"ok": false, "detail": "You cannot fuse."}
@@ -658,7 +658,7 @@ static func disenchant(node: Node, uid: String, at_station := true) -> Dictionar
     var module := module_for(node)
     var en := section(module, "enchanting")
     var dis: Dictionary = en.get("disenchant", {}) if en.get("disenchant") is Dictionary else {}
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory") as GMInventoryComponent
     var sheet := _sheet(node)
     if en.is_empty() or inv == null or sheet == null or not bool(dis.get("enabled", true)):
         return {"ok": false, "detail": "You cannot disenchant."}
@@ -699,7 +699,7 @@ static func disenchant(node: Node, uid: String, at_station := true) -> Dictionar
 ## What an agent or the GM sees: carried ingredients with known effects, known enchantments, stations near.
 static func summary(node: Node) -> Dictionary:
     var module := module_for(node)
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory") as GMInventoryComponent
     if module.is_empty() or inv == null:
         return {}
     var bases := ingredient_bases(items_module_for(node))

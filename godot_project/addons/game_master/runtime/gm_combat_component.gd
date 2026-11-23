@@ -51,11 +51,11 @@ func attack(target: Node) -> bool:
         # d20 rules (docs/COMBAT.md): an attack roll against armor class decides the hit, dice the damage.
         if not GMCombatRules.can_act(entity):
             return false
-        var blow := GMCombatRules.attack(entity, target, rules, GMItems.rng)
+        var blow := GMCombatRules.attack(entity, target, rules, GMItemDatabase.rng)
         _cooldown_remaining = attack_cooldown
         emit_event(&"attack_roll", {"target": str(target.get_meta("gm_save_id", target.name)), "hit": blow.hit, "crit": blow.crit,
             "natural": blow.natural, "total": blow.total, "armor_class": blow.armor_class, "edge": blow.edge, "text": blow.text})
-        var asheet := GMItems._comp(entity, "sheet") as GMSheetComponent
+        var asheet := GMItemDatabase._comp(entity, "sheet") as GMSheetComponent
         if asheet != null:
             GMProgression.used(asheet, "attack", GMProgression.attack_skill(asheet, GMCombatRules.style_of(rules, GMCombatRules.weapon_of(entity))),
                 {"hit": 1.0 if bool(blow.hit) else 0.0, "crit": 1.0 if bool(blow.crit) else 0.0})
@@ -71,7 +71,7 @@ func attack(target: Node) -> bool:
         if health == null or health.apply_damage(damage, &"physical") <= 0.0:
             return false
     _cooldown_remaining = attack_cooldown
-    GMItems.on_attack(entity, target)  # on-hit affixes of the weapon, and wear (docs/ITEMS.md)
+    GMItemDatabase.on_attack(entity, target)  # on-hit affixes of the weapon, and wear (docs/ITEMS.md)
     attack_performed.emit(target, damage)
     emit_event(&"attack", {"target": str(target.get_path()), "damage": damage})
     if was_alive and target_health.current_health <= target_health.death_threshold:

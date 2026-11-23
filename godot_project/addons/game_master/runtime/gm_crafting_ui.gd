@@ -75,7 +75,7 @@ func player() -> Node:
     return p if is_instance_valid(p) else null
 
 func _inv() -> GMInventoryComponent:
-    return GMItems._comp(player(), "inventory") as GMInventoryComponent if is_instance_valid(player()) else null
+    return GMItemDatabase._comp(player(), "inventory") if is_instance_valid(player()) else null
 
 func _alc(result: Dictionary) -> bool:
     alchemy_message = str(result.get("detail", ""))
@@ -168,7 +168,7 @@ func eat() -> bool:
         return false
     for it in inv.items:
         if it is Dictionary and str(it.get("base", "")) == stock_choice:
-            var ok := _alc(GMItems.use(player(), str(it.get("uid", it.get("id", "")))))
+            var ok := _alc(GMItemDatabase.use(player(), str(it.get("uid", it.get("id", "")))))
             if GMCrafting.count_of(inv, stock_choice) == 0:
                 picked.erase(stock_choice)
             return ok
@@ -200,7 +200,7 @@ func item_rows() -> Array:
         if it is Dictionary and kinds.has(str(it.get("kind", ""))):
             var magic: Array = (it.get("affixes", []) as Array).map(func(a: Dictionary) -> String:
                 return "%s %d%s" % [str(a.get("name", a.get("effect", ""))), int(a.get("value", 0)), "x%d" % int(a.layers) if int(a.get("layers", 1)) > 1 else ""])
-            out.append({"id": str(it.get("uid", "")), "text": "%s%s%s" % ["~ " if str(it.get("uid", "")) == marked else "", GMItems.title_of(it),
+            out.append({"id": str(it.get("uid", "")), "text": "%s%s%s" % ["~ " if str(it.get("uid", "")) == marked else "", GMItemDatabase.title_of(it),
                 ("   [%s]" % ", ".join(magic)) if not magic.is_empty() and bool(it.get("identified", true)) else ""]})
     return out
 
@@ -221,7 +221,7 @@ func enchant_text() -> String:
     if not effect_choice.is_empty():
         var r := GMCrafting.enchant_result(module, GMCrafting.effects_of(module), item, effect_choice, GMCrafting._names(who))
         if bool(r.ok):
-            var rb := GMItems._base(GMCrafting.items_module_for(who), str(r.reagent.base))
+            var rb := GMItemDatabase._base(GMCrafting.items_module_for(who), str(r.reagent.base))
             lines.append("Enchant: %s   (needs %d %s, carrying %d)" % [GMCrafting._bound_text(r), int(r.reagent.count), str(rb.get("name", r.reagent.base)),
                 GMCrafting.count_of(inv, str(r.reagent.base))])
         else:

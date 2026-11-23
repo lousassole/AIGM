@@ -1,62 +1,70 @@
-extends GMRuntimeComponent
-class_name GMInventoryComponent
+class_name GMInventoryComponent extends GMRuntimeComponent
 
-signal equipment_changed(slot: String, item: GMItem)
+## ARPG Inventory and Equipment System
+## Manages owned items and current equipment slots.
 
-const SLOTS = {
-    "head": GMItem.Slot.HEAD,
-    "chest": GMItem.Slot.CHEST,
-    "legs": GMItem.Slot.LEGS,
-    "main_hand": GMItem.Slot.MAIN_HAND,
-    "off_hand": GMItem.Slot.OFF_HAND,
-    "ring_1": GMItem.Slot.RING_1,
-    "ring_2": GMItem.Slot.RING_2,
-    "amulet": GMItem.Slot.AMULET,
-}
+# The current equipment mapping: { "slot_name": GMItem }
+var equipment: Dictionary = {}
 
-var equipped_items: Dictionary = {} 
-var stash: Array[GMItem] = []
+# The stash of unequipped items: [ GMItem, ... ]
+var stash: Array = []
 
+func _ready() -> void:
+	pass
+
+## Equip an item from the stash or a provided resource
 func equip_item(item: GMItem) -> bool:
-    if item.slot == GMItem.Slot.NONE: return false
-    var slot_name = ""
-    for name in SLOTS:
-        if SLOTS[name] == item.slot:
-            if equipped_items.has(name):
-                stash.append(equipped_items[name])
-            slot_name = name
-            break
-    if slot_name == "": return false
-    equipped_items[slot_name] = item
-    equipment_changed.emit(slot_name, item)
-    return true
+	if not item:
+		return false
+		
+	if item.slot == "general":
+		stash.append(item)
+		return true
+		
+	if equipment.has(item.slot):
+		unequip_item(item.slot)
+		
+	equipment[item.slot] = item
+	mark_changed()
+	_update_entity_stats()
+	return true
 
-func remove_part_from_item(item: GMItem, part_id: String, skill_level: int = 0) -> GMItem:
-    if not item or not item.parts.has(part_id): return null
-    var rarity_req = int(item.parts[part_id].rarity) * 10
-    if skill_level < rarity_req:
-        item.parts.erase(part_id)
-        return null
-    var part = item.parts[part_id]
-    item.parts.erase(part_id)
-    stash.append(part)
-    return part
+## Unequip item from a specific slot
+func unequip_item(slot: String) -> GMItem:
+	if not equipment.has(slot):
+		return null
+		
+	var item = equipment[slot]
+	equipment.erase(slot)
+	stash.append(item)
+	mark_changed()
+	_update_entity_stats()
+	return item
 
-func remove_upgrade_from_item(item: GMItem, upgrade_index: int, skill_level: int = 0) -> GMItem:
-    if not item or upgrade_index < 0 or upgrade_index >= item.upgrade_slots.size(): return null
-    var upgrade = item.upgrade_slots[upgrade_index]
-    var rarity_req = int(upgrade.rarity) * 10
-    if skill_level < rarity_req:
-        item.upgrade_slots.remove_at(upgrade_index)
-        return null
-    item.upgrade_slots.remove_at(upgrade_index)
-    stash.append(upgrade)
-    return upgrade
+## Get total modifier for a specific stat from all equipped gear
+func get_total_modifier(stat_name: String) -> float:
+	var total = 0.0
+	for item in equipment.values():
+		total += item.get_stat(stat_name)
+	return total
+
+func _update_entity_stats() -> void:
+	var parent = get_parent()
+	if parent:
+		parent.emit_signal("gear_changed")
+		var runtime = parent.get_node_or_null("RuntimeComponents")
+		if runtime:
+			var sheet = runtime.get_component_by_type("sheet")
+			if sheet:
+				sheet._refresh()
 
 func capture_state() -> Dictionary:
-    return { "equipped": equipped_items, "stash": stash }
+	return {
+		"equipment": equipment,
+		"stash": stash
+	}
 
-func restore_state(data: Dictionary) -> bool:
-    equipped_items = data.get("equipped", {})
-    stash = data.get("stash", [])
-    return true
+func restore_state(data: Dictionary) -> void:
+	equipment = data.get("equipment", {})
+	stash = data.get("stash", [])
+	_update_entity_stats()

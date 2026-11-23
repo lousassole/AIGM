@@ -5,7 +5,7 @@ extends Node
 ## - container (interact near a chest or corpse): the pack beside the container; drag between them, or
 ##   Take all. A chest fills from its loot table the first time it is opened.
 ## Grids reach the screen as {ref: "player|<grid>" or "container|<grid>", width, height, module, items}.
-## The rules live in GMInventoryComponent and GMItems; agents reach them through their own actions.
+## The rules live in GMInventoryComponent and GMItemDatabase; agents reach them through their own actions.
 
 var selected := ""      # uid of the selected item (the player's or the container's)
 var pending_use := ""   # an item used on another item waits here until that item is chosen
@@ -31,8 +31,8 @@ func _ready() -> void:
     ui.register_action("gear_move", func(_args: Dictionary, payload: String) -> bool: return _say(move(payload)))
     ui.register_action("gear_take_all", func(_args: Dictionary, _sel: String) -> bool: return _say(take_all()))
     ui.register_action("gear_equip", func(_args: Dictionary, _sel: String) -> bool: return _say(toggle_equip()))
-    ui.register_action("gear_identify", func(_args: Dictionary, _sel: String) -> bool: return _say(GMItems.identify(player(), selected)))
-    ui.register_action("gear_repair", func(_args: Dictionary, _sel: String) -> bool: return _say(GMItems.repair(player(), selected)))
+    ui.register_action("gear_identify", func(_args: Dictionary, _sel: String) -> bool: return _say(GMItemDatabase.identify(player(), selected)))
+    ui.register_action("gear_repair", func(_args: Dictionary, _sel: String) -> bool: return _say(GMItemDatabase.repair(player(), selected)))
     ui.register_action("gear_use", func(_args: Dictionary, _sel: String) -> bool: return _say(use_selected()))
 
 func player() -> Node:
@@ -47,7 +47,7 @@ func _owner(name: String) -> Node:
     return player() if name == "player" else container() if name == "container" else null
 
 func _inventory(owner_node: Node = null) -> GMInventoryComponent:
-    return GMItems._comp(owner_node if owner_node != null else player(), "inventory") as GMInventoryComponent
+    return GMItemDatabase._comp(owner_node if owner_node != null else player(), "inventory") as GMInventoryComponent
 
 func _item(uid: String) -> Dictionary:
     for who in [player(), container()]:
@@ -79,8 +79,8 @@ func grid_data(owner_name: String, grid_id: String) -> Dictionary:
     var shown: Array = []
     for item in inv.items:
         if item is Dictionary and item.get("grid") is Dictionary and str(item.grid.get("in", "")) == grid_id:
-            var tier := GMItems._tier(GMItems._module_of(item), str(item.get("tier", "")))
-            shown.append((item as Dictionary).merged({"color": str(tier.get("color", "#c8c8c8")), "broken": GMItems.is_broken(item)}, true))
+            var tier := GMItemDatabase._tier(GMItemDatabase._module_of(item), str(item.get("tier", "")))
+            shown.append(item.merged({"color": str(tier.get("color", "#c8c8c8")), "broken": GMItemDatabase.is_broken(item)}, true))
     return {"ref": "%s|%s" % [owner_name, grid_id], "width": size.x, "height": size.y, "module": str(inv.inv_module().get("module_id", "")), "items": shown,
         "selected": selected}
 
@@ -91,8 +91,8 @@ func worn_items() -> Array:
     var out: Array = []
     for slot in inv.equipped:
         var item := inv.find_item(str(inv.equipped[slot]))
-        var tier := GMItems._tier(GMItems._module_of(item), str(item.get("tier", "")))
-        out.append({"id": str(inv.equipped[slot]), "text": "%s: %s%s" % [GMItems.worn_place(item, str(slot)), GMItems.title_of(item), " (broken)" if GMItems.is_broken(item) else ""],
+        var tier := GMItemDatabase._tier(GMItemDatabase._module_of(item), str(item.get("tier", "")))
+        out.append({"id": str(inv.equipped[slot]), "text": "%s: %s%s" % [GMItemDatabase.worn_place(item, str(slot)), GMItemDatabase.title_of(item), " (broken)" if GMItemDatabase.is_broken(item) else ""],
             "color": str(tier.get("color", ""))})
     return out
 
@@ -107,12 +107,12 @@ func detail_text() -> String:
     var item := _item(selected)
     if item.is_empty():
         return "Select an item."
-    var lines: Array = GMItems.describe(item)
+    var lines = GMItemDatabase.describe(item)
     if item.get("value") != null:
         lines.append("Worth %d" % int(item.value))
     if not pending_use.is_empty():
         lines.append("")
-        lines.append("Using %s: select its target and press Use." % GMItems.title_of(_item(pending_use)))
+        lines.append("Using %s: select its target and press Use." % GMItemDatabase.title_of(_item(pending_use)))
     return "\n".join(lines)
 
 func weight_text() -> String:
@@ -125,13 +125,13 @@ func weight_text() -> String:
         note = "  Overloaded: you cannot move."
     elif float(enc.speed) < 0.999:
         note = "  Encumbered: %d%% speed." % int(round(float(enc.speed) * 100.0))
-    return "Carrying %s of %s.%s" % [GMItems._num(snappedf(inv.current_weight(), 0.1)), GMItems._num(snappedf(inv.capacity(), 0.1)), note]
+    return "Carrying %s of %s.%s" % [GMItemDatabase._num(snappedf(inv.current_weight(), 0.1)), GMItemDatabase._num(snappedf(inv.capacity(), 0.1)), note]
 
 ## Open a chest or corpse beside the pack. A chest fills from its loot table on first opening.
 func open_container(node: Node, item_level := 1, seed_text := "") -> bool:
-    if node == null or GMItems._comp(node, "inventory") == null:
+    if node == null or GMItemDatabase._comp(node, "inventory") == null:
         return false
-    GMItems.fill_container(node, item_level, seed_text)
+    GMItemDatabase.fill_container(node, item_level, seed_text)
     _container = weakref(node)
     selected = ""
     message = ""
@@ -154,7 +154,7 @@ func move(payload: String) -> Dictionary:
     selected = str(p.get("uid", ""))
     if src == dst:
         return _inventory(src).place(str(p.uid), grid_id, int(p.get("x", 0)), int(p.get("y", 0)), float(p.get("a", 0)))
-    var done := GMItems.transfer(src, dst, str(p.uid), {"in": grid_id, "x": int(p.get("x", 0)), "y": int(p.get("y", 0)), "a": int(p.get("a", 0))})
+    var done := GMItemDatabase.transfer(src, dst, str(p.uid), {"in": grid_id, "x": int(p.get("x", 0)), "y": int(p.get("y", 0)), "a": int(p.get("a", 0))})
     if done.ok:
         selected = str(done.uid)
     return done
@@ -166,8 +166,8 @@ func take_all() -> Dictionary:
     var taken: Array = []
     var left := 0
     for item in _inventory(node).items.duplicate():
-        if GMItems.transfer(node, player(), str(item.get("uid", item.get("id", "")))).ok:
-            taken.append(GMItems.title_of(item))
+        if GMItemDatabase.transfer(node, player(), str(item.get("uid", item.get("id", "")))).ok:
+            taken.append(GMItemDatabase.title_of(item))
         else:
             left += 1
     if taken.is_empty():
@@ -191,11 +191,11 @@ func use_selected() -> Dictionary:
         pending_use = ""
         if source == selected or inv == null or inv.find_item(source).is_empty():
             return {"ok": false, "detail": "cancelled"}
-        return GMItems.use(player(), source, selected)
+        return GMItemDatabase.use(player(), source, selected)
     var item: Dictionary = inv.find_item(selected) if inv != null else {}
     if item.is_empty():
         return {"ok": false, "detail": "select one of your items first"}
     if item.get("use") is Dictionary and str(item.use.get("target", "")) == "item":
         pending_use = selected
-        return {"ok": true, "detail": "select the item to use %s on, then press Use" % GMItems.title_of(item)}
-    return GMItems.use(player(), selected)
+        return {"ok": true, "detail": "select the item to use %s on, then press Use" % GMItemDatabase.title_of(item)}
+    return GMItemDatabase.use(player(), selected)

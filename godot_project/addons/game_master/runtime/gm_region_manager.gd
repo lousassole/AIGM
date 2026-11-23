@@ -802,7 +802,7 @@ static func _distance_to_rect(p: Vector2, r: Rect2) -> float:
 ## (or its id). A door that names no key (from generator 4 or earlier) opens to any key.
 static func _has_key(actor: Node, door_key := "") -> bool:
     var runtime := actor.get_node_or_null("RuntimeComponents") if actor != null else null
-    var inventory: Variant = runtime.get_component_by_type("inventory") if runtime != null and runtime.has_method("get_component_by_type") else null
+    var inventory: GMInventoryComponent = runtime.get_component_by_type("inventory") as GMInventoryComponent if runtime != null and runtime.has_method("get_component_by_type") else null
     if inventory == null:
         return false
     for item in inventory.items:

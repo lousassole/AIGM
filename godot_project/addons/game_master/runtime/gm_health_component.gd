@@ -9,8 +9,8 @@ var current_health := 1.0
 var armor := 0.0
 var death_threshold := 0.0
 
-func initialize(owner_entity: Node, values: Dictionary) -> void:
-    super.initialize(owner_entity, values)
+func initialize(owner: Node, values: Dictionary) -> void:
+    super.initialize(owner, values)
     max_health = maxf(0.001, float(setting("max_health")))
     current_health = clampf(float(config.get("current_health", max_health)), 0.0, max_health)
     armor = maxf(0.0, float(setting("armor")))
@@ -19,7 +19,7 @@ func initialize(owner_entity: Node, values: Dictionary) -> void:
 func apply_damage(amount: float, damage_type: StringName = &"physical") -> float:
     if not initialized or amount <= 0.0 or current_health <= death_threshold:
         return 0.0
-    amount = GMItems.absorb(entity, amount, damage_type)  # worn pieces where the blow lands (hit locations)
+    amount = GMItemDatabase.absorb(owner, amount, damage_type)
     var applied := maxf(0.0, amount - armor)
     current_health = maxf(0.0, current_health - applied)
     mark_changed()

@@ -1,0 +1,26 @@
+{
+    "sharp": {
+        "name": "Sharp",
+        "type": "prefix",
+        "modifiers": {
+            "attack": 3
+        },
+        "rarity": "rare"
+    },
+    "rusty": {
+        "name": "Rusty",
+        "type": "prefix",
+        "modifiers": {
+            "attack": -2
+        },
+        "rarity": "common"
+    },
+    "swift": {
+        "name": "Swift",
+        "type": "prefix",
+        "modifiers": {
+            "speed": 1
+        },
+        "rarity": "uncommon"
+    }
+}

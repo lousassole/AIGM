@@ -1,0 +1,38 @@
+{
+    "iron_sword": {
+        "name": "Iron Sword",
+        "slot": "weapon",
+        "base_stats": {
+            "attack": 5
+        },
+        "rarity": "common",
+        "base_item": "iron_sword_base"
+    },
+    "leather_boots": {
+        "name": "Leather Boots",
+        "slot": "feet",
+        "base_stats": {
+            "speed": 2
+        },
+        "rarity": "common",
+        "base_item": "leather_boots_base"
+    },
+    "iron_sword_base": {
+        "name": "Iron Sword (Base)",
+        "slot": "weapon",
+        "base_stats": {
+            "attack": 5
+        },
+        "rarity": "common",
+        "base_item": null
+    },
+    "leather_boots_base": {
+        "name": "Leather Boots (Base)",
+        "slot": "feet",
+        "base_stats": {
+            "speed": 2
+        },
+        "rarity": "common",
+        "base_item": null
+    }
+}

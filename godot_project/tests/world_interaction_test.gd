@@ -197,7 +197,7 @@ func _run() -> void:
     world.add_child(holder)
     (holder.get_node("RuntimeComponents") as GMEntityRuntime).configure_from_entity({"components": [
         {"type": "inventory", "component_id": "inventory", "values": {"slot_capacity": 4, "weight_capacity": 10}}]})
-    var holder_inv := holder.get_node("RuntimeComponents").get_component_by_type("inventory") as GMInventoryComponent
+    var holder_inv: GMInventoryComponent = holder.get_node("RuntimeComponents").get_component_by_type("inventory") as GMInventoryComponent
     holder.global_position = walker.global_position
     var door_key := str(GMRegions.door(locked_id).key)
     _check(door_key == "key_%d_%d" % [locked_region.x, locked_region.y], "a locked door names its region's key")

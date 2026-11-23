@@ -19,7 +19,7 @@ func player() -> Node:
     return p if is_instance_valid(p) else null
 
 static func _sheet(node: Node) -> GMSheetComponent:
-    return GMItems._comp(node, "sheet") as GMSheetComponent if is_instance_valid(node) else null
+    return GMItemDatabase._comp(node, "sheet") as GMSheetComponent if is_instance_valid(node) else null
 
 ## The needs module of a character's sheet system, or {} (absent or switched off).
 static func module_for(node: Node) -> Dictionary:
@@ -43,7 +43,7 @@ static func _ensure(sheet: GMSheetComponent, module: Dictionary) -> void:
         sheet.needs["_at"] = now()
 
 func _names(node: Node) -> Dictionary:
-    var names := GMItems._names(node, {})
+    var names := GMItemDatabase._names(node, {})
     names.erase("item_level")
     var work := get_node_or_null("/root/GMWork")
     names["working"] = 1.0 if work != null and (work.jobs as Dictionary).has(str(node.get_meta("gm_save_id", node.name))) else 0.0
@@ -92,7 +92,7 @@ func apply_hours(node: Node, hours: float, mode := "awake") -> void:
     sheet.needs["_at"] = now()
     sheet.mark_changed()
     refresh(node)
-    var health := GMItems._comp(node, "health") as GMHealthComponent
+    var health := GMItemDatabase._comp(node, "health") as GMHealthComponent
     if hurt > 0.0 and health != null:
         health.apply_damage(hurt, &"need")
 
@@ -107,7 +107,7 @@ static func level_of(need: Dictionary, value: float) -> Dictionary:
 ## Put each need's level effect on the character, and report level changes (need_changed).
 func refresh(node: Node) -> void:
     var sheet := _sheet(node)
-    var fx := GMItems._comp(node, "effects") as GMEffectsComponent
+    var fx := GMItemDatabase._comp(node, "effects") as GMEffectsComponent
     var module := module_for(node)
     if sheet == null or module.is_empty():
         return
@@ -147,16 +147,16 @@ func change(node: Node, id: String, amount: float) -> void:
 static func spoiled(item: Dictionary) -> bool:
     return item.has("fresh_until") and now() > float(item.fresh_until)
 
-## Stamp food with when it spoils, and keep fresh and older food in separate stacks (GMItems.receive calls this).
+## Stamp food with when it spoils, and keep fresh and older food in separate stacks (GMItemDatabase.receive calls this).
 static func stamp(item: Dictionary) -> void:
     var hours := float((item.get("food", {}) as Dictionary).get("spoils_hours", 0))
     if hours > 0.0 and not item.has("fresh_until"):
         item["fresh_until"] = now() + hours * 60.0
         item["stack_key"] = "fresh:%d" % int(float(item.fresh_until) / 60.0)
 
-## Eat or drink a food item (GMItems.use calls this): needs fall, and raw or spoiled food may sicken.
+## Eat or drink a food item (GMItemDatabase.use calls this): needs fall, and raw or spoiled food may sicken.
 func eat(node: Node, item: Dictionary, consume := true) -> Dictionary:
-    var inv := GMItems._comp(node, "inventory") as GMInventoryComponent
+    var inv := GMItemDatabase._comp(node, "inventory")
     var sheet := _sheet(node)
     if inv == null:
         return {"ok": false, "detail": "You cannot eat that."}
@@ -171,7 +171,7 @@ func eat(node: Node, item: Dictionary, consume := true) -> Dictionary:
     var risk: Dictionary = food.get("rotten", {}) if rot and food.get("rotten") is Dictionary else (food.get("sick", {}) if food.get("sick") is Dictionary else {})
     var sick := false
     var rng := sheet._rng() if sheet != null else RandomNumberGenerator.new()
-    var fx := GMItems._comp(node, "effects") as GMEffectsComponent
+    var fx := GMItemDatabase._comp(node, "effects") as GMEffectsComponent
     if not risk.is_empty() and fx != null and rng.randf() * 100.0 < float(risk.get("chance", 0)):
         var clock := get_node_or_null("/root/GMClock")
         var rate := maxf(0.01, float(clock.get("minutes_per_second")) if clock != null else 1.0)
@@ -218,7 +218,7 @@ static func give_kit(node: Node) -> void:
     if not (data is Dictionary) or items_module.is_empty():
         return
     for k in (data as Dictionary).get("kit", []):
-        var item := GMItems.generate(items_module, GMTuning.integer("items.max_level"), "kit:%s" % str(k.get("base", "")), str(k.get("base", "")), [], "common")
+        var item := GMItemDatabase.generate(items_module, GMTuning.integer("items.max_level"), "kit:%s" % str(k.get("base", "")), str(k.get("base", "")), [], "common")
         if not item.is_empty():
             item["count"] = int(k.get("count", 1))
-            GMItems.receive(node, item)
+            GMItemDatabase.receive(node, item)

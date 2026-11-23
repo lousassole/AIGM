@@ -43,7 +43,7 @@ static func _regions() -> Node:
 
 ## The construction module of a character's sheet system, or {} (absent or switched off).
 static func module_for(node: Node) -> Dictionary:
-    var sheet := GMItems._comp(node, "sheet") as GMSheetComponent if is_instance_valid(node) else null
+    var sheet := GMItemDatabase._comp(node, "sheet") as GMSheetComponent if is_instance_valid(node) else null
     var m := GMRules.for_system(sheet.system_id, "construction") if sheet != null else {}
     return m if not m.is_empty() and bool(m.get("enabled", true)) else {}
 
@@ -119,7 +119,7 @@ static func problem(node: Node, id: String, center: Vector2, turn: String) -> St
             return "a door is in the way"
     if bool(def.get("blocks", true)):
         for other in node.get_tree().get_nodes_in_group("actors") + node.get_tree().get_nodes_in_group("gm_persistent"):
-            if other is Node2D and inner.has_point((other as Node2D).global_position) and GMItems._comp(other, "health") != null:
+            if other is Node2D and inner.has_point((other as Node2D).global_position) and GMItemDatabase._comp(other, "health") != null:
                 return "someone stands there"
     return ""
 
@@ -141,7 +141,7 @@ static func built(node: Node, id: String, center: Vector2, turn: String) -> void
             {"blueprint_id": "crate", "region": regions.key_at(center), "piece": oid, "name": str(def.get("name", "Crate"))}, {}) as Node2D
         if crate != null:
             crate.global_position = center
-    var sheet := GMItems._comp(node, "sheet") as GMSheetComponent
+    var sheet := GMItemDatabase._comp(node, "sheet") as GMSheetComponent
     if sheet != null:
         sheet.emit_event(&"piece_built", {"piece": id, "object": oid, "x": center.x, "y": center.y, "facing": turn})
 
@@ -153,7 +153,7 @@ static func _crate_of(info: Dictionary) -> Node:
 
 static func crate_empty(info: Dictionary) -> bool:
     var crate := _crate_of(info)
-    var inv := GMItems._comp(crate, "inventory") as GMInventoryComponent if crate != null else null
+    var inv := GMItemDatabase._comp(crate, "inventory") if crate != null else null
     return inv == null or inv.items.is_empty()
 
 ## Take a piece down: part of its materials come back (salvage percent), and the piece goes.
@@ -164,10 +164,10 @@ static func dismantle(node: Node, info: Dictionary) -> void:
     for m in info.def.get("materials", []):
         var n := int(floor(float(m.count) * share))
         if n > 0:
-            var item := GMItems.generate(GMCrafting.items_module_for(node), GMTuning.integer("items.max_level"), "salvage:%s" % str(m.base), str(m.base), [], "common")
+            var item := GMItemDatabase.generate(GMCrafting.items_module_for(node), GMTuning.integer("items.max_level"), "salvage:%s" % str(m.base), str(m.base), [], "common")
             if not item.is_empty():
                 item["count"] = n
-                GMItems.receive(node, item)
+                GMItemDatabase.receive(node, item)
     var crate := _crate_of(info)
     if crate != null:
         (Engine.get_main_loop() as SceneTree).root.get_node("GMWorld").despawn_entity(crate)
@@ -240,7 +240,7 @@ func piece_rows() -> Array:
     for id in pieces:
         var def: Dictionary = pieces[id]
         var cost: Array = (def.get("materials", []) as Array).map(func(m: Dictionary) -> String:
-            return "%d %s" % [int(m.count), str(GMItems._base(items_module, str(m.base)).get("name", m.base))])
+            return "%d %s" % [int(m.count), str(GMItemDatabase._base(items_module, str(m.base)).get("name", m.base))])
         var why := _lacks(who, str(id))
         out.append({"id": str(id), "text": "%s   %s%s" % [str(def.get("name", id)), ", ".join(cost), "" if why.is_empty() else "   (%s)" % why],
             "color": "" if why.is_empty() else "#8a8a8a"})

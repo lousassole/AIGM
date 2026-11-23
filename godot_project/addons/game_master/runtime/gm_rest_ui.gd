@@ -23,7 +23,7 @@ func status_text() -> String:
     var who := player()
     if who == null or GMRest.module_for(who).is_empty():
         return "Resting is off."
-    var health := GMItems._comp(who, "health") as GMHealthComponent
+    var health := GMItemDatabase._comp(who, "health") as GMHealthComponent
     var lines: Array = []
     if health != null:
         lines.append("Health %s / %s" % [GMMagic._num(health.current_health), GMMagic._num(health.max_health)])

@@ -4,12 +4,12 @@ class_name GMCombatRules
 ## roll (roll.dice, advantage keeps the better of two) plus the attack formula of the weapon's style, against the
 ## target's armor class. A natural crit_at always hits and is critical; a natural fumble_at always misses. A hit
 ## rolls the weapon's damage dice (doubled on a critical) plus the damage formula; the blow then strikes a body
-## region, where worn armor reduces it (GMItems.absorb). Conditions are effects naming a condition of the module:
+## region, where worn armor reduces it (GMItemDatabase.absorb). Conditions are effects naming a condition of the module:
 ## they grant advantage or disadvantage, stop actions, and change saves.
 ## Bonuses match mcp_server/combat.py: tests/fixtures/combat_vectors.json checks both.
 
 static func _comp(node: Node, kind: String) -> GMRuntimeComponent:
-    return GMItems._comp(node, kind) if is_instance_valid(node) else null
+    return GMItemDatabase._comp(node, kind) if is_instance_valid(node) else null
 
 static func module_for(node: Node) -> Dictionary:
     var sheet := _comp(node, "sheet") as GMSheetComponent
@@ -37,7 +37,7 @@ static func names_of(module: Dictionary, attributes: Dictionary, level: float, w
     out["power_bonus"] = power_bonus
     var ac := 0.0
     var cap := INF
-    for w in worn:
+    for w: Variant in worn:
         ac += float(w.get("ac", 0))
         if w.has("dex_cap"):
             cap = minf(cap, float(w.dex_cap))
@@ -56,7 +56,7 @@ static func summary(module: Dictionary, attributes: Dictionary, level: float, wo
     for a in attributes:
         saves[a] = float(n.get("mod_%s" % a, 0.0)) + (_eval((module.get("saves", {}) as Dictionary).get("proficient", "0"), n) if (profs.get("saves", []) as Array).has(a) else 0.0)
     var untrained: Array = []
-    for w in worn:
+    for w: Variant in worn:
         if (w.has("ac") or w.has("layer")) and not str(w.get("proficiency", "")).is_empty() and not (profs.get("armor", []) as Array).has(str(w.proficiency)):
             untrained.append(str(w.get("base", w.get("id", ""))))
     return {"armor_class": _eval(module.get("armor_class", "10"), n), "attack_bonus": _eval((module.get("attack", {}) as Dictionary).get(style, "0"), n),
@@ -67,19 +67,19 @@ static func summary(module: Dictionary, attributes: Dictionary, level: float, wo
 # ------------------------------------------------------------------ a character
 
 static func worn_of(node: Node) -> Array:
-    var inv := _comp(node, "inventory") as GMInventoryComponent
+    var inv := _comp(node, "inventory")
     var out: Array = []
     if inv != null:
         for key in inv.equipped:
             var it := inv.find_item(str(inv.equipped[key]))
-            if not it.is_empty() and not GMItems.is_broken(it):
+            if not it.is_empty() and not GMItemDatabase.is_broken(it):
                 out.append(it)
     return out
 
 static func weapon_of(node: Node) -> Dictionary:
-    var inv := _comp(node, "inventory") as GMInventoryComponent
+    var inv := _comp(node, "inventory")
     var w := inv.equipped_item("main_hand") if inv != null else {}
-    return w if not w.is_empty() and not GMItems.is_broken(w) and w.has("damage_dice") else {}
+    return w if not w.is_empty() and not GMItemDatabase.is_broken(w) and w.has("damage_dice") else {}
 
 ## Combat numbers of a living character: armor class, attack and damage bonus, damage dice, saves, conditions.
 static func summary_of(node: Node) -> Dictionary:
