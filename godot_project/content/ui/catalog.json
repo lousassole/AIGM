@@ -435,17 +435,16 @@
         "label": "string"
       }
     },
-    "restore_checkpoint": {
-      "permission": "checkpoint",
+    "sheet_raise": {
+      "permission": "ui",
+      "args": {}
+    },
+    "sheet_ability_pick": {
+      "permission": "ui",
       "args": {},
       "takes_selection": true
     },
-    "activate_profile": {
-      "permission": "profiles",
-      "args": {},
-      "takes_selection": true
-    },
-    "lore_next_page": {
+    "creator_color": {
       "permission": "ui",
       "args": {}
     },
@@ -511,15 +510,6 @@
       "takes_selection": false
     },
     "sheet_select": {
-      "permission": "ui",
-      "args": {},
-      "takes_selection": true
-    },
-    "sheet_raise": {
-      "permission": "ui",
-      "args": {}
-    },
-    "creator_color": {
       "permission": "ui",
       "args": {},
       "takes_selection": true

@@ -130,6 +130,12 @@ func register_action(action: String, handler: Callable) -> void:
 
 func _register_builtin_actions() -> void:
     register_action("open_screen", func(args: Dictionary, _sel: String) -> bool: return open_screen(str(args.get("screen", ""))))
+    register_action("sheet_ability_pick", func(_args: Dictionary, sel: String) -> bool:
+        var sheet := get_node_or_null("/root/GMSheetComponent")
+        if sheet == null or sel.is_empty():
+            return false
+        return sheet.raise_rating("skill", sel)
+    )
     register_action("close_screen", func(_args: Dictionary, _sel: String) -> bool: return close_screen())
     register_action("emit_event", func(args: Dictionary, _sel: String) -> bool:
         var bus := get_node_or_null("/root/GMEvents")

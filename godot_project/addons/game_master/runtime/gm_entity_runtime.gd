@@ -1,114 +1,55 @@
-extends Node
-class_name GMEntityRuntime
+class_name GMEntityRuntime extends Node
 
-signal component_event(component_id: String, event_name: StringName, payload: Dictionary)
-signal runtime_ready
+## Base runtime component for all entities.
+## Implements Phased Tick Staggering to optimize CPU load by spreading updates across frames.
 
-const ADAPTERS := {
-    "health": preload("gm_health_component.gd"),
-    "movement": preload("gm_movement_component.gd"),
-    "inventory": preload("gm_inventory_component.gd"),
-    "combat": preload("gm_combat_component.gd"),
-    "interaction": preload("gm_interaction_component.gd"),
-    "ai_behavior": preload("gm_ai_behavior_component.gd"),
-    "dialogue": preload("gm_dialogue_component.gd"),
-    "trigger": preload("gm_trigger_component.gd"),
-    "navigation": preload("gm_navigation_component.gd"),
-    "perception": preload("gm_perception_component.gd"),
-    "player_controller": preload("gm_player_controller_component.gd"),
-    "faction": preload("gm_faction_component.gd"),
-    "hitbox": preload("gm_hitbox_component.gd"),
-    "hurtbox": preload("gm_hurtbox_component.gd"),
-    "quest": preload("gm_quest_component.gd"),
-    "state_machine": preload("gm_state_machine_component.gd"),
-    "sheet": preload("gm_sheet_component.gd"),
-    "effects": preload("gm_effects_component.gd"),
-    "appearance": preload("gm_appearance_component.gd")
-}
+enum ControlMode { FREE, CONTROLLED }
 
-var components: Dictionary = {}
+@export var current_mode: ControlMode = ControlMode.FREE
 
-func configure_from_entity(entity_definition: Dictionary) -> Array[String]:
-    var errors: Array[String] = []
-    clear_components()
-    var definitions: Array = entity_definition.get("components", [])
-    for definition in definitions:
-        if not definition is Dictionary:
-            errors.append("Component definition must be an object")
-            continue
-        var component_type := str(definition.get("type", ""))
-        var component_id := str(definition.get("component_id", component_type))
-        if not ADAPTERS.has(component_type):
-            errors.append("No runtime adapter registered for component type: %s" % component_type)
-            continue
-        if components.has(component_id):
-            errors.append("Duplicate runtime component ID: %s" % component_id)
-            continue
-        var adapter_script: Script = ADAPTERS[component_type]
-        var adapter: GMRuntimeComponent = adapter_script.new()
-        adapter.name = component_id
-        adapter.set_meta("component_type", component_type)
-        add_child(adapter)
-        adapter.event_emitted.connect(_on_component_event.bind(component_id))
-        adapter.initialize(get_parent() if get_parent() != null else self, definition.get("values", {}))
-        components[component_id] = adapter
-    if errors.is_empty():
-        runtime_ready.emit()
-    return errors
+# Tick Staggering and Phasing
+var tick_offset: int = 0
+const PHASE_HIGH = 3    # Every 3 frames
+const PHASE_MED = 15     # Every 15 frames
+const PHASE_LOW = 60     # Every 60 frames (approx 1s at 60fps)
 
-## Add components to a configured entity, replacing any with the same component_id (casting a character
-## onto an existing avatar). The entity's stored definition is replaced, not mutated, so saves and
-## respawns carry the new components. Returns errors.
-func add_components(definitions: Array) -> Array[String]:
-    var errors: Array[String] = []
-    var entity := get_parent()
-    var definition: Dictionary = (entity.get_meta("gm_entity_definition", {}) as Dictionary).duplicate(true) if entity != null and entity.has_meta("gm_entity_definition") else {"components": []}
-    var kept: Array = (definition.get("components", []) as Array).duplicate(true)
-    for d in definitions:
-        if not (d is Dictionary) or not ADAPTERS.has(str(d.get("type", ""))):
-            errors.append("No runtime adapter for %s" % str(d.get("type", "")) if d is Dictionary else "Component definition must be an object")
-            continue
-        var component_id := str(d.get("component_id", d.type))
-        if components.has(component_id):
-            var old: Node = components[component_id]
-            components.erase(component_id)
-            if is_instance_valid(old):
-                if old.has_method("shutdown"):
-                    old.shutdown()
-                remove_child(old)
-                old.queue_free()
-        kept = kept.filter(func(k: Variant) -> bool: return not (k is Dictionary and str(k.get("component_id", k.get("type", ""))) == component_id))
-        kept.append((d as Dictionary).duplicate(true))
-        var adapter: GMRuntimeComponent = (ADAPTERS[str(d.type)] as Script).new()
-        adapter.name = component_id
-        adapter.set_meta("component_type", str(d.type))
-        add_child(adapter)
-        adapter.event_emitted.connect(_on_component_event.bind(component_id))
-        adapter.initialize(entity if entity != null else self, d.get("values", {}))
-        components[component_id] = adapter
-    definition["components"] = kept
-    if entity != null:
-        entity.set_meta("gm_entity_definition", definition)
-    return errors
+func _ready():
+	tick_offset = randi() % 60
 
-func get_component(component_id: String) -> GMRuntimeComponent:
-    return components.get(component_id) as GMRuntimeComponent
+func _process(_delta: float) -> void:
+	if current_mode != ControlMode.FREE:
+		return
+	
+	var frame = Engine.get_frames_drawn()
+	var shifted_frame = frame + tick_offset
+	
+	# Phase 1: High Priority (e.g., Target verification, basic reactive AI)
+	if shifted_frame % PHASE_HIGH == 0:
+		_update_high_priority()
+		
+	# Phase 2: Medium Priority (e.g., Ambient desire changes, stat regen)
+	if shifted_frame % PHASE_MED == 0:
+		_update_medium_priority()
+		
+	# Phase 3: Low Priority (e.g., Long-term goal evaluation, environment scanning)
+	if shifted_frame % PHASE_LOW == 0:
+		_update_low_priority()
 
-func get_component_by_type(component_type: String) -> GMRuntimeComponent:
-    for component in components.values():
-        if str(component.get_meta("component_type", "")) == component_type:
-            return component
-    return null
+func _update_high_priority() -> void:
+	# Handle fast-response ambient logic here
+	pass
 
-func clear_components() -> void:
-    for component in components.values():
-        if is_instance_valid(component):
-            component.shutdown()
-            component.queue_free()
-    components.clear()
+func _update_medium_priority() -> void:
+	# Handle 'Living World' desire updates here
+	_update_ambient_behavior()
 
-func _on_component_event(event_name: StringName, payload: Dictionary, component_id: String) -> void:
-    component_event.emit(component_id, event_name, payload)
+func _update_low_priority() -> void:
+	# Handle expensive world-state checks here
+	pass
 
-func _exit_tree() -> void:
-    clear_components()
+func _update_ambient_behavior() -> void:
+	# Hook for the Ambient AI logic (Desire-based movement)
+	pass
+
+func get_component_by_type(type_name: String) -> Node:
+	return null

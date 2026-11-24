@@ -22,7 +22,10 @@ func initialize(owner_entity: Node, values: Dictionary) -> void:
 func _process(delta: float) -> void:
     _cooldown_remaining = maxf(0.0, _cooldown_remaining - delta)
 
-func attack(target: Node) -> bool:
+func attack(target: Node) -> void:
+	var runtime = get_parent()
+	if runtime is GMEntityRuntime and runtime.current_mode == GMEntityRuntime.ControlMode.CONTROLLED:
+		return
     if not initialized or not is_instance_valid(target) or _cooldown_remaining > 0.0:
         return false
     if entity is Node3D and target is Node3D and (entity as Node3D).global_position.distance_to((target as Node3D).global_position) > attack_range:
@@ -64,7 +67,10 @@ func attack(target: Node) -> bool:
         damage = float(blow.damage)
     var hurtbox := runtime.get_component_by_type("hurtbox") as GMHurtboxComponent
     if hurtbox != null:
-        if hurtbox.receive_damage(damage, entity, &"physical") <= 0.0:
+        # Use utility for damage calculation
+        var mitigation := 0.0 # Mitigation logic would go here if extracted from GMItemDatabase.absorb
+        var final_damage := GMCombatUtils.calculate_damage(damage, mitigation)
+        if hurtbox.receive_damage(final_damage, entity, &"physical") <= 0.0:
             return false
     else:
         var health := runtime.get_component_by_type("health") as GMHealthComponent
