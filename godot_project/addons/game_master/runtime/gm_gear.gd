@@ -50,7 +50,7 @@ func _inventory(owner_node: Node = null) -> GMInventoryComponent:
     return GMItemDatabase._comp(owner_node if owner_node != null else player(), "inventory") as GMInventoryComponent
 
 func _item(uid: String) -> Dictionary:
-    for who in [player(), container()]:
+    for who: Variant in [player(), container()]:
         var inv := _inventory(who) if who != null else null
         if inv != null and not uid.is_empty() and not inv.find_item(uid).is_empty():
             return inv.find_item(uid)
@@ -64,7 +64,7 @@ func _bag_id() -> String:
     var inv := _inventory()
     if inv == null or not inv.is_grid():
         return ""
-    for gid in inv.grids():
+    for gid: Variant in inv.grids():
         if gid != "pack":
             return str(gid)
     return ""
@@ -77,7 +77,7 @@ func grid_data(owner_name: String, grid_id: String) -> Dictionary:
         return {}
     var size: Vector2i = inv.grids()[grid_id]
     var shown: Array = []
-    for item in inv.items:
+    for item: Variant in inv.items:
         if item is Dictionary and item.get("grid") is Dictionary and str(item.grid.get("in", "")) == grid_id:
             var tier := GMItemDatabase._tier(GMItemDatabase._module_of(item), str(item.get("tier", "")))
             shown.append(item.merged({"color": str(tier.get("color", "#c8c8c8")), "broken": GMItemDatabase.is_broken(item)}, true))
@@ -89,7 +89,7 @@ func worn_items() -> Array:
     if inv == null:
         return []
     var out: Array = []
-    for slot in inv.equipped:
+    for slot: Variant in inv.equipped:
         var item := inv.find_item(str(inv.equipped[slot]))
         var tier := GMItemDatabase._tier(GMItemDatabase._module_of(item), str(item.get("tier", "")))
         out.append({"id": str(inv.equipped[slot]), "text": "%s: %s%s" % [GMItemDatabase.worn_place(item, str(slot)), GMItemDatabase.title_of(item), " (broken)" if GMItemDatabase.is_broken(item) else ""],
@@ -165,7 +165,7 @@ func take_all() -> Dictionary:
         return {"ok": false, "detail": "no container is open"}
     var taken: Array = []
     var left := 0
-    for item in _inventory(node).items.duplicate():
+    for item: Variant in _inventory(node).items.duplicate():
         if GMItemDatabase.transfer(node, player(), str(item.get("uid", item.get("id", "")))).ok:
             taken.append(GMItemDatabase.title_of(item))
         else:
@@ -178,7 +178,7 @@ func toggle_equip() -> Dictionary:
     var inv := _inventory()
     if inv == null or inv.find_item(selected).is_empty():
         return {"ok": false, "detail": "select one of your items first"}
-    for slot in inv.equipped:
+    for slot: Variant in inv.equipped:
         if str(inv.equipped[slot]) == selected:
             return inv.unequip(str(slot))
     return inv.equip(selected)

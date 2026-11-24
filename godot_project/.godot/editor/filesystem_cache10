@@ -7,7 +7,7 @@ runtime_adapters.json::JSON::-1::1795020415::0::1::::<><><>0<>0<><>::
 game_entity_resource.gd::GDScript::4160950212556139305::1795020415::0::1::::GameEntityResource<>Resource<><>0<>1<><>::
 plugin.cfg::TextFile::-1::1795020415::0::1::::<><><>0<>0<><>::
 plugin.gd::GDScript::441485673914212258::1795020415::0::1::::<>EditorPlugin<><>0<>1<><>::
-::res://addons/game_master/runtime/::1795464861
+::res://addons/game_master/runtime/::1795468041
 AGENTS.md::TextFile::-1::1795020415::0::1::::<><><>0<>0<><>::
 gm_advancement.gd::GDScript::4250612485784571688::1795020415::0::1::::GMAdvancement<>RefCounted<><>0<>0<><>::
 gm_agent_link.gd::GDScript::7628236894298718187::1795455307::0::1::::<>Node<><>0<>0<><>::
@@ -37,7 +37,7 @@ gm_faction_component.gd::GDScript::6668266189068936518::1795020415::0::1::::GMFa
 gm_feedback.gd::GDScript::8368741966877588849::1795020415::0::1::::<>Node<><>0<>0<><>::
 gm_file_util.gd::GDScript::6993180778578413566::1795096892::0::1::::GMFileUtil<>RefCounted<><>0<>0<><>::
 gm_forge_master.gd::GDScript::2330658005974400253::1795099040::0::1::::GMForgeMaster<>GMHubService<><>0<>0<><>::
-gm_gear.gd::GDScript::59601436355550178::1795462876::0::1::::<>Node<><>0<>0<><>::
+gm_gear.gd::GDScript::59601436355550178::1795466102::0::1::::<>Node<><>0<>0<><>::
 gm_grid.gd::GDScript::4705460736717141621::1795020415::0::1::::GMGrid<>RefCounted<><>0<>0<><>::
 gm_health_component.gd::GDScript::7093388790405759395::1795464007::0::1::::GMHealthComponent<><><>0<>0<><>::
 gm_hitbox_component.gd::GDScript::5708094839224152562::1795020415::0::1::::GMHitboxComponent<><><>0<>0<><>::
@@ -48,9 +48,9 @@ gm_hurtbox_component.gd::GDScript::995634843079853464::1795020415::0::1::::GMHur
 gm_input_manager.gd::GDScript::6921681442922193333::1795020415::0::1::::<>Node<><>0<>0<><>::
 gm_interaction_component.gd::GDScript::1730042070923082856::1795020415::0::1::::GMInteractionComponent<><><>0<>0<><>::
 gm_inventory_component.gd::GDScript::2982547496727268221::1795451805::0::1::::GMInventoryComponent<>GMRuntimeComponent<><>0<>0<><>::
-gm_item.gd::GDScript::620626003448073174::1795464338::0::1::::GMItemInstance<>Resource<><>0<>0<><>::
+gm_item.gd::GDScript::620626003448073174::1795465890::0::1::::GMItem<>Resource<><>0<>0<><>::
 gm_item_data.gd::GDScript::7156996998661948598::1795464295::0::1::::GMItemDefinition<>Resource<><>0<>0<><>::
-gm_item_database.gd::GDScript::879617874880644771::1795464861::0::1::::GMItemDatabase<>Node<><>0<>0<><>::
+gm_item_database.gd::GDScript::879617874880644771::1795468041::0::1::::GMItemDatabase<>Node<><>0<>0<><>::
 gm_item_grid_view.gd::GDScript::5873575050816330287::1795020415::0::1::::GMItemGridView<>Control<><>0<>0<><>::
 gm_item_utils.gd::GDScript::1410734061289088050::1795463875::0::1::::GMItemUtils<>Object<><>0<>0<><>::
 gm_loop_manager.gd::GDScript::4065391376388591643::1795099214::0::1::::GMLoopManager<>Node<><>0<>0<><>::

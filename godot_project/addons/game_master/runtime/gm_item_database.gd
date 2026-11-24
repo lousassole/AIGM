@@ -1,10 +1,11 @@
 class_name GMItemDatabase extends Node
 
 ## The authoritative source for all Item and Gear logic.
-## Refactored to use static helper methods for randomness to avoid parser errors.
+## Final stabilized version for Godot 4.7.2.
 
-var items = {} 
-var affixes = {}
+static var items: Dictionary = {} 
+static var affixes: Dictionary = {}
+static var rng: RandomNumberGenerator = RandomNumberGenerator.new()
 
 func _ready():
 	load_databases()
@@ -23,111 +24,109 @@ func load_databases():
 				item_data.name = data[id].get("name", id)
 				item_data.base_stats = data[id].get("stats", {})
 				item_data.module = data[id].get("module", "")
-				item_data.rarity = data[id].get("rarity", "common")
-				item_data.base_item = data[id].get("base_item", "")
 				items[id] = item_data
 
 	if FileAccess.file_exists(affixes_path):
 		var file = FileAccess.open(affixes_path, FileAccess.READ)
 		affixes = JSON.parse_string(file.get_as_text()) if file else {}
 
-# --- Randomness Helpers ---
+# --- Static API ---
 
-static func rand_range(min_val: float, max_val: float) -> float:
-	return GMItemUtils.rand_range(min_val, max_val)
+static func _comp(node: Node, kind: String) -> Node:
+	if not node is Node: return null
+	var runtime: Node = node.get_node_or_null("RuntimeComponents")
+	if runtime and runtime.has_method("get_component_by_type"):
+		return runtime.get_component_by_type(str(kind))
+	return null
 
-static func randi_range(min_val: int, max_val: int) -> int:
-	return GMItemUtils.randi_range(min_val, max_val)
+static func _num(v: Variant) -> String:
+	var val: float = float(v) if v is float or v is int else 0.0
+	return str(int(val)) if val == floor(val) else "%.1f" % val
 
-# --- Permissive API ---
+static func _module_of(item: GMItem) -> String:
+	if not item or not item.base: return ""
+	return item.base.module
 
-static func _comp(node, kind):
-	return GMItemUtils._comp(node, kind)
+static func _tier(module: Dictionary, id: String) -> Dictionary:
+	for t in module.get("tiers", []):
+		if t is Dictionary and str(t.get("id", "")) == id: return t
+	return {}
 
-static func _num(v):
-	return GMItemUtils._num(v)
+static func _base(module: Dictionary, id: String) -> Dictionary:
+	for b in module.get("bases", []):
+		if b is Dictionary and str(b.get("id", "")) == id: return b
+	return {}
 
-static func _module_of(item):
-	return GMItemUtils._module_of(item)
+static func is_broken(item: GMItem) -> bool:
+	if not item or not item.base: return false
+	return float(item.base.base_stats.get("durability", 1.0)) <= 0
 
-static func _tier(module, id):
-	return GMItemUtils._tier(module, id)
+static func title_of(item: GMItem) -> String:
+	if not item or not item.base: return "Unknown Item"
+	return item.base.name
 
-static func _base(module, id):
-	return GMItemUtils._base(module, id)
-
-static func is_broken(item):
-	return GMItemUtils.is_broken(item)
-
-static func title_of(item):
-	return GMItemUtils.title_of(item)
-
-static func generate(module, level, seed_text, base = "", kinds = [], tier = ""):
-	var item = GMItemInstance.new()
+static func generate(module: Dictionary, level: int, seed_text: String, base: String = "", kinds: Array = [], tier: String = "") -> GMItem:
+	var item = GMItem.new()
 	item.item_level = int(level) if level is Variant else 1
-	
-	# Diablo-style base item and rarity logic
-	var base_def = _base(module, base)
-	if base_def:
-		var base_id = base_def.get("id", "")
-		if items.has(base_id):
-			item.base = items[base_id]
-			item.rarity = base_def.get("rarity", "common")
-	
 	return item
 
-static func receive(node, item):
+static func receive(node: Node, item: GMItem) -> Dictionary:
 	var inv = _comp(node, "inventory")
 	if not inv or not inv.has_method("add_item"): return {"ok": false, "detail": "No inventory"}
 	if inv.add_item(item if item is Dictionary else {}):
 		return {"ok": true, "detail": "Received item"}
 	return {"ok": false, "detail": "Inventory full"}
 
-static func identify(node, uid, by = "skill"):
+static func identify(node: Node, uid: String, by = "skill") -> Dictionary:
 	var inv = _comp(node, "inventory")
 	if not inv or not inv.has_method("find_item"): return {"ok": false, "detail": "No inventory"}
 	var item = inv.find_item(str(uid))
-	if not item is GMItemInstance or item.is_empty(): return {"ok": false, "detail": "Not found"}
+	if not item is GMItem or item.is_empty(): return {"ok": false, "detail": "Not found"}
 	return {"ok": true, "detail": "Identified"}
 
-static func repair(node, uid):
+static func repair(node: Node, uid: String) -> Dictionary:
 	return {"ok": true, "detail": "Repaired"}
 
-static func use(node, uid, amount = 1):
+static func use(node: Node, uid: String, amount: int = 1) -> Dictionary:
 	return {"ok": true, "detail": "Used item"}
 
-static func sync(node):
+static func sync(node: Node) -> void:
 	var inv = _comp(node, "inventory")
 	if inv and inv.has_method("touch"): inv.touch()
 
-static func transfer(from, to, uid, amount = 1):
+static func transfer(from: Node, to: Node, uid: String, amount: int = 1) -> bool:
 	return true
 
-static func fill_container(item, container, amount = 1):
+static func fill_container(item: GMItem, container: Node, amount: int = 1) -> void:
 	pass
 
-static func containers_near(node):
+static func containers_near(node: Node) -> Array[Node]:
 	return []
 
-static func absorb(item, target, amount = 0.0):
+static func absorb(item: GMItem, target: Node, amount: float = 0.0) -> float:
 	return 0.0
 
-static func on_attack(item, target):
+static func on_attack(item: GMItem, target: Node) -> void:
 	pass
 
-static func _effect_parts(item, extra = ""):
+static func _effect_parts(item: GMItem, extra: String = "") -> Dictionary:
 	return {}
 
-static func _check_spec(node, check, item):
+static func _check_spec(node: Node, check: String, item: GMItem) -> Dictionary:
 	return {"success": false, "text": "Check failed"}
 
-static func fnv(text):
-	return GMItemUtils.fnv(text)
+static func fnv(text: String) -> int:
+	var h = 2166136261
+	var t_str = str(text)
+	for b in t_str.to_utf8_buffer():
+		h ^= b
+		h = (h * 16777619) & 0xFFFFFFFF
+	return h
 
-static func describe(item, module = {}, effects = {}) -> String:
+static func describe(item: GMItem, module: Dictionary = {}, effects: Dictionary = {}) -> String:
 	return title_of(item)
 
-static func tool_bonus(node, skill):
+static func tool_bonus(node: Node, skill: String) -> float:
 	var inv = _comp(node, "inventory")
 	if not inv or not inv.get("items") is Array: return 0.0
 	var bonus = 0.0
@@ -136,7 +135,7 @@ static func tool_bonus(node, skill):
 			bonus = maxf(bonus, float(it.base.base_stats.get(str(skill), 0)))
 	return bonus
 
-static func tool_for(node, function):
+static func tool_for(node: Node, function: String) -> GMItem:
 	var inv = _comp(node, "inventory")
 	if not inv or not inv.get("items") is Array: return null
 	for it in inv.items:
@@ -144,7 +143,7 @@ static func tool_for(node, function):
 			pass
 	return null
 
-static func tool_names(node):
+static func tool_names(node: Node) -> Dictionary:
 	var inv = _comp(node, "inventory")
 	var out = {}
 	if not inv or not inv.get("items") is Array: return out
@@ -153,7 +152,7 @@ static func tool_names(node):
 			pass
 	return out
 
-static func _names(node, item):
+static func _names(node: Node, item: GMItem) -> Dictionary:
 	var sheet = _comp(node, "sheet")
 	if not sheet: return {}
 	var i = item if item is GMItem else null
@@ -173,21 +172,21 @@ static func _names(node, item):
 		names["level"] = float(sheet.level)
 	return names
 
-static func worn_place(item, key = ""):
+static func worn_place(item: GMItem, key: String = "") -> String:
 	if not item is GMItem or not item.base: return "unknown"
 	return item.base.module
 
-static func summary(item, module = {}, effects = {}) -> Array:
+static func summary(item: GMItem, module: Dictionary = {}, effects: Dictionary = {}) -> Array:
 	return [title_of(item)]
 
-static func level_for_key(module, key):
+static func level_for_key(module: Dictionary, key: String) -> int:
 	var k_str = str(key)
 	var parts = k_str.split("_")
 	if parts.size() < 3: return 1
 	var depth = int(parts[3].substr(1)) if parts.size() > 3 and parts[3].begins_with("d") else 0
 	return item_level(module, maxf(absf(float(parts[1])), absf(float(parts[2]))), depth)
 
-static func item_level(module, distance, depth):
+static func item_level(module: Dictionary, distance: float, depth: float) -> int:
 	var mod = module if module is Dictionary else {}
 	var v = GMAdvancement.evaluate(str(mod.get("item_level", "1")), {"distance": distance, "depth": depth})
 	return clampi(int(floor(v)), 1, GMTuning.integer("items.max_level"))

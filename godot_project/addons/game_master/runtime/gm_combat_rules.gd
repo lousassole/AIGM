@@ -27,9 +27,10 @@ static func _eval(text: Variant, names: Dictionary) -> float:
 
 static func names_of(module: Dictionary, attributes: Dictionary, level: float, worn: Array, weapon: Dictionary, proficient: bool, power_bonus := 0.0) -> Dictionary:
     var out := {}
-    for k in attributes:
-        out[k] = float(attributes[k])
-        out["mod_%s" % k] = _eval(module.get("modifier", "x"), {"x": float(attributes[k])})
+    for k: Variant in attributes:
+        var key_str := str(k)
+        out[key_str] = float(attributes[k])
+        out["mod_%s" % key_str] = _eval(module.get("modifier", "x"), {"x": float(attributes[k])})
     out["level"] = level
     out["prof"] = _eval(module.get("proficiency", "0"), {"level": level})
     out["proficient"] = 1.0 if proficient else 0.0
@@ -53,8 +54,9 @@ static func summary(module: Dictionary, attributes: Dictionary, level: float, wo
     var proficient := weapon.is_empty() or str(weapon.get("proficiency", "")).is_empty() or (profs.get("weapons", []) as Array).has(str(weapon.get("proficiency", "")))
     var n := names_of(module, attributes, level, worn, weapon, proficient, power)
     var saves := {}
-    for a in attributes:
-        saves[a] = float(n.get("mod_%s" % a, 0.0)) + (_eval((module.get("saves", {}) as Dictionary).get("proficient", "0"), n) if (profs.get("saves", []) as Array).has(a) else 0.0)
+    for a: Variant in attributes:
+        var attr_str := str(a)
+        saves[attr_str] = float(n.get("mod_%s" % attr_str, 0.0)) + (_eval((module.get("saves", {}) as Dictionary).get("proficient", "0"), n) if (profs.get("saves", []) as Array).has(attr_str) else 0.0)
     var untrained: Array = []
     for w: Variant in worn:
         if (w.has("ac") or w.has("layer")) and not str(w.get("proficiency", "")).is_empty() and not (profs.get("armor", []) as Array).has(str(w.proficiency)):
@@ -70,7 +72,7 @@ static func worn_of(node: Node) -> Array:
     var inv := _comp(node, "inventory")
     var out: Array = []
     if inv != null:
-        for key in inv.equipped:
+        for key: Variant in inv.equipped:
             var it := inv.find_item(str(inv.equipped[key]))
             if not it.is_empty() and not GMItemDatabase.is_broken(it):
                 out.append(it)
@@ -98,7 +100,7 @@ static func power_bonus(combat: GMCombatComponent) -> float:
     return combat.attack_power - maxf(0.0, float(combat.setting("attack_power")))
 
 static func condition_def(module: Dictionary, id: String) -> Dictionary:
-    for c in module.get("conditions", []):
+    for c: Variant in module.get("conditions", []):
         if c is Dictionary and str(c.get("id", "")) == id:
             return c
     return {}
@@ -111,7 +113,7 @@ static func conditions_of(node: Node, module: Dictionary = {}) -> Array:
     if module.is_empty():
         module = module_for(node)
     var out: Array = []
-    for e in fx.effects:
+    for e: Variant in fx.effects:
         if e is Dictionary and not str(e.get("condition", "")).is_empty():
             var c := condition_def(module, str(e.condition))
             if not c.is_empty() and not out.has(c):
@@ -120,7 +122,7 @@ static func conditions_of(node: Node, module: Dictionary = {}) -> Array:
 
 ## Whether conditions let a character act (stunned and paralyzed do not).
 static func can_act(node: Node) -> bool:
-    for c in conditions_of(node):
+    for c: Variant in conditions_of(node):
         if not bool(c.get("act", true)):
             return false
     return true
@@ -159,14 +161,14 @@ static func attack(attacker: Node, target: Node, module: Dictionary, rng: Random
     var sources: Array = []
     var melee := style != "ranged"
     var auto_crit := false
-    for c in conditions_of(attacker, module):
-        if c.has("attack"):
+    for c: Variant in conditions_of(attacker, module):
+        if c is Dictionary and c.has("attack"):
             sources.append(str(c.attack))
-    for c in conditions_of(target, module):
-        for key in ["attacked", "attacked_melee" if melee else "attacked_ranged"]:
-            if c.has(key):
+    for c: Variant in conditions_of(target, module):
+        for key: String in ["attacked", "attacked_melee" if melee else "attacked_ranged"]:
+            if c is Dictionary and c.has(key):
                 sources.append(str(c[key]))
-        if melee and bool(c.get("crit_melee", false)):
+        if melee and c is Dictionary and bool(c.get("crit_melee", false)):
             auto_crit = true
     if not (mine.get("untrained_armor", []) as Array).is_empty() and str(module.get("untrained_armor", "disadvantage")) != "none":
         sources.append(str(module.get("untrained_armor", "disadvantage")))
@@ -207,14 +209,14 @@ static func check_adjust(sheet: GMSheetComponent, spec: Dictionary) -> Dictionar
     if save and (sheet.proficiencies.get("saves", []) as Array).has(attr):
         var n := names_of(module, sheet.effective_attributes(), float(sheet.level), [], {}, true)
         bonus = _eval((module.get("saves", {}) as Dictionary).get("proficient", "0"), n)
-    for c in conditions_of(sheet.entity, module):
+    for c: Variant in conditions_of(sheet.entity, module):
         if save:
             var rule := str((c.get("saves", {}) as Dictionary).get(attr, ""))
             if rule == "fail":
                 fail = true
             elif not rule.is_empty():
                 sources.append(rule)
-        elif c.has("checks"):
+        elif c is Dictionary and c.has("checks"):
             sources.append(str(c.checks))
     if spec.has("edge"):
         sources.append("advantage" if int(spec.edge) > 0 else ("disadvantage" if int(spec.edge) < 0 else ""))

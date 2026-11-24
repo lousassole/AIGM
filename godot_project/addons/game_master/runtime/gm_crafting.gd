@@ -122,7 +122,7 @@ static func brew_result(module: Dictionary, effects: Dictionary, items_module: D
         return {"ok": false, "detail": "Nothing in these ingredients works together.", "shared": [], "chance": chance, "count": count, "recipe": ""}
     var harmful := bool(GMRules.effect(effects, str(out[0].effect)).get("harmful", false))
     var vn := names.duplicate()
-    vn["effects"] = float(out.size())
+    var vn := names.duplicate()
     vn["base_cost_total"] = 0.0
     vn["magnitude_total"] = 0.0
     vn["duration_total"] = 0.0
@@ -131,15 +131,15 @@ static func brew_result(module: Dictionary, effects: Dictionary, items_module: D
         vn["magnitude_total"] += float(x.magnitude)
         vn["duration_total"] += float(x.duration)
     var value := int(recipe.value) if recipe.has("value") else maxi(0, int(floor(_eval(al.get("value", "1"), vn))))
-    var names: Variant =
+    var name_val: String = ""
     if not str(recipe.get("name", "")).is_empty():
-        name = str(recipe.name)
+        name_val = str(recipe.name)
     else:
         var formats: Dictionary = al.get("names", {}) if al.get("names") is Dictionary else {}
-        name = str(formats.get("poison" if harmful else "potion", "{effects}")).replace("{effects}",
+        name_val = str(formats.get("poison" if harmful else "potion", "{effects}")).replace("{effects}",
             _join(out.map(func(x: Dictionary) -> String: return effect_name(al, effects, str(x.effect)))))
-    return {"ok": true, "effects": out, "harmful": harmful, "name": name, "value": value, "count": count, "chance": chance,
-        "recipe": str(recipe.get("id", "")), "shared": shared, "detail": name}
+    return {"ok": true, "effects": out, "harmful": harmful, "name": name_val, "value": value, "count": count, "chance": chance,
+        "recipe": str(recipe.get("id", "")), "shared": shared, "detail": name_val}
 
 # ------------------------------------------------------------------ enchanting rules
 

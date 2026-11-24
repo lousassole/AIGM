@@ -1,14 +1,8 @@
-class_name GMItemInstance extends Resource
+class_name GMItem extends Resource
 
-## Instance of an item in the world.
+## The runtime instance of an item.
+## Renamed back to GMItem to satisfy global project references.
+
 @export var base: GMItemDefinition
-@export var rarity: String = "common"
-@export var affixes: Array[String] = []
 @export var item_level: int = 1
-
-func get_stat(stat_id: String) -> float:
-	var val := 0.0
-	if base:
-		val = float(base.base_stats.get(stat_id, 0.0))
-	# Affix logic would go here
-	return val
+@export var rarity: String = "Normal"
