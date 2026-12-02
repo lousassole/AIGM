@@ -4,12 +4,42 @@ Template narration works with no model. An LLM may rewrite single events through
 narration_request / narration_set, and check_narration rejects prose that names unknown entities
 or years in the future.
 """
-from __future__ import annotations
+import random
+from typing import Dict, List, Optional, Any
 
-import re
+# --------------------------------------------------------------- Narrative Templates
+# ---------------------------------------------------------------
 
-from lore_sim import alive
-import tuning
+class NarrativeTemplateEngine:
+    """
+    Translates raw simulation events into narrative text using templates with
+    variable substitution and random variance.
+    """
+    def __init__(self, templates: Optional[Dict[str, List[str]]] = None):
+        # templates: { "event_type": ["Template A {name}...", "Template B {name}..."] }
+        self.templates = templates or {}
+
+    def render(self, event_type: str, context: Dict[str, Any]) -> str:
+        """Renders a template for the given event type using the provided context."""
+        options = self.templates.get(event_type)
+        if not options:
+            return f"Event {event_type} occurred."
+        
+        template = random.choice(options)
+        try:
+            return template.format(**context)
+        except KeyError as e:
+            return f"Event {event_type} occurred (missing context: {e})"
+
+    def add_template(self, event_type: str, template: str):
+        if event_type not in self.templates:
+            self.templates[event_type] = []
+        self.templates[event_type].append(template)
+
+# Global instance for the simulation
+_engine = NarrativeTemplateEngine()
+def get_engine() -> NarrativeTemplateEngine:
+    return _engine
 
 
 
