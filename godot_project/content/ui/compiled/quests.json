@@ -165,7 +165,7 @@
     "type": "panel"
   },
   "screen_id": "quests",
-  "source_hash": "730603374f7192986ff9d8c1807b16ece87fc42eab6c9396dc78adf33db116c4",
+  "source_hash": "93f6e1a7d64491e85ebc1e6288ee508439c02e9259908f86e080345d26ee44a9",
   "text_keys": [
     "ui.close",
     "ui.quests.abandon",

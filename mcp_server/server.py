@@ -62,6 +62,16 @@ RESOURCES = ROOT / "generated_resources"
 
 mcp = FastMCP("godot-game-master")
 
+# World Initialization Hook
+from .world_bootstrap import bootstrap_world
+from .world_state import get_world
+
+@mcp.tool()
+def initialize_world(world_id: str = "default") -> dict[str, Any]:
+    \"\"\"Explicitly synchronize lore sites into the physical world state.\"\"\"
+    success = bootstrap_world(ROOT, world_id)
+    return {"success": success, "world_id": world_id}
+
 
 def _safe_segment(value: str) -> str:
     value = str(value).strip()

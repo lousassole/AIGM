@@ -276,7 +276,7 @@
     "type": "panel"
   },
   "screen_id": "controls",
-  "source_hash": "37f5a7345d8f173e11a21085dca8037a856572edb46fa5e64bcd184935a2b2d0",
+  "source_hash": "4aaf66b9ca6168c5d74f3dadb98018424bdf325feadad35336d5a9d5dd56db5c",
   "text_keys": [
     "ui.controls.clear",
     "ui.controls.detail",

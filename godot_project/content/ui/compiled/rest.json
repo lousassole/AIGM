@@ -206,7 +206,7 @@
     "type": "panel"
   },
   "screen_id": "rest",
-  "source_hash": "faa946e53c9bed6432956c8a4e0555e40cd6f7c69d37c6d5dc06a85963b79f15",
+  "source_hash": "a74f401eccde780797f0a936f35ff0a0684d6c349dde7e3f9fb86def04c15e1a",
   "text_keys": [
     "ui.close",
     "ui.rest.1",

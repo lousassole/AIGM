@@ -26,6 +26,8 @@ func _ready() -> void:
     _create_player()
     var camera := Camera2D.new()
     player.add_child(camera)
+    camera.set_script(load("res://scenes/player_camera.gd"))
+    camera.position = Vector2(0, 0) # Spring arm/Iso offset handled in script
     var canvas := CanvasLayer.new()
     add_child(canvas)
     label = Label.new()

@@ -99,7 +99,7 @@
     "type": "margin"
   },
   "screen_id": "hud",
-  "source_hash": "192704a13013074b08590c33f5d7e1debb687d79a52b4626e84c0ebd1e6f2876",
+  "source_hash": "746059e7bfd99fd7e34fa0dfd5bcf0933a2663598dae930b86d1adbbd2335af7",
   "text_keys": [
     "ui.health",
     "ui.needs",

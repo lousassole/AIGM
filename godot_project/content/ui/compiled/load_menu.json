@@ -141,7 +141,7 @@
     "type": "panel"
   },
   "screen_id": "load_menu",
-  "source_hash": "45be184503ac860b08065deb0fb70c4247fcce4133290f971a6a2e606e183151",
+  "source_hash": "9e2b569421fc84c5e6991ff1ac545e37b31e8e4ce540c5b68fdd915e2f576134",
   "text_keys": [
     "ui.menu.back",
     "ui.menu.load_go",

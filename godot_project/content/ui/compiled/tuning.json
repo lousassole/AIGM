@@ -215,7 +215,7 @@
     "type": "panel"
   },
   "screen_id": "tuning",
-  "source_hash": "5a068e5b062d033cee71790924206b8a14fed5b94036f5dc272268b966c6e233",
+  "source_hash": "da1d8af480e782c7084beb168e5db3ea4d6ad3332deef85fb9c34664977a902e",
   "text_keys": [
     "ui.close",
     "ui.tuning.campaign",

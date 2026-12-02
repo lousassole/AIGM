@@ -1,0 +1,7 @@
+{
+    "voxel_scale": {
+        "world_unit": 2.0,
+        "sub_voxel_unit": 0.125,
+        "description": "Maps 1 DF block to a 2x2x2 meter volume in Godot space"
+    }
+}

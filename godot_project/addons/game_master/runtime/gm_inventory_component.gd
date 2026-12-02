@@ -9,6 +9,20 @@ var equipment: Dictionary = {}
 # The stash of unequipped items: [ GMItem, ... ]
 var stash: Array = []
 
+@export var slot_capacity: int = 20
+@export var weight_capacity: float = 100.0
+
+func current_weight() -> float:
+	var total = 0.0
+	for item in stash:
+		total += _weight_of(item)
+	for item in equipment.values():
+		total += _weight_of(item)
+	return total
+
+func _weight_of(item: GMItem) -> float:
+	return item.get("weight", 0.0)
+
 func _ready() -> void:
 	pass
 
@@ -18,6 +32,9 @@ func equip_item(item: GMItem) -> bool:
 		return false
 		
 	if item.slot == "general":
+		var items = stash
+		if items.size() >= slot_capacity or current_weight() + _weight_of(item) > weight_capacity:
+			return false
 		stash.append(item)
 		return true
 		

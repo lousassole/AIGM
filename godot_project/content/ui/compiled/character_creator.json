@@ -364,7 +364,7 @@
     "type": "panel"
   },
   "screen_id": "character_creator",
-  "source_hash": "8cfafa865f987f5be7e23cc1067db0ac5d2109d5295649abe549d2f8398cef0f",
+  "source_hash": "7e96b9abe5343af12ac2aa4d42ac2c6b03c37ba2dff96977230a38a07a10b531",
   "text_keys": [
     "ui.close",
     "ui.creator.category",

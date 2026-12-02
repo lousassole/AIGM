@@ -89,7 +89,7 @@
     "type": "panel"
   },
   "screen_id": "journal",
-  "source_hash": "4876939cc3ceae5661a159534efc090437e3cbc5da7cd423d72d91bcee216965",
+  "source_hash": "3308c948c21826ca6a5afe86f7d53cee9c97d0396dea6d496691ae824250d55c",
   "text_keys": [
     "ui.close",
     "ui.journal"

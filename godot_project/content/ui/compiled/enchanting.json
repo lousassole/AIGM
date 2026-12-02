@@ -296,7 +296,7 @@
     "type": "panel"
   },
   "screen_id": "enchanting",
-  "source_hash": "df45a7c9a2a92862d1b9a15abc395341982ec92c7cf857e998b87b6f9fe13030",
+  "source_hash": "41a4739e3abe1e506263b5717b7fa1e07c51208a9857c268a9f51e26764c53a0",
   "text_keys": [
     "ui.close",
     "ui.enchanting.disenchant",

@@ -178,7 +178,7 @@
     "type": "panel"
   },
   "screen_id": "book_reader",
-  "source_hash": "77eec2001b307ada380e85ca33d87503459338f12d6f0d50eb27c3987c7c4304",
+  "source_hash": "008e2533d90e1552715af27c028b49053d9db4749a8cd456def033e1ba1f0d15",
   "text_keys": [
     "ui.book.counter",
     "ui.book.next",

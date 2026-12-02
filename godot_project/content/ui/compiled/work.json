@@ -162,7 +162,7 @@
     "type": "panel"
   },
   "screen_id": "work",
-  "source_hash": "394a6763aa6d3aeff0be471932820885d7f6c52dea78b5f95d7411e4c9f2ceec",
+  "source_hash": "59286aaef218a1214f67ebf3d2c8665c8f3c80bc2e8ec0c4b055130d7d23435d",
   "text_keys": [
     "ui.close",
     "ui.work.do",

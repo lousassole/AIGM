@@ -204,7 +204,7 @@
     "type": "panel"
   },
   "screen_id": "spellbook",
-  "source_hash": "4c4326196ba06a5861f8314a6561a0cf60f4feb99d660fbac205fca7d3cbbf2d",
+  "source_hash": "d3eeace5e8559cc0bd1e14ee653a5caaa268ac731bb062c716dc200b3c1752dc",
   "text_keys": [
     "ui.close",
     "ui.spellbook.detail",

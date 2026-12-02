@@ -274,7 +274,7 @@
     "type": "panel"
   },
   "screen_id": "main_menu",
-  "source_hash": "7a4b2524e443a113ef81f82244c9faa7db824661aaf3ff14c2c939c05a948c10",
+  "source_hash": "a00e6d6dd48e5e80286d9c7f460f8b196096224b439d4c1e451428b5caf9db06",
   "text_keys": [
     "ui.menu.continue",
     "ui.menu.controls",

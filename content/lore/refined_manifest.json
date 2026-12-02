@@ -1,0 +1,17 @@
+{
+  "105_BATTLE_5082113163442384595": {
+    "event_id": "105_BATTLE_5082113163442384595",
+    "narrative": "The Great Clash of Year 105: Hero A defeated Villain B!",
+    "source_event": {
+      "year": 105,
+      "event_type": "BATTLE",
+      "participants": [
+        "Hero A",
+        "Villain B"
+      ],
+      "result": "Hero Wins",
+      "details": {}
+    },
+    "gm_commentary": "Legendary victory"
+  }
+}

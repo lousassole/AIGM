@@ -90,7 +90,7 @@
     "type": "panel"
   },
   "screen_id": "profile_menu",
-  "source_hash": "c529d8873b76402f4614246bb629bde4a7156c13d6cd3c150b2430ca631a735e",
+  "source_hash": "a19784213ba2a3f3e350b4ea0d2b3d2a916268ecaeeb7307b966204d008027f1",
   "text_keys": [
     "ui.close",
     "ui.profiles"

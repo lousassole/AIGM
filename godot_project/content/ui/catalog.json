@@ -873,6 +873,19 @@
       "permission": "ui",
       "args": {},
       "takes_selection": false
+    },
+    "lore_next_page": {
+      "permission": "ui",
+      "args": {}
+    },
+    "restore_checkpoint": {
+      "permission": "ui",
+      "args": {},
+      "takes_selection": true
+    },
+    "activate_profile": {
+      "permission": "ui",
+      "args": {}
     }
   },
   "permissions": [

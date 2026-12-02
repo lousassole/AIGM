@@ -284,7 +284,7 @@
     "type": "panel"
   },
   "screen_id": "alchemy",
-  "source_hash": "06512b2d6f1c055d0740c1f2b5efdf3fed4f775a5792002f0b04e63c104f5ac4",
+  "source_hash": "2d33b06cd34dc4e390f8b8d7d9339259919af634d252ff236cacf75d391adf4c",
   "text_keys": [
     "ui.alchemy.brew",
     "ui.alchemy.clear",

@@ -181,7 +181,7 @@
     "type": "panel"
   },
   "screen_id": "character_sheet",
-  "source_hash": "6832e1587de342619715ec80d7e67d2fbeed2c3b0795ec9935403895f02aa9f0",
+  "source_hash": "2917757d2b0480afd95d682441cf6228ada53e989edfe97a6293d383b1974034",
   "text_keys": [
     "ui.close",
     "ui.sheet.message",

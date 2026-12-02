@@ -1,0 +1,57 @@
+{
+  "civ_founded": {
+    "importance": 4,
+    "category": "Political/Geographic",
+    "trigger": "World genesis"
+  },
+  "ruler_accession": {
+    "importance": 3,
+    "category": "Political",
+    "trigger": "Ruler death/Usurpation"
+  },
+  "ruler_death": {
+    "importance": 3,
+    "category": "Political",
+    "trigger": "Natural death/Assassination"
+  },
+  "assassination": {
+    "importance": 4,
+    "category": "Political",
+    "trigger": "Ambition/Stability penalty"
+  },
+  "succession_crisis": {
+    "importance": 2,
+    "category": "Political",
+    "trigger": "No clear heir"
+  },
+  "death": {
+    "importance": 2,
+    "category": "Political/Social",
+    "trigger": "Death of legendary figure"
+  },
+  "marriage": {
+    "importance": 2,
+    "category": "Political",
+    "trigger": "RNG (cross-civ boost)"
+  },
+  "birth": {
+    "importance": 1,
+    "category": "Political",
+    "trigger": "Noble birth"
+  },
+  "site_grew": {
+    "importance": 2,
+    "category": "Geographic/Economic",
+    "trigger": "Population threshold"
+  },
+  "site_founded": {
+    "importance": 2,
+    "category": "Geographic",
+    "trigger": "Population capacity overflow"
+  },
+  "plague": {
+    "importance": 4,
+    "category": "Political/Geographic",
+    "trigger": "RNG x Hardship"
+  }
+}

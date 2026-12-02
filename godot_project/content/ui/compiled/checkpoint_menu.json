@@ -132,7 +132,7 @@
     "type": "panel"
   },
   "screen_id": "checkpoint_menu",
-  "source_hash": "324b550b43aaf5779302b8b900959973cab7b02a62e5fe3807e1c463701c55f9",
+  "source_hash": "27ed1dbad36b0bc420ff08144d7121e02206982cb3fad27332837da9e92b95fb",
   "text_keys": [
     "ui.checkpoint.save",
     "ui.checkpoints",

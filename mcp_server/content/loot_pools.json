@@ -1,0 +1,27 @@
+{
+  "ITEMS_HARD": [
+    "stone_chunk",
+    "granite_scrap",
+    "quartz_crystal"
+  ],
+  "ITEMS_METAL": [
+    "iron_nugget",
+    "copper_ore",
+    "silver_flake"
+  ],
+  "ITEMS_WOOD": [
+    "wooden_splinter",
+    "hardwood_chunk",
+    "resin_blob"
+  ],
+  "ITEMS_GEM": [
+    "raw_diamond",
+    "rough_emerald",
+    "sapphire_shard"
+  ],
+  "ITEMS_ORGANIC": [
+    "bone_fragment",
+    "dried_leather",
+    "chitin_scale"
+  ]
+}

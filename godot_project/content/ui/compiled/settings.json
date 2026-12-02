@@ -161,7 +161,7 @@
     "type": "panel"
   },
   "screen_id": "settings",
-  "source_hash": "bfe328d186456503cbb042188bf4f2c33c76068e2aa76b0459a94fcea24ef0fa",
+  "source_hash": "e8445c1466dfdfc2360157902d9746aafcd589252ccf40197767a22fa4e48e70",
   "text_keys": [
     "ui.menu.back",
     "ui.settings.lower",

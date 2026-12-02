@@ -97,7 +97,7 @@
     "type": "panel"
   },
   "screen_id": "world_map",
-  "source_hash": "19b00292731fdcb22f9b03b78d498d53344cf74237b10d26a61a344beef9ae90",
+  "source_hash": "c5b8f96356dae15d9580152ed74a469942ea5d97f2e852458861d990337c213b",
   "text_keys": [
     "ui.close",
     "ui.map.legend",

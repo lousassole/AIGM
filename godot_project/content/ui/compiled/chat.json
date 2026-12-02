@@ -82,7 +82,7 @@
     "type": "panel"
   },
   "screen_id": "chat",
-  "source_hash": "3ae6a33cc8c2c109718443575a927fea68af242ea440c91b76e81d8d07e46ce5",
+  "source_hash": "61b2cff358f8cdff338793f210a322c4862a5eaafacc81c1acc39a58207a3ecc",
   "text_keys": [
     "ui.chat.hint",
     "ui.close"

@@ -1,0 +1,17 @@
+{
+    "pickaxe": {
+        "mask": [[0,0,0], [1,0,0], [0,0,0]], 
+        "damage_value": 20,
+        "description": "Carves a vertical notch"
+    },
+    "shovel": {
+        "mask": [[1,1,1], [1,0,1], [1,1,1]],
+        "damage_value": 10,
+        "description": "Scoops a shallow center"
+    },
+    "axe": {
+        "mask": [[1,1,0], [1,1,0], [0,0,0]],
+        "damage_value": 15,
+        "description": "Cleaves a corner"
+    }
+}

@@ -303,7 +303,7 @@
     "type": "panel"
   },
   "screen_id": "inventory",
-  "source_hash": "b2adf1c9684229430b7a8c15e644a28e2199b0e0df1c29e0e965f20c60c5692a",
+  "source_hash": "28cee68882f924bc67c16612ed8b1f07777c730a4573d5292ba7bc55796eb832",
   "text_keys": [
     "ui.close",
     "ui.inventory.detail",

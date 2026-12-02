@@ -141,7 +141,7 @@
     "type": "panel"
   },
   "screen_id": "build",
-  "source_hash": "5e6ba7187134763667b27313367dd611953075fd7cfc79b8edac798be4e2be7a",
+  "source_hash": "136834513c1a908d9dc44ccf32297859819bc1a4d909d98b45f3da997ffe59c8",
   "text_keys": [
     "ui.build.detail",
     "ui.build.place",

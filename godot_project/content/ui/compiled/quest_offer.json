@@ -125,7 +125,7 @@
     "type": "panel"
   },
   "screen_id": "quest_offer",
-  "source_hash": "d7f642d1e7d871cc7e73a8bcaf02e171aa0f8fa7da4280e7c5ba57c5fc797861",
+  "source_hash": "f09f5a1aac38e2c371618487280c1c9f056fcaabc5a1eebc7de3574eb8b7cda2",
   "text_keys": [
     "ui.quest.accept",
     "ui.quest.decline",
