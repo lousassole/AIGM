@@ -13,24 +13,27 @@ class WorldAgeController:
         self.world = get_world(root)
         self.current_year = 0
 
-    def simulate_epoch(self, duration_years: int):
+    def simulate_epoch(self, duration_years: int) -> Dict[str, Any]:
         """
-        Simulates the passage of time for the world.
-        Symmetry: Ticks the history engine to generate events and 
-        updates civilization statuses based on those events.
+        Simulates a period of world history.
+        Symmetry: Ticks through years, allowing the HistoryEngine to trigger 
+        events based on Figure traits and Civilization states.
         """
-        print(f"Simulating {duration_years} years of world history...")
+        start_year = self.current_year
+        end_year = start_year + duration_years
         
-        for year in range(duration_years):
-            self.current_year += 1
+        for year in range(start_year, end_year):
+            self.current_year = year
+            civs = self.civ_reg.get_all_civilizations()
             
-            # Get all active civilizations
-            active_civs = self.civ_reg.get_all_civilizations()
-            
-            # For each civ, simulate a 'tick' of history
-            for civ in active_civs:
-                # The HistoryEngine uses the EventTable and Figure attributes
-                # to determine if anything notable happens to this civ this year.
+            for civ in civs:
+                # Process one year of historical simulation for each civ
+                self.history_engine.simulate_year_for_civ(year, civ)
+        
+        return {
+            "years_simulated": duration_years,
+            "final_year": self.current_year
+        }
                 self.history_engine.simulate_year_for_civ(self.current_year, civ)
 
     def get_current_age(self) -> int:
