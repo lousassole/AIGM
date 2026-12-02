@@ -86,13 +86,19 @@ def get(root: Path, item_id: str) -> dict:
     return _load(root, item_id)
 
 
-def update(root: Path, item_id: str, status: str, note: str = "") -> dict:
+def update(root: Path, item_id: str, status: str, note: str = "", agent_id: str | None = None) -> dict:
     if status not in STATUSES:
         raise FeedbackError(f"status must be one of {STATUSES}")
     item = _load(root, item_id)
     item["status"] = status
     item["history"].append({"at": time.time(), "status": status, "note": str(note)[:tuning.current("feedback.note_chars")]})
     _write(_dir(root) / "items" / f"{item_id}.json", item)
+    if status == "resolved" and agent_id:
+        import agent_framework as agents
+        try:
+            agents.add_memory(root, agent_id, f"Feedback {item_id} resolved: {note}", kind="resolution", importance=2)
+        except Exception:
+            pass
     return item
 
 

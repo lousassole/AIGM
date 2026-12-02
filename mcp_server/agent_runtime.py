@@ -260,7 +260,7 @@ def build_messages(profile: dict, assignment: dict, observations: list[str], mem
         guide += "Macros:\n" + "".join(
             f"- {m['macro_id']}: {m['description']} params {json.dumps(m['params'])}\n" for m in macros[:tuning.current("agents.macros_shown")])
     persona = {k: profile.get(k) for k in ("name", "personality", "background", "motivations", "goals",
-                                             "communication_style", "temperament")}
+                                              "communication_style", "temperament", "drives", "social_disposition")}
     can_speak = "speak" in caps
     system = (
         f"You are {profile.get('name')}, a character in a game. You roleplay this character and control its body and voice. "

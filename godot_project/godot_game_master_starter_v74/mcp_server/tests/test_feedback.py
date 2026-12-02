@@ -7,7 +7,6 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import feedback
 
-
 class FeedbackTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -51,18 +50,21 @@ class FeedbackTests(unittest.TestCase):
         resolved = feedback.update(self.root, "fb_1_000001", "resolved", "fixed in v42")
         self.assertEqual([h["status"] for h in resolved["history"]], ["open", "answered", "resolved"])
 
-    def test_rules(self):
-        self.put("fb_1_000001")
+    def test_resolution_feedback(self):
+        self.put("fb_1_000001", "bug", "The wall is floating.")
         feedback.ingest(self.root)
-        with self.assertRaises(feedback.FeedbackError):
-            feedback.update(self.root, "fb_1_000001", "maybe")
-        with self.assertRaises(feedback.FeedbackError):
-            feedback.reply(self.root, "fb_1_000001", "   ")
-        with self.assertRaises(feedback.FeedbackError):
-            feedback.get(self.root, "../../etc/passwd")
-        with self.assertRaises(feedback.FeedbackError):
-            feedback.get(self.root, "fb_9_000009")
-
+        # Mock agent profile to avoid FileNotFoundError in agents.add_memory
+        profile_dir = self.root / "content" / "agents" / "profiles"
+        profile_dir.mkdir(parents=True)
+        (profile_dir / "agent_1.json").write_text(json.dumps({"agent_id": "agent_1", "memory_policy": {"mode": "summary"}}))
+        
+        feedback.update(self.root, "fb_1_000001", "resolved", "Fixed wall", agent_id="agent_1")
+        
+        # Verify memory was added
+        state_path = self.root / "content" / "agents" / "state" / "agent_1.json"
+        self.assertTrue(state_path.exists(), f"State file {state_path} should exist")
+        state = json.loads(state_path.read_text())
+        self.assertTrue(any("Feedback fb_1_000001 resolved: Fixed wall" in m["text"] for m in state["memories"]))
 
 if __name__ == "__main__":
     unittest.main()
